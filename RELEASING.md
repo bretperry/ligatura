@@ -7,7 +7,7 @@ workflow directly (trusted publishing), so there is no token, OTP or passkey ste
 2. Tag and push: `git tag v$(node -p 'require("./package.json").version') && git push && git push --tags`.
 3. Watch the run: `gh run watch`. The job fails if the tag and `package.json` disagree.
 
-## One-time setup (done on npmjs.com by the owner)
+## One-time setup (done on npmjs.com by the maintainer)
 
 - npmjs.com → ligatura → Settings → Trusted Publisher → GitHub Actions.
 - Organization or user: `bretperry`. Repository: `ligatura`. Workflow filename: `publish.yml`.

@@ -1,7 +1,7 @@
 {
  "model": "sphilberta",
  "id": "SPhilBerta",
- "local": "/Users/softwave/.cache/ligatura/onnx/",
+ "local": "~/.cache/ligatura/onnx/",
  "pooling": "mean",
  "dtype": "fp32",
  "langs": [

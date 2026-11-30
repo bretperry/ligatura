@@ -10,6 +10,10 @@ ligatura reads two texts as units (verses, sentences, paragraphs). For each unit
 finds the passages in the second that the unit echoes, and writes them as suggestions with their
 evidence.
 
+After the models download once, ligatura runs on your machine: no account, and no text leaves it
+(unless you point `--embed` or `--rerank` at a remote server). A [technical note](site/index.html)
+on the first evaluation (Kempis and the Gospels, ligatura 0.1) is a single static page; open it in a browser.
+
 ## How it works
 
 1. **Embed** both texts and score every target unit by meaning. English uses two models,
@@ -20,11 +24,11 @@ evidence.
    Sanskrit and Hebrew also score shared character n-grams, which catch inflected forms the stems miss.
    Overlap needs one language on both sides, so it is left out when the two texts differ.
 3. **Fuse** the rankings (reciprocal rank fusion). A language profile can weight each list;
-   Sanskrit and Coptic give the embedder and word overlap no vote (see Results).
+   Sanskrit and Coptic give the embedder and word overlap no vote (see [Measure before you trust it](#measure-before-you-trust-it)).
 4. **Rerank (opt-in):** with `--rerank`, a reranker model reads the top 30 for each unit and
    scores each pair. Its order is fused with the retrieval order (reciprocal rank fusion, one vote
    each; `--rerank-fuse <w>` sets its vote, `--rerank-fuse replace` uses its order alone).
-   Replacing the order cost R@1 on every fixture tried; fusing beat replacing on each (see Results).
+   Replacing the order cost R@1 on every fixture tried; fusing beat replacing on each (see [Measure before you trust it](#measure-before-you-trust-it)).
    It's off by default because the in-process reranker is slow on a CPU; measure it with `eval` first.
 
 ## Install
@@ -129,7 +133,7 @@ backend, since the scales differ.
   under MLX on an Apple M3 took 0.17 s per pair. Lowering `--pool` trades recall for time.
 - **Default download:** about 700 MB on first run (nomic 140 MB, bge-m3 570 MB, both q8).
   English embeds with both, which takes about twice as long as one; vectors are cached, so a
-  rerun embeds nothing. `--embed nomic-embed-text-v1.5` is half the cost (see Results).
+  rerun embeds nothing. `--embed nomic-embed-text-v1.5` is half the cost (see [Measure before you trust it](#measure-before-you-trust-it)).
 - **Fusing embedders:** with `a+b`, each embedder's list votes `dense`, so a fused pair outweighs
   word overlap two to one in a profile with equal votes.
 - **Translations:** `--gloss <file>` takes English translations of the target's units
@@ -174,9 +178,9 @@ edition's own footnotes (49 links; see `fixtures/kempis-gospels/README.md`):
 | Reranked, q8, `--pool 20`, fused (default since 2026-11-18) | 34 | 44 | 45 | 45 |
 
 Recall counts a link found when the gold verse or its neighbour is in the top k (`--neighbours 1`),
-of 49. Retrieval rows from 2026-11-14 on a Mac mini (Apple M2 Pro CPU), transformers.js 4.3.2;
+of 49. Retrieval rows from 2026-11-14 on an Apple M2 Pro CPU, transformers.js 4.3.2;
 reranked rows from 2026-11-09 on an Apple M3 CPU, where the q8 reranker took 1,100 to 2,700 s for the 1,320 pairs;
-the `--pool 20` rows from 2026-11-17 on the Mac mini. The first two reranked rows replaced the
+the `--pool 20` rows from 2026-11-17 on the same machine. The first two reranked rows replaced the
 retrieval order, as ligatura did before 2026-11-18.
 
 Fusing, not replacing, keeps the reranker from undoing retrieval. At `--pool 20` (R@1/3/5/10; `lab/exp123.md`):
@@ -203,7 +207,7 @@ default has a multilingual model. With `--gloss target-en.jsonl --neighbours 1`:
 
 Against nomic alone, the default gives up two links at R@1 and gains two at R@3 and at R@10.
 Without translations, nomic alone missed most links into Dante (18 / 24 / 24 / 26 on 2026-11-10,
-before the language profiles). Runs from 2026-11-15 on a Mac mini (Apple M2 Pro CPU),
+before the language profiles). Runs from 2026-11-15 on an Apple M2 Pro CPU,
 transformers.js 4.3.2, with overlap scoring each translation as its own text.
 
 Reranker order alone costs R@1 on Kempis. One cause is the q8 quantization of the only
@@ -214,7 +218,7 @@ shared a rank; not re-run).
 ### Latin, Greek, Sanskrit and Coptic
 
 More fixtures, each with a README on sources, licenses and known problems. Runs of
-2026-11-09 and 2026-11-10 on a Mac mini (Apple M2 Pro CPU), bge-m3 q8, `--neighbours 1`; R@10
+2026-11-09 and 2026-11-10 on an Apple M2 Pro CPU, bge-m3 q8, `--neighbours 1`; R@10
 is shown for each list alone, then fused. The `lxx-nt`, `augustine-vulgate` and
 `shankara-upanisads` rows were re-run 2026-11-13 under transformers.js 4.3.2, whose newer ONNX
 runtime moves q8 vectors about 0.02 in cosine:
@@ -259,7 +263,7 @@ The Kempis numbers above are unchanged by the language work.
 The same Swete quotations, renumbered for Bibles translated from the Hebrew: each New Testament
 against its own Old Testament, and against the KJV Old Testament. Built by
 `fixtures/nt-ot-fr/scripts/build.py`; runs of 2026-11-10 (Italian and Arabic 2026-11-13) on the
-same Mac mini, bge-m3 q8, `--neighbours 1`, 269 links each:
+same Apple M2 Pro, bge-m3 q8, `--neighbours 1`, 269 links each:
 
 | Fixture | Bible | Languages | Embedding | Overlap | Fused R@1 / R@10 |
 |---|---|---|---|---|---|
@@ -288,7 +292,7 @@ with a public-domain English Bible. Tune `charGrams` and the fusion weights by e
 
 `hbo-parallels`: Chronicles, Isaiah, Obadiah and Deuteronomy against the passages they retell in
 Samuel–Kings, Psalms, Jeremiah and Exodus, 471 verse links, from the Open Scriptures Hebrew Bible
-(pointed text with cantillation). Run 2026-11-14 on the Mac mini, bge-m3 q8: R@10 453 for the
+(pointed text with cantillation). Run 2026-11-14 on an Apple M2 Pro, bge-m3 q8: R@10 453 for the
 embedder, 464 for words, 464 for character 3-grams; fused R@1 / R@10 448 / 464 (98.5%). The
 Chronicler copied closely, so this checks the Hebrew folding more than it tests recall of loose
 allusions.
@@ -325,7 +329,7 @@ allusions.
 
 ## License
 
-MIT. The fixture texts are public domain, except the Greek New Testament (SBLGNT, CC BY 4.0)
+MIT for the code. **The fixture data is not MIT**: see `fixtures/LICENSES.md`. The fixture texts are public domain, except the Greek New Testament (SBLGNT, CC BY 4.0)
 and Swete's Septuagint (First1KGreek, CC BY-SA 4.0) in `fixtures/lxx-nt`; the Sahidic Old
 Testament (CoptOT via Coptic Scriptorium, CC BY-SA 4.0) in `fixtures/sahidic-nt-ot`, whose New
 Testament text (Sahidica, academic use only) is rebuilt by script and not shipped; the GRETIL texts in

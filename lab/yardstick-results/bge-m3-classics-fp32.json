@@ -1,7 +1,7 @@
 {
  "model": "bge-m3-classics-fp32",
  "id": "bge-m3-classics",
- "local": "/Users/softwave/.cache/ligatura/onnx/",
+ "local": "~/.cache/ligatura/onnx/",
  "pooling": "cls",
  "dtype": "fp32",
  "results": [

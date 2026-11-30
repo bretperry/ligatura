@@ -15,7 +15,7 @@ ligatura eval fixtures/nt-ot-ar-en --neighbours 1
 
 ## Results
 
-Of 269 links (ar → en), `ligatura eval fixtures/nt-ot-ar-en --neighbours 1`, run 2026-11-13 on a Mac mini (Apple M2 Pro, 10 CPU cores), bge-m3 q8, no reranker. Time: under a minute; both texts were cached from `nt-ot-ar` and `nt-ot-fr-en`.
+Of 269 links (ar → en), `ligatura eval fixtures/nt-ot-ar-en --neighbours 1`, run 2026-11-13 on an Apple M2 Pro (10 CPU cores), bge-m3 q8, no reranker. Time: under a minute; both texts were cached from `nt-ot-ar` and `nt-ot-fr-en`.
 
 | Stage | R@1 | R@3 | R@5 | R@10 |
 |---|---|---|---|---|

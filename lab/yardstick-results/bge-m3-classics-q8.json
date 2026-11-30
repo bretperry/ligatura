@@ -1,7 +1,7 @@
 {
  "model": "bge-m3-classics-q8",
  "id": "bge-m3-classics",
- "local": "/Users/softwave/.cache/ligatura/onnx/",
+ "local": "~/.cache/ligatura/onnx/",
  "pooling": "cls",
  "dtype": "q8",
  "results": [

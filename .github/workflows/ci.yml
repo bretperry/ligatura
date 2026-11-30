@@ -1,5 +1,5 @@
 # Builds and tests every PR and every push to dev.
-# This repo is public, so GitHub-hosted runners are free, and a fork's PR never runs on the owner's machines.
+# This repo is public, so GitHub-hosted runners are free, and a fork's PR never runs on the maintainer's machines.
 name: CI
 
 on:

@@ -1,16 +1,17 @@
-#!/usr/bin/env bash
-# Downloads the 389 SAAo/SAA10 letter pages (Akkadian lines with their English translation) from
-# ORACC, then moves them to the NAS. Run once; build.py reads them from the NAS.
-#   bash fixtures/saao-akk-en/scripts/fetch.sh
-set -euo pipefail
-NAS_DIR=/volume1/NetBackup/ligatura-data/akkadian-fixtures
-TMP=$(mktemp -d)
-ids=$(ssh nas "ls $NAS_DIR/saa10/saao/saa10/corpusjson" 2>/dev/null | sed -n 's/^\(P[0-9]*\)\.json$/\1/p')
+#!/bin/sh
+# Downloads the SAAo/SAA10 letter pages (Akkadian lines with their English translation) from
+# ORACC into raw/ (git-ignored). Then: python3 -I scripts/build.py raw
+# The letter list comes from the project's JSON export; each page is fetched politely (0.3 s apart).
+set -eu
+cd "$(dirname "$0")/.."
+mkdir -p raw
+zip=$(mktemp "${TMPDIR:-/tmp}/saa10.XXXXXX")
+trap 'rm -f "$zip"' EXIT
+curl -fsSL -m 300 -o "$zip" https://oracc.museum.upenn.edu/json/saao-saa10.zip
+ids=$(unzip -Z1 "$zip" | sed -n 's|.*corpusjson/\(P[0-9]*\)\.json$|\1|p')
 n=0
 for id in $ids; do
-  curl -fsL -m 60 "https://oracc.museum.upenn.edu/saao/saa10/$id/html" -o "$TMP/$id.html" || echo "failed $id" >&2
-  n=$((n+1)); sleep 0.3
+  [ -s "raw/$id.html" ] || { curl -fsSL -m 60 "https://oracc.museum.upenn.edu/saao/saa10/$id/html" -o "raw/$id.html" || echo "failed $id" >&2; sleep 0.3; }
+  n=$((n+1))
 done
-echo "fetched $n pages"
-rsync -a "$TMP/" "nas:$NAS_DIR/saa10-html/"
-rm -rf "$TMP"
+echo "$n letters in raw/"

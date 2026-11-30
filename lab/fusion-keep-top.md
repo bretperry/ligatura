@@ -1,6 +1,6 @@
 # Fusion buried it: keep each list's top hits?
 
-TL;DR (2026-11-13, Mac mini M2 Pro, bge-m3 q8 / nomic for Kempis, `--neighbours 1`, rerank off):
+TL;DR (2026-11-13, Apple M2 Pro, bge-m3 q8 / nomic for Kempis, `--neighbours 1`, rerank off):
 
 - **Keeping each list's top n in the top 10 does not help.** Reserving slots loses R@10 overall
   (735 → 731 to 718 on dev); appending them gains 5 to 14 links of 2,624 for 0.2 to 3.5 more rows
@@ -130,7 +130,7 @@ Per language (best dev setting, then test):
 
 - **French passes, not adopted:** β1 k5, R@1 80 → 88 dev, 70 → 76 test; R@10 125 → 124, 100 → 102.
   Full eval: 164 / 205 / 212 / 226 at R@1 / 3 / 5 / 10, from 150 / 195 / 209 / 225. Added as a
-  profile field (`fr.blend`) in `523ecef`, then removed by the owner (2026-11-13): one fixture is
+  profile field (`fr.blend`) in `523ecef`, then removed (2026-11-13): one fixture is
   too thin to set a per-language default.
 - **Spanish: not adopted.** Best dev R@1 is +1 (75 → 76), within noise; test +3.
 - **Greek: not adopted.** Best dev R@1 + R@3 + R@10 (β0.5 k1 or β1 k5): R@1 dev +4, test +1
