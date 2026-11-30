@@ -25,6 +25,7 @@ export function makeReranker(spec: string, task = DEFAULT_TASK): Reranker | unde
   throw new Error(`unknown reranker "${spec}"; use qwen3-reranker-0.6b, api:<url>#<model>, chat:<base-url>#<model> or none`)
 }
 
+// The in-process reranker follows the repo's default branch; it is not pinned to a commit.
 // Qwen3-Reranker scores a pair as P("yes") for the next token after its fixed prompt.
 const QWEN_PREFIX = '<|im_start|>system\nJudge whether the Document meets the requirements based on the Query and the Instruct provided. Note that the answer can only be "yes" or "no".<|im_end|>\n<|im_start|>user\n'
 const QWEN_SUFFIX = '<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'

@@ -45,7 +45,8 @@ interface LocalModel {
 }
 
 // Query and document prefixes follow each model card. The revision is part of the cache key;
-// a commit hash there pins the model, 'main' follows the Hugging Face repo.
+// a commit hash there pins the model, 'main' follows the Hugging Face repo. The three English
+// models below still follow 'main' (not yet pinned); every multilingual model is pinned.
 export const LOCAL_EMBEDDERS: Record<string, LocalModel> = {
   'nomic-embed-text-v1.5': { id: 'nomic-ai/nomic-embed-text-v1.5', revision: 'main', pooling: 'mean', query: 'search_query: ', doc: 'search_document: ' },
   'bge-small-en-v1.5': { id: 'Xenova/bge-small-en-v1.5', revision: 'main', pooling: 'cls' },
