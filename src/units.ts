@@ -1,6 +1,7 @@
 // Units are the pieces a text is linked by: a verse, a sentence, a paragraph. Each has a stable ref.
 import { readFileSync } from 'node:fs'
 import { getLang, type Lang } from './lang/index.js'
+import { log } from './util.js'
 
 export interface Unit {
   ref: string
@@ -12,7 +13,10 @@ export type Split = 'auto' | 'sentence' | 'paragraph' | 'line'
 // JSONL ({"ref", "text"} per line) loads as is. Plain text splits into units numbered from 1:
 // "auto" means sentences.
 export function loadUnits(path: string, split: Split = 'auto', minWords = 1, lang: Lang = getLang('en')): Unit[] {
-  const raw = readFileSync(path, 'utf8')
+  let raw = readFileSync(path, 'utf8')
+  // A byte-order mark would stick to the first ref or word; U+FFFD means the file isn't UTF-8.
+  if (raw.charCodeAt(0) === 0xfeff) raw = raw.slice(1)
+  if (raw.includes('\ufffd')) log(`${path}: contains U+FFFD replacement characters; the file may not be UTF-8`)
   if (!path.endsWith('.jsonl')) return splitText(raw, split, minWords, lang).map((text, i) => ({ ref: String(i + 1), text }))
   const units: Unit[] = []
   const lineOf = new Map<string, number>()

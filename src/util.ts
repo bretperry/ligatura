@@ -13,6 +13,39 @@ export function log(msg: string, progress = false) {
   else if (!progress) process.stderr.write(`${process.stderr.isTTY ? '\r\x1b[K' : ''}${msg}\n`)
 }
 
+// Remote servers get this long per request (default 120 s; LIGATURA_TIMEOUT_MS overrides).
+const DEFAULT_TIMEOUT_MS = 120_000
+const ERROR_BODY_CHARS = 200
+export const timeoutMs = () => {
+  const n = Number(process.env.LIGATURA_TIMEOUT_MS)
+  return Number.isFinite(n) && n > 0 ? n : DEFAULT_TIMEOUT_MS
+}
+
+// An error body cut to one short line: a server may return a page of HTML or echo the request.
+export const clip = (s: string, max = ERROR_BODY_CHARS) => {
+  const t = s.replace(/\s+/g, ' ').trim()
+  return t.length > max ? `${t.slice(0, max)}…` : t
+}
+
+// POST JSON and read JSON back. Times out, and names the server and status on failure.
+export async function postJson(url: string, headers: Record<string, string>, body: unknown): Promise<unknown> {
+  let res: Response
+  try {
+    res = await fetch(url, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', ...headers },
+      body: JSON.stringify(body),
+      signal: AbortSignal.timeout(timeoutMs()),
+    })
+  } catch (err) {
+    const e = err as Error
+    if (e.name === 'TimeoutError') throw new Error(`${url}: no reply within ${timeoutMs() / 1000} s (set LIGATURA_TIMEOUT_MS to wait longer)`)
+    throw new Error(`${url}: ${e.message}`)
+  }
+  if (!res.ok) throw new Error(`${url}: ${res.status} ${clip(await res.text().catch(() => ''))}`)
+  return res.json()
+}
+
 export const dot = (a: Float32Array, b: Float32Array) => {
   let s = 0
   for (let i = 0; i < a.length; i++) s += a[i] * b[i]

@@ -6,7 +6,7 @@ import { evaluate, formatEval } from './eval.js'
 import { LANGS, MULTILINGUAL_EMBEDDER } from './lang/index.js'
 import { link, resolve, toLinks, DEFAULTS } from './link.js'
 import { loadGloss, loadUnits, type Split } from './units.js'
-import { setQuiet } from './util.js'
+import { checkInt, log, setQuiet } from './util.js'
 
 const HELP = `ligatura: find where one text quotes, paraphrases or alludes to another.
 
@@ -81,9 +81,8 @@ function fail(msg: string): never {
 const int = (name: string, min: number) => {
   const s = values[name as keyof typeof values] as string | undefined
   if (s === undefined) return undefined
-  const n = Number(s)
-  if (s.trim() === '' || !Number.isInteger(n) || n < min) fail(`--${name} must be a whole number of at least ${min}, got "${s}"`)
-  return n
+  if (s.trim() === '') fail(`--${name} must be a whole number of at least ${min}, got ""`)
+  try { return checkInt(`--${name}`, Number(s), min) } catch (err) { return fail((err as Error).message) }
 }
 const real = (name: string) => {
   const s = values[name as keyof typeof values] as string | undefined
@@ -95,39 +94,50 @@ const real = (name: string) => {
 const SPLITS = ['auto', 'sentence', 'paragraph', 'line']
 const [cmd, ...args] = positionals
 setQuiet(!!values.quiet)
+if (values.version) {
+  console.log((JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8')) as { version: string }).version)
+  process.exit(0)
+}
+if (values.help || !cmd) {
+  console.log(HELP)
+  process.exit(0)
+}
 const opts = {
   embed: values.embed, rerank: values.rerank, pool: int('pool', 1), task: values.task,
   lang: values.lang, sourceLang: values['source-lang'], targetLang: values['target-lang'],
   rerankFuse: values['rerank-fuse'] === 'replace' ? ('replace' as const) : real('rerank-fuse'), pairs: values.pairs, runs: values.runs, runsWeight: real('runs-weight'), runsGate: int('runs-gate', 1),
 }
+
+if (cmd === 'link' && args.length !== 2) fail(`link needs <source> <target>, got ${args.length} argument${args.length === 1 ? '' : 's'}; run "ligatura --help"`)
+if (cmd === 'eval' && args.length !== 1) fail(`eval needs <fixture-dir>, got ${args.length} argument${args.length === 1 ? '' : 's'}; run "ligatura --help"`)
+if (cmd !== 'link' && cmd !== 'eval') fail(`unknown command "${cmd}"; use link or eval (run "ligatura --help")`)
+
 let run: ReturnType<typeof resolve>
 try { run = resolve(opts) } catch (err) { fail((err as Error).message) }
 
-if (values.version) {
-  console.log((JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8')) as { version: string }).version)
-} else if (values.help || !cmd) {
-  console.log(HELP)
-} else if (cmd === 'link' && args.length === 2) {
+if (cmd === 'link') {
   const split = (values.split ?? 'auto') as Split
   if (!SPLITS.includes(split)) fail(`--split must be one of ${SPLITS.join(', ')}, got "${split}"`)
   const minWords = int('min-words', 1) ?? 1
   const top = int('top', 0) ?? 3
+  if (top === 0) log('ligatura: --top 0 keeps no links; the output will be empty')
   const minScore = real('min-score')
   try {
     const source = loadUnits(args[0], split, minWords, run.source)
     const target = loadUnits(args[1], split, minWords, run.target)
     const gloss = values.gloss ? loadGloss(values.gloss) : undefined
-    for await (const r of link(source, target, { ...opts, gloss })) {
-      for (const l of toLinks(r, target, { ...opts, gloss, top, minScore })) process.stdout.write(`${JSON.stringify(l)}\n`)
+    if (!source.length) log(`ligatura: ${args[0]} has no units; the output will be empty`)
+    if (!target.length) log(`ligatura: ${args[1]} has no units; the output will be empty`)
+    if (source.length && target.length) {
+      for await (const r of link(source, target, { ...opts, gloss })) {
+        for (const l of toLinks(r, target, { ...opts, gloss, top, minScore })) process.stdout.write(`${JSON.stringify(l)}\n`)
+      }
     }
   } catch (err) {
     fail((err as Error).message)
   }
-} else if (cmd === 'eval' && args.length === 1) {
+} else {
   const neighbours = int('neighbours', 0)
   const e = await evaluate(args[0], { ...opts, neighbours, glossFile: values.gloss }).catch((err: Error) => fail(err.message))
   console.log(values.json ? JSON.stringify(e, null, 1) : formatEval(e))
-} else {
-  console.error(HELP)
-  process.exit(2)
 }

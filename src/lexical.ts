@@ -28,7 +28,9 @@ export function lexicalScorer(docs: string[], lang: Lang = getLang('en')) {
   const vec = (s: string): Vec => {
     const v = new Map<string, number>()
     for (const w of stems(s, lang)) v.set(w, (v.get(w) ?? 0) + idf(w))
-    return { v, norm: Math.hypot(...v.values()) || 1 }
+    let sq = 0
+    for (const x of v.values()) sq += x * x
+    return { v, norm: Math.sqrt(sq) || 1 }
   }
   const cos = (a: Vec, b: Vec) => {
     let sum = 0
