@@ -147,7 +147,7 @@ backend, since the scales differ.
   the in-process reranker reads them.
 - **Cache:** vectors from the built-in models are cached in `~/.cache/ligatura` (or
   `LIGATURA_CACHE`), private to your user, keyed by model, prefixes and text. Vectors from a
-  server aren't cached, since a server can change the model behind a name. `LIGATURA_NO_CACHE=1`
+  server aren't cached, since a server can change the model behind a name. `LIGATURA_TIMEOUT_MS` (default 120000) sets how long a remote server may take per request. `LIGATURA_NO_CACHE=1`
   turns the cache off.
 
 ## Measure before you trust it

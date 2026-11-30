@@ -8,7 +8,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { lexicalScorer } from '../dist/index.js'
 import { loadUnits } from '../dist/units.js'
-import { clip, postJson } from '../dist/util.js'
+import { clip, postJson, timeoutMs } from '../dist/util.js'
 
 const tmp = () => mkdtempSync(join(tmpdir(), 'ligatura-test-'))
 const cli = (...args) => spawnSync(process.execPath, [new URL('../dist/cli.js', import.meta.url).pathname, ...args], { encoding: 'utf8' })
@@ -54,14 +54,60 @@ test('loadUnits strips a UTF-8 byte-order mark', () => {
   assert.equal(loadUnits(t)[0].text, 'Hello there.')
 })
 
-test('loadUnits warns on U+FFFD', () => {
-  const f = join(tmp(), 'bad.txt')
-  writeFileSync(f, 'Caf� au lait.')
+const stderrOf = (fn) => {
   const seen = []
   const orig = process.stderr.write
-  process.stderr.write = (s) => { seen.push(String(s)); return true }
-  try { loadUnits(f) } finally { process.stderr.write = orig }
-  assert.match(seen.join(''), /U\+FFFD/)
+  process.stderr.write = (x) => { seen.push(String(x)); return true }
+  try { fn() } finally { process.stderr.write = orig }
+  return seen.join('')
+}
+
+test('loadUnits warns on invalid UTF-8 but not on a literal U+FFFD', () => {
+  const bad = join(tmp(), 'bad.txt')
+  writeFileSync(bad, Buffer.from([0x43, 0x61, 0x66, 0xe9, 0x20, 0x61, 0x75, 0x2e]))
+  assert.match(stderrOf(() => loadUnits(bad)), /not valid UTF-8/)
+  const ok = join(tmp(), 'ok.txt')
+  writeFileSync(ok, 'A replacement mark \ufffd is valid text.')
+  assert.equal(stderrOf(() => loadUnits(ok)), '')
+})
+
+test('loadGloss strips a BOM', async () => {
+  const { loadGloss } = await import('../dist/units.js')
+  const f = join(tmp(), 'g.jsonl')
+  writeFileSync(f, '\ufeff{"ref":"1","text":"x"}\n')
+  assert.equal(loadGloss(f)[0].ref, '1')
+})
+
+test('postJson reports a timeout when the body stalls after the headers', async () => {
+  process.env.LIGATURA_TIMEOUT_MS = '200'
+  try {
+    await withServer((_, res) => { res.writeHead(200, { 'content-type': 'application/json' }); res.write('{"a":'); }, async (url) => {
+      await assert.rejects(postJson(url, {}, {}), /no reply within 0\.2 s/)
+    })
+  } finally { delete process.env.LIGATURA_TIMEOUT_MS }
+})
+
+test('postJson stops reading an endless error body', async () => {
+  const chunk = 'x'.repeat(16384)
+  await withServer((_, res) => {
+    res.statusCode = 500
+    const t = setInterval(() => { if (!res.write(chunk)) return }, 1)
+    res.on('close', () => clearInterval(t))
+  }, async (url) => {
+    const t0 = Date.now()
+    await assert.rejects(postJson(url, {}, {}), (e) => e.message.includes('500') && e.message.length < 400)
+    assert.ok(Date.now() - t0 < 5000)
+  })
+})
+
+test('LIGATURA_TIMEOUT_MS is validated', () => {
+  for (const bad of ['abc', '0', '-5', '1e10']) {
+    process.env.LIGATURA_TIMEOUT_MS = bad
+    assert.equal(timeoutMs(), 120000, bad)
+  }
+  process.env.LIGATURA_TIMEOUT_MS = '2500'
+  assert.equal(timeoutMs(), 2500)
+  delete process.env.LIGATURA_TIMEOUT_MS
 })
 
 test('lexicalScorer handles a unit with very many distinct words', () => {
@@ -99,4 +145,11 @@ test('cli: empty input and --top 0 warn', () => {
   assert.equal(r.status, 0)
   assert.match(r.stderr, /--top 0 keeps no links/)
   assert.match(r.stderr, /has no units/)
+})
+
+test('cli: the empty-input warning survives --quiet', () => {
+  const d = tmp()
+  writeFileSync(join(d, 's.txt'), '')
+  writeFileSync(join(d, 't.txt'), '')
+  assert.match(cli('link', join(d, 's.txt'), join(d, 't.txt'), '--quiet').stderr, /has no units/)
 })

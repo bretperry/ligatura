@@ -7,19 +7,27 @@ let quiet = false
 export const setQuiet = (q: boolean) => { quiet = q }
 
 // Progress goes to stderr so stdout stays clean JSONL. Progress lines overwrite each other on a TTY.
-export function log(msg: string, progress = false) {
-  if (quiet) return
+// force: a warning that must show even with --quiet.
+export function log(msg: string, progress = false, force = false) {
+  if (quiet && !force) return
   if (progress && process.stderr.isTTY) process.stderr.write(`\r\x1b[K${msg}`)
   else if (!progress) process.stderr.write(`${process.stderr.isTTY ? '\r\x1b[K' : ''}${msg}\n`)
 }
 
-// Remote servers get this long per request (default 120 s; LIGATURA_TIMEOUT_MS overrides).
+// Remote servers get this long per request (default 120 s; LIGATURA_TIMEOUT_MS overrides it).
 const DEFAULT_TIMEOUT_MS = 120_000
+const MAX_TIMEOUT_MS = 2_147_483_647 // setTimeout's limit
+const MAX_BODY_BYTES = 65_536 // an error body is read this far, then the stream is cancelled
 const ERROR_BODY_CHARS = 200
-export const timeoutMs = () => {
-  const n = Number(process.env.LIGATURA_TIMEOUT_MS)
-  return Number.isFinite(n) && n > 0 ? n : DEFAULT_TIMEOUT_MS
+export function timeoutMs(): number {
+  const raw = process.env.LIGATURA_TIMEOUT_MS
+  if (raw === undefined || raw === '') return DEFAULT_TIMEOUT_MS
+  const n = Number(raw)
+  if (Number.isFinite(n) && n > 0 && n <= MAX_TIMEOUT_MS) return n
+  if (!warnedTimeout) { warnedTimeout = true; log(`ligatura: LIGATURA_TIMEOUT_MS="${raw}" must be 1 to ${MAX_TIMEOUT_MS}; using ${DEFAULT_TIMEOUT_MS}`) }
+  return DEFAULT_TIMEOUT_MS
 }
+let warnedTimeout = false
 
 // An error body cut to one short line: a server may return a page of HTML or echo the request.
 export const clip = (s: string, max = ERROR_BODY_CHARS) => {
@@ -27,23 +35,41 @@ export const clip = (s: string, max = ERROR_BODY_CHARS) => {
   return t.length > max ? `${t.slice(0, max)}…` : t
 }
 
-// POST JSON and read JSON back. Times out, and names the server and status on failure.
-export async function postJson(url: string, headers: Record<string, string>, body: unknown): Promise<unknown> {
-  let res: Response
+// At most MAX_BODY_BYTES of a response as text; the rest of the stream is dropped.
+async function readCapped(res: Response): Promise<string> {
+  if (!res.body) return ''
+  const reader = res.body.getReader()
+  const chunks: Uint8Array[] = []
+  let n = 0
   try {
-    res = await fetch(url, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', ...headers },
-      body: JSON.stringify(body),
-      signal: AbortSignal.timeout(timeoutMs()),
-    })
-  } catch (err) {
-    const e = err as Error
-    if (e.name === 'TimeoutError') throw new Error(`${url}: no reply within ${timeoutMs() / 1000} s (set LIGATURA_TIMEOUT_MS to wait longer)`)
-    throw new Error(`${url}: ${e.message}`)
+    while (n < MAX_BODY_BYTES) {
+      const { done, value } = await reader.read()
+      if (done) break
+      chunks.push(value)
+      n += value.length
+    }
+  } finally {
+    await reader.cancel().catch(() => {})
   }
-  if (!res.ok) throw new Error(`${url}: ${res.status} ${clip(await res.text().catch(() => ''))}`)
-  return res.json()
+  return new TextDecoder().decode(Buffer.concat(chunks).subarray(0, MAX_BODY_BYTES))
+}
+
+// POST JSON and read JSON back. Times out (the body read included), and names the server and
+// status on failure.
+export async function postJson(url: string, headers: Record<string, string>, body: unknown): Promise<unknown> {
+  const signal = AbortSignal.timeout(timeoutMs())
+  try {
+    const res = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', ...headers }, body: JSON.stringify(body), signal })
+    if (!res.ok) {
+      const text = await readCapped(res).catch(() => '')
+      throw new Error(`${url}: ${res.status} ${clip(text)}`)
+    }
+    return await res.json()
+  } catch (err) {
+    if (signal.aborted) throw new Error(`${url}: no reply within ${timeoutMs() / 1000} s (set LIGATURA_TIMEOUT_MS, in milliseconds, to wait longer)`)
+    const e = err as Error
+    throw new Error(e.message.startsWith(url) ? e.message : `${url}: ${e.message}`)
+  }
 }
 
 export const dot = (a: Float32Array, b: Float32Array) => {

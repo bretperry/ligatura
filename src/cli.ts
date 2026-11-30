@@ -49,7 +49,8 @@ Options
 Defaults run locally and need no account. Models download on first use and are cached.
 API keys for remote servers: LIGATURA_EMBED_API_KEY and LIGATURA_RERANK_API_KEY, or
 LIGATURA_API_KEY when only one server needs a key. Keys go only over https, or to localhost.
-LIGATURA_NO_CACHE=1 turns off the vector cache.`
+LIGATURA_NO_CACHE=1 turns off the vector cache. LIGATURA_TIMEOUT_MS sets how long a remote
+server may take per request (default 120000).`
 
 let parsed: ReturnType<typeof parseOpts>
 try {
@@ -120,14 +121,14 @@ if (cmd === 'link') {
   if (!SPLITS.includes(split)) fail(`--split must be one of ${SPLITS.join(', ')}, got "${split}"`)
   const minWords = int('min-words', 1) ?? 1
   const top = int('top', 0) ?? 3
-  if (top === 0) log('ligatura: --top 0 keeps no links; the output will be empty')
+  if (top === 0) log('ligatura: --top 0 keeps no links; the output will be empty', false, true)
   const minScore = real('min-score')
   try {
     const source = loadUnits(args[0], split, minWords, run.source)
     const target = loadUnits(args[1], split, minWords, run.target)
     const gloss = values.gloss ? loadGloss(values.gloss) : undefined
-    if (!source.length) log(`ligatura: ${args[0]} has no units; the output will be empty`)
-    if (!target.length) log(`ligatura: ${args[1]} has no units; the output will be empty`)
+    if (!source.length) log(`ligatura: ${args[0]} has no units; the output will be empty`, false, true)
+    if (!target.length) log(`ligatura: ${args[1]} has no units; the output will be empty`, false, true)
     if (source.length && target.length) {
       for await (const r of link(source, target, { ...opts, gloss })) {
         for (const l of toLinks(r, target, { ...opts, gloss, top, minScore })) process.stdout.write(`${JSON.stringify(l)}\n`)

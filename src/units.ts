@@ -13,10 +13,16 @@ export type Split = 'auto' | 'sentence' | 'paragraph' | 'line'
 // JSONL ({"ref", "text"} per line) loads as is. Plain text splits into units numbered from 1:
 // "auto" means sentences.
 export function loadUnits(path: string, split: Split = 'auto', minWords = 1, lang: Lang = getLang('en')): Unit[] {
-  let raw = readFileSync(path, 'utf8')
-  // A byte-order mark would stick to the first ref or word; U+FFFD means the file isn't UTF-8.
+  // A byte-order mark would stick to the first ref or word; bytes that aren't UTF-8 decode to U+FFFD.
+  const bytes = readFileSync(path)
+  let raw: string
+  try {
+    raw = new TextDecoder('utf-8', { fatal: true, ignoreBOM: false }).decode(bytes)
+  } catch {
+    log(`${path}: is not valid UTF-8; invalid bytes become U+FFFD`, false, true)
+    raw = bytes.toString('utf8')
+  }
   if (raw.charCodeAt(0) === 0xfeff) raw = raw.slice(1)
-  if (raw.includes('\ufffd')) log(`${path}: contains U+FFFD replacement characters; the file may not be UTF-8`)
   if (!path.endsWith('.jsonl')) return splitText(raw, split, minWords, lang).map((text, i) => ({ ref: String(i + 1), text }))
   const units: Unit[] = []
   const lineOf = new Map<string, number>()
