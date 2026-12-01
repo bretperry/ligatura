@@ -48,6 +48,17 @@
   .lab th, .lab td { border: 1px solid var(--paper-edge); padding: 4px 8px; text-align: left; }
   .lab .warn { border-left: 4px solid var(--paper-accent); padding: .3rem .8rem; margin: .8rem 0; }
   .lab pre { background: transparent; border: 1px solid var(--paper-edge); border-radius: 2px; }
+  .copy { user-select: none; -webkit-user-select: none; }
+
+  /* Aside: plan B, edge case, exegesis. Inset, quiet, collapsed, clearly not for everyone. */
+  .aside { margin: 1.6rem 0 1.6rem 1.2rem; border-left: 2px solid var(--rule); padding-left: 1rem; color: var(--muted); font-size: 16px; line-height: 1.55; }
+  .aside > summary { cursor: pointer; list-style: none; font: 600 12px/1.4 system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+  .aside > summary::-webkit-details-marker { display: none; }
+  .aside > summary::before { content: "+ "; }
+  .aside[open] > summary::before { content: "– "; }
+  .aside .why { font-weight: 400; text-transform: none; letter-spacing: 0; opacity: .85; }
+  .aside pre { background: transparent; border: 1px dashed var(--rule); font-size: 14px; }
+  .aside[open] > summary { margin-bottom: .6rem; }
   footer { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--rule); padding-top: 1rem; margin-top: 3rem; }
 
   ul, ol { padding-left: 1.2rem; } li { margin: .35rem 0; }
@@ -60,6 +71,15 @@
   .lab svg text { fill: var(--paper-ink); font: 12px ui-monospace, Menlo, monospace; }
   .lab svg .bar { fill: var(--paper-accent); } .lab svg .axis { stroke: var(--paper-edge); }
   .lab > summary { border-bottom: 0; } .lab[open] > summary { border-bottom: 1.5px dashed var(--paper-edge); }
+  .copy { user-select: none; -webkit-user-select: none; }
+  .aside { margin: 1.6rem 0 1.6rem 1.2rem; border-left: 2px solid var(--rule); padding-left: 1rem; color: var(--muted); font-size: 16px; line-height: 1.55; }
+  .aside > summary { cursor: pointer; list-style: none; font: 600 12px/1.4 system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+  .aside > summary::-webkit-details-marker { display: none; }
+  .aside > summary::before { content: "+ "; }
+  .aside[open] > summary::before { content: "– "; }
+  .aside .why { font-weight: 400; text-transform: none; letter-spacing: 0; opacity: .85; }
+  .aside pre { background: transparent; border: 1px dashed var(--rule); font-size: 14px; }
+  .aside[open] > summary { margin-bottom: .6rem; }
   .lab .tab::before { content: "▸ "; } .lab[open] .tab::before { content: "▾ "; }
 </style>
 </head>
@@ -89,7 +109,19 @@
   <p>The install command is the same on macOS, Linux and Windows (in PowerShell or Command Prompt):</p>
   <pre><code>npm install -g ligatura</code></pre>
   <p class="says">Adds the <code>ligatura</code> command. Check with <code>ligatura --version</code>, which prints <code>0.2.1</code> at the time of writing.</p>
-  <p>Prefer not to install? Put <code>npx</code> in front of any command below, as in <code>npx ligatura --version</code>.</p>
+  <details class="aside">
+    <summary>Skip the install: use npx <span class="why">· only if you cannot or will not install globally</span></summary>
+    <p>Put <code>npx</code> in front of any command below, as in <code>npx ligatura --version</code>.</p>
+  </details>
+  <details class="aside">
+    <summary>Plan B: build from source <span class="why">· only if the install above fails or you need the newest code</span></summary>
+    <pre><code>git clone https://github.com/bretperry/ligatura
+cd ligatura
+npm install
+npm run build
+node dist/cli.js --version</code></pre>
+    <p>Then run <code>node dist/cli.js</code> wherever these pages say <code>ligatura</code>.</p>
+  </details>
 
   <h2>Your first example</h2>
   <p>A text is a file with one unit per line. Each line is JSON with a <code>ref</code> (any name you like for that unit) and its <code>text</code>. Save these two files.</p>
@@ -108,7 +140,11 @@
   <h2>Keep only the strong links</h2>
   <pre><code>ligatura link poem.jsonl bible.jsonl --top 1 --min-score 0.7</code></pre>
   <p class="says">Prints only the <code>JHN.8.12</code> link. Its <code>score</code> is 0.759; the harbour line scored 0.562 and is dropped.</p>
-  <p>The score is a similarity, not a probability. Try a few thresholds on your own texts to find one that suits them.</p>
+  <p>Try a few thresholds on your own texts to find one that suits them.</p>
+  <details class="aside">
+    <summary>Why the score is not a percentage <span class="why">· for the curious</span></summary>
+    <p>It measures how close two passages are in meaning and wording, not how likely a link is to be right. Compare scores only within one run.</p>
+  </details>
 
   <h2>Reading one link</h2>
   <p>Each output line is one suggested link, written as JSON. Here is the first one, spread over lines:</p>
@@ -122,10 +158,13 @@
  "status": "suggested",     // always this: you confirm it
  "date": "2026-12-01"}</code></pre>
   <p class="says">A plain description of the real output. The line also has a <code>method</code> field naming the model used.</p>
-  <p>To print it as a short list instead, pipe it through a one-line script:</p>
-  <pre><code>ligatura link poem.jsonl bible.jsonl --top 1 --min-score 0.7 --quiet \
+  <details class="aside">
+    <summary>Shortcut: print links as a short list <span class="why">· for scripting, optional</span></summary>
+    <p>Pipe the output through a one-line script:</p>
+    <pre><code>ligatura link poem.jsonl bible.jsonl --top 1 --min-score 0.7 --quiet \
   | node -e 'for (const l of require("fs").readFileSync(0,"utf8").trim().split("\n")) { const k = JSON.parse(l); console.log(k.source, "->", k.target, k.shared.join(",")) }'</code></pre>
   <p class="says">Prints <code>1 -&gt; JHN.8.12 walk,darkness</code>. <code>--quiet</code> hides the progress messages. To keep results, add <code>&gt; links.jsonl</code> to any command.</p>
+  </details>
 
   <h2>The settings people change</h2>
   <ul>
@@ -153,45 +192,65 @@ ligatura link essay.txt bible.jsonl --split paragraph --top 1 --min-score 0.7</c
   <p class="says">Save as <code>tgt.jsonl</code>.</p>
   <pre><code>ligatura link --lang la src.jsonl tgt.jsonl --top 1</code></pre>
   <p class="says">Links <code>1</code> to <code>JHN.1.1</code> with a score of 0.966. The shared words are shown in a simplified form (<code>uerbum</code> for <i>verbum</i>), because ligatura folds spelling variants together. The first run downloads a larger model, about 540 MB.</p>
-  <p>For a text and its translation, name each side:</p>
+  <details class="aside">
+    <summary>Two languages: a text and its translation <span class="why">· only if your two texts are in different languages</span></summary>
+    <p>Name each side:</p>
   <pre><code>ligatura link --source-lang la --target-lang en src.jsonl en.jsonl --top 1</code></pre>
   <p class="says">With <code>en.jsonl</code> holding English lines (John 1:1 and Genesis 1:1), it links <code>1</code> to <code>JHN.1.1</code>, score 0.841, with no shared words, because Latin and English share none. The meaning model does the matching.</p>
-  <p>Supported codes: <code>en</code> English, <code>la</code> Latin, <code>grc</code> Ancient Greek, <code>sa</code> Sanskrit, <code>fr</code> French, <code>es</code> Spanish, <code>it</code> Italian, <code>de</code> German, <code>ar</code> Arabic, <code>akk</code> Akkadian (transliteration), <code>lzh</code> Classical Chinese, <code>syc</code> Syriac, <code>hbo</code> Biblical Hebrew, <code>cop</code> Coptic.</p>
+  </details>
+  <details class="aside">
+    <summary>All language codes <span class="why">· only if your language is not Latin</span></summary>
+    
+    <p>Supported codes: <code>en</code> English, <code>la</code> Latin, <code>grc</code> Ancient Greek, <code>sa</code> Sanskrit, <code>fr</code> French, <code>es</code> Spanish, <code>it</code> Italian, <code>de</code> German, <code>ar</code> Arabic, <code>akk</code> Akkadian (transliteration), <code>lzh</code> Classical Chinese, <code>syc</code> Syriac, <code>hbo</code> Biblical Hebrew, <code>cop</code> Coptic.</p>
+  </details>
 
-  <h2>Check it on your own examples</h2>
+  <details class="aside">
+    <summary>Check your results with eval <span class="why">· only if you already know some correct links</span></summary>
+    
   <p>Have a few links you already know are right? Put them in a folder with the two texts and a <code>gold.jsonl</code> of answers, and <code>eval</code> reports how many ligatura finds. Make a folder <code>mini</code> holding <code>poem.jsonl</code> renamed to <code>source.jsonl</code>, <code>bible.jsonl</code> renamed to <code>target.jsonl</code>, and this <code>gold.jsonl</code>:</p>
   <pre><code>{"source":"1","target":"JHN.8.12"}</code></pre>
   <p class="says">Save as <code>mini/gold.jsonl</code>.</p>
   <pre><code>ligatura eval mini --quiet</code></pre>
   <p class="says">Prints a table of <code>R@1</code>, <code>R@3</code>, <code>R@5</code> and <code>R@10</code>: the number of known links found in the top 1, 3, 5 and 10 results. Here every cell is <code>1</code> of the 1 gold link.</p>
+  
+  </details>
 
   <h2>If something goes wrong</h2>
   <ul>
     <li><b>The file name is wrong.</b> <code>ligatura: ENOENT: no such file or directory, open 'nope.jsonl'</code>. Check the name and the folder you are in (<code>ls</code> on macOS and Linux, <code>dir</code> on Windows).</li>
     <li><b>A ref repeats.</b> <code>dup.jsonl:2: ref "a" already used on line 1; refs must be unique</code>. Give every line its own <code>ref</code>.</li>
     <li><b>A setting is not a number.</b> <code>--min-score must be a number, got "high"</code>. Use a number such as <code>0.7</code>.</li>
-    <li><b>The first run seems stuck.</b> It is downloading a model, once. Later runs reuse it.</li>
-    <li><b>Command not found after installing.</b> Close and reopen the terminal, or run it as <code>npx ligatura</code>.</li>
   </ul>
-  <p>Each error above exits with code 2 and prints nothing to stdout.</p>
+  <details class="aside">
+    <summary>Other hiccups <span class="why">· platform quirks, only if you hit them</span></summary>
+    <ul>
+      <li><b>The first run seems stuck.</b> It is downloading a model, once. Later runs reuse it.</li>
+      <li><b>Command not found after installing.</b> Close and reopen the terminal, or run it as <code>npx ligatura</code>.</li>
+      <li>Each error above exits with code 2 and prints nothing to stdout.</li>
+    </ul>
+  </details>
 
   <h2>Update and remove</h2>
   <pre><code>npm update -g ligatura</code></pre>
   <p class="says">Moves to the newest version. Check with <code>ligatura --version</code>.</p>
   <pre><code>npm uninstall -g ligatura</code></pre>
-  <p class="says">Removes the command. Downloaded models stay in <code>~/.cache/ligatura</code> (or the folder named by <code>LIGATURA_CACHE</code>); delete that folder to get the space back.</p>
+  <p class="says">Removes the command.</p>
+  <details class="aside">
+    <summary>Free the disk space <span class="why">· only if you want the downloaded models gone</span></summary>
+    <p>Models stay in <code>~/.cache/ligatura</code> (or the folder named by <code>LIGATURA_CACHE</code>). Delete that folder to get the space back.</p>
+  </details>
 
   <h2>Where next</h2>
   <ul>
-    <li><code>ligatura --help</code> lists every option, including ones for your own model servers and a reranker.</li>
+    <li><code>ligatura --help</code> lists every option, including rare ones.</li>
     <li>Wondering how often it finds the right link, and where it fails? Open the lab notes below.</li>
     <li>Source and issues: <a href="https://github.com/bretperry/ligatura">github.com/bretperry/ligatura</a>.</li>
   </ul>
 
   <details class="lab" id="lab-notes">
     <summary>
-      <span class="tab">Lab notes · for the curious · the real fun</span>
-      <span class="skip">Optional: method, test results, limits and warnings. A learner can skip this and lose nothing from the tutorial above.</span>
+      <span class="tab">Lab notes · optional · for the curious</span>
+      <span class="skip">Method, test results, limits and warnings. You can skip this and still use everything above.</span>
     </summary>
     <div class="body">
       <p class="meta">Numbers come from this repo's README.md and lab files as of 2026-12-01, with the run dates they give. "Measured" = run by the maintainer, as recorded there. "Derived" = percentages computed on this page from those counts. "Inferred" is marked where it applies.</p>
