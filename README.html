@@ -80,6 +80,9 @@
   .aside .why { font-weight: 400; text-transform: none; letter-spacing: 0; opacity: .85; }
   .aside pre { background: transparent; border: 1px dashed var(--rule); font-size: 14px; }
   .aside[open] > summary { margin-bottom: .6rem; }
+  .epigraph { margin: 2.4rem 0 1.2rem; padding: .2rem 0 .2rem 1.2rem; border-left: 3px solid var(--accent); }
+  .epigraph p.line { font-size: 1.7rem; line-height: 1.3; font-style: italic; margin: 0 0 .4rem; }
+  .epigraph cite { color: var(--muted); font-size: .95rem; font-style: normal; }
   .lab .tab::before { content: "▸ "; } .lab[open] .tab::before { content: "▾ "; }
 </style>
 </head>
@@ -88,6 +91,24 @@
   <h1>ligatura</h1>
   <p class="tagline">Find where one text quotes, paraphrases or alludes to another.</p>
   <p><a href="#lab-notes">How well does it work? → lab notes</a></p>
+
+  <blockquote class="epigraph" style="margin-left:0">
+    <p class="line">Manibus, o, date lilia plenis</p>
+    <cite>Dante, <i>Purgatorio</i> XXX.21, singing Virgil's own line from the <i>Aeneid</i></cite>
+  </blockquote>
+  <p>Near the top of Mount Purgatory, Beatrice arrives and Dante's guide Virgil, who has led him all the way from hell, vanishes. Angels greet her with two Latin lines. The first, <em>Benedictus qui venis</em>, is the crowd's cry to Christ in the Gospel of Matthew, with one word bent to address her. The second is Virgil's, word for word, from the <em>Aeneid</em>: his own voice, ringing out as he leaves.</p>
+  <p>Finding a hidden line like that is what ligatura does. Here it is on those two lines. Save them as <code>dante.jsonl</code>:</p>
+  <pre><code>{"ref":"Purg.30.19","text":"Benedictus qui venis"}
+{"ref":"Purg.30.21","text":"Manibus, o, date lilia plenis"}</code></pre>
+  <p class="says">Save as <code>dante.jsonl</code>.</p>
+  <p>And a small library to search, saved as <code>library.jsonl</code>: the Gospel verse, the <em>Aeneid</em> line, and a decoy from Genesis.</p>
+  <pre><code>{"ref":"Matt.21.9 (Vulgate)","text":"Benedictus qui venit in nomine Domini"}
+{"ref":"Aeneid.6.883","text":"manibus date lilia plenis"}
+{"ref":"Gen.1.1 (Vulgate)","text":"In principio creavit Deus caelum et terram"}</code></pre>
+  <p class="says">Save as <code>library.jsonl</code>.</p>
+  <pre><code>ligatura link --lang la dante.jsonl library.jsonl --top 1 --min-score 0.7</code></pre>
+  <p class="says">Prints two links. <code>Purg.30.21</code> finds <code>Aeneid.6.883</code> with a score of 0.906 and four shared words, <code>manibus date lilia plenis</code>. <code>Purg.30.19</code> finds the Gospel verse (0.787); only <code>benedictus</code> is shared, since Dante wrote <i>venis</i> where Matthew has <i>venit</i>. The Genesis decoy is never chosen. The first run downloads a larger model (about 540 MB), because the texts are Latin.</p>
+  <p>The rest of this page uses small English examples, so you can follow along quickly.</p>
 
   <h2>What it is</h2>
   <p>You give ligatura two texts. For each sentence (or verse, or paragraph) of the first, it looks through the second for passages that echo it, and tells you why it thinks so.</p>
