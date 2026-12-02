@@ -33,7 +33,7 @@ ligatura eval fixtures/sahidic-nt-ot --neighbours 1
 | Retrieval, no embedder vote | 125 | 154 | 162 | 178 |
 | Retrieval, as shipped (character overlap alone) | 141 | 169 | 182 | 196 |
 
-Of 251 links, `--neighbours 1`. Run 2026-11-14 on the Mac mini (10 cores) with bge-m3 q8; embedding
+Of 251 links, `--neighbours 1`. Run 2026-11-14 on an Apple M2 Pro (10 cores) with bge-m3 q8; embedding
 the 20,036 target verses took 8,797 s under heavy load (later runs read the cache). Fused, 78% of
 the quotations are in the top 10.
 

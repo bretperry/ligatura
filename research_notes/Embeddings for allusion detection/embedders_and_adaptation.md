@@ -90,7 +90,7 @@ Reasoning-oriented synthetic data gives the largest gains reported anywhere (+15
 ### Inferences
 - `lab/finetune.py` trains on parallel translations (anchor = English, positive = original). That teaches cross-lingual equivalence, not allusion. The highest-value change is a **ReMixer-style synthetic allusion set**: an LLM (local or server) reads a source passage and writes a later-style passage that *alludes* to it (shared image/motif/argument, few shared words), plus distractors that share words but not the motif. Then mine negatives with the current pipeline and filter with an LLM judge.
 - Use a **mixed negative pool** (in-batch + mined hard + query-conditioned random), per Loci Similes; exclude known true parallels from mined negatives to avoid false negatives.
-- Keep LoRA on top layers (already in the script): it fits the 24 GB Mac. Per the heavy-work rule, training runs belong on the Mac mini, not the MacBook.
+- Keep LoRA on top layers (already in the script): it fits the 24 GB Mac. Run training on a dedicated machine.
 - Matryoshka loss is cheap to add (sentence-transformers MatryoshkaLoss wrapping MNRL) if index size matters; no allusion-specific evidence for it.
 - TSDAE/MLM domain pretraining on historical text: GPL's +1.4 suggests modest gains; lower priority.
 
@@ -150,7 +150,7 @@ In order of expected gain per unit of effort: (1) bge-m3 multi-vector reranking 
 ### Inferences
 1. **Rerank fused top-k with bge-m3 multi-vector (MaxSim) scores**, and lemmatize the lexical channel where possible. No new model; addresses the pooling weakness directly.
 2. **Add Qwen3-Embedding-0.6B (q8 ONNX) with a query-side allusion instruction** as a dense channel; A/B instruction phrasings. EmbeddingGemma-300M (q8/fp32, not fp16) as the lighter alternative.
-3. **Fine-tune on synthetic allusion pairs** (LLM-written allusive rewrites + lexical-overlap distractors, LLM-judged), with mixed negatives at ≥1:5, LoRA top layers; extend `lab/finetune.py` beyond parallel translations. Run on the Mac mini. Highest ceiling, most work.
+3. **Fine-tune on synthetic allusion pairs** (LLM-written allusive rewrites + lexical-overlap distractors, LLM-judged), with mixed negatives at ≥1:5, LoRA top layers; extend `lab/finetune.py` beyond parallel translations. Run on a dedicated machine. Highest ceiling, most work.
 4. **Opt-in LLM motif/argument expansion** via the OpenAI-compatible server path, as an extra RRF list.
 5. **Late chunking** of verses within their passage as an optional mode.
 - Watch-list: Reason-ModernColBERT / SmallReason-ColBERT (English-only reasoning ColBERTs), jina v5-nano (license), Granite R2 311M (Apache-likely, retrieval 65.2).

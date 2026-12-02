@@ -22,7 +22,7 @@ ligatura eval fixtures/saao-akk-en --neighbours 1
 |---|---|---|---|---|
 | Embedding only (bge-m3) | 36 | 72 | 103 | 141 |
 
-Of 1,944 links, `--neighbours 1`. Run 2026-11-15 on a Mac mini (10 CPU cores), bge-m3 q8; it
+Of 1,944 links, `--neighbours 1`. Run 2026-11-15 on an Apple M2 Pro (10 CPU cores), bge-m3 q8; it
 took 94 s to embed the English and 210 s the Akkadian. That is 1.9% at R@1 and 7.3% at R@10.
 bge-m3 has seen little Akkadian transliteration, and many letters repeat the same formulas
 (greetings, "may Nabû and Marduk bless the king"), so neighbouring passages look alike.
@@ -41,7 +41,7 @@ project's page for each letter (`https://oracc.museum.upenn.edu/saao/saa10/<P nu
 I did not find a separate licence statement for them, so check the project's terms before
 redistributing beyond this fixture.
 
-`scripts/fetch.sh` downloads the 389 pages to the NAS; `scripts/build.py` writes the three
+`scripts/fetch.sh` downloads the 389 pages to `raw/` (git-ignored); `scripts/build.py raw` writes the three
 files from them. The raw pages are not in the repository.
 
 ## Known problems

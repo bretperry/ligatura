@@ -30,7 +30,7 @@ ligatura eval fixtures/hbo-parallels
 | Character overlap only (3-grams) | 441 | 460 | 463 | 464 |
 | Retrieval (embedding + both overlaps) | 448 | 461 | 462 | 464 |
 
-Of 471 links, `--neighbours 0`. Run 2026-11-14 on a Mac mini (Apple M2 Pro, 10 CPU cores) with
+Of 471 links, `--neighbours 0`. Run 2026-11-14 on an Apple M2 Pro (10 CPU cores) with
 bge-m3 q8: 46 minutes, nearly all of it embedding the 9,959 target verses once. Fused, 98.5% of
 the links are in the top 10. Character 3-grams beat 4-grams (R@1 445, overlap alone) and
 5-grams (430), so the profile uses 3: Hebrew words are short once the vowels are gone. Of the

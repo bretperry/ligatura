@@ -6,7 +6,7 @@
 Itihasa (Aralikatte et al., WAT 2021; Apache-2.0) pairs 93,000 shlokas of the Ramayana and
 Mahabharata with M. N. Dutt's English. Only its test split is used. scripts/queries.txt and
 scripts/pool.txt name the rows: the 500 queries and 4,500 distractors of the yardstick in
-ligatura-multilingual/lab (seed 20261108; shlokas of 20-600 characters, English of 20-900,
+the lab/ directory (seed 20261108; shlokas of 20-600 characters, English of 20-900,
 duplicate Sanskrit dropped), so a model fine-tuned on Itihasa's train split stays clean here.
 
 source.jsonl: the 500 query shlokas, Devanagari, ref "test.<row>".

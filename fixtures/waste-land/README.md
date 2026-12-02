@@ -22,7 +22,7 @@ ligatura eval fixtures/waste-land --neighbours 1 --gloss target-en.jsonl
 ## Results
 
 Retrieval only (no reranker), recall of 64 links at 1 / 3 / 5 / 10. The `--gloss` columns are
-from 2026-11-15 on a Mac mini (Apple M2 Pro, transformers.js 4.3.2), after word overlap began
+from 2026-11-15 on an Apple M2 Pro (transformers.js 4.3.2), after word overlap began
 scoring each translation as its own text and keeping the better of the two
 (`docs/decisions/2026-11-15-fusion-and-gloss.md`). Before that change the default scored
 14 / 18 / 19 / 22 and 21 / 28 / 29 / 33. Cells marked * are from 2026-11-09 and 2026-11-10 on an
@@ -204,7 +204,7 @@ By language: en 31,225 · it 9,475 · fr 5,054 · de 521 · la 224 · grc-Latn 1
 
 ## Missing or weaker than wanted
 
-Downloads were limited to the hosts in the owner's sandbox allowlist: Gutenberg, archive.org,
+Downloads were limited to the hosts in the build sandbox's allowlist: Gutenberg, archive.org,
 GitHub and Perseus. Wikisource, The Latin Library and GRETIL were not reachable.
 
 - **Wagner in German:** the archive.org scans of the *Sämtliche Schriften* are Fraktur, and their
