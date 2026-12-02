@@ -103,7 +103,7 @@ test('postJson stops reading an endless error body', async () => {
 test('LIGATURA_TIMEOUT_MS is validated', () => {
   for (const bad of ['abc', '0', '-5', '1e10']) {
     process.env.LIGATURA_TIMEOUT_MS = bad
-    assert.equal(timeoutMs(), 120000, bad)
+    assert.throws(() => timeoutMs(), /LIGATURA_TIMEOUT_MS must be/, bad)
   }
   process.env.LIGATURA_TIMEOUT_MS = '2500'
   assert.equal(timeoutMs(), 2500)

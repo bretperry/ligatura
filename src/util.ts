@@ -14,20 +14,8 @@ export function log(msg: string, progress = false, force = false) {
   else if (!progress) process.stderr.write(`${process.stderr.isTTY ? '\r\x1b[K' : ''}${msg}\n`)
 }
 
-// Remote servers get this long per request (default 120 s; LIGATURA_TIMEOUT_MS overrides it).
-const DEFAULT_TIMEOUT_MS = 120_000
-const MAX_TIMEOUT_MS = 2_147_483_647 // setTimeout's limit
 const MAX_BODY_BYTES = 65_536 // an error body is read this far, then the stream is cancelled
 const ERROR_BODY_CHARS = 200
-export function timeoutMs(): number {
-  const raw = process.env.LIGATURA_TIMEOUT_MS
-  if (raw === undefined || raw === '') return DEFAULT_TIMEOUT_MS
-  const n = Number(raw)
-  if (Number.isFinite(n) && n > 0 && n <= MAX_TIMEOUT_MS) return n
-  if (!warnedTimeout) { warnedTimeout = true; log(`ligatura: LIGATURA_TIMEOUT_MS="${raw}" must be 1 to ${MAX_TIMEOUT_MS}; using ${DEFAULT_TIMEOUT_MS}`) }
-  return DEFAULT_TIMEOUT_MS
-}
-let warnedTimeout = false
 
 // An error body cut to one short line: a server may return a page of HTML or echo the request.
 export const clip = (s: string, max = ERROR_BODY_CHARS) => {
@@ -57,7 +45,8 @@ async function readCapped(res: Response): Promise<string> {
 // POST JSON and read JSON back. Times out (the body read included), and names the server and
 // status on failure.
 export async function postJson(url: string, headers: Record<string, string>, body: unknown): Promise<unknown> {
-  const signal = AbortSignal.timeout(timeoutMs())
+  const ms = timeoutMs()
+  const signal = AbortSignal.timeout(ms)
   try {
     const res = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', ...headers }, body: JSON.stringify(body), signal })
     if (!res.ok) {
@@ -66,7 +55,7 @@ export async function postJson(url: string, headers: Record<string, string>, bod
     }
     return await res.json()
   } catch (err) {
-    if (signal.aborted) throw new Error(`${url}: no reply within ${timeoutMs() / 1000} s (set LIGATURA_TIMEOUT_MS, in milliseconds, to wait longer)`)
+    if (signal.aborted) throw new Error(`${url}: no reply within ${ms / 1000} s; raise LIGATURA_TIMEOUT_MS if the server is just slow`)
     const e = err as Error
     throw new Error(e.message.startsWith(url) ? e.message : `${url}: ${e.message}`)
   }
@@ -122,3 +111,14 @@ export function fuseWeighted(lists: [Float32Array, number][]): Float32Array {
 }
 
 export const topK = (scores: Float32Array, k: number) => [...scores.keys()].sort((a, b) => scores[b] - scores[a]).slice(0, k)
+
+// Longest a server may take to answer one request, in ms. LIGATURA_TIMEOUT_MS overrides it; a
+// local chat judge reading a full pool can need minutes.
+export const DEFAULT_TIMEOUT_MS = 300_000
+export function timeoutMs(): number {
+  const raw = process.env.LIGATURA_TIMEOUT_MS
+  if (raw === undefined) return DEFAULT_TIMEOUT_MS
+  const n = Number(raw)
+  if (raw.trim() === '' || !Number.isInteger(n) || n < 1 || n > 2_147_483_647) throw new Error(`LIGATURA_TIMEOUT_MS must be a whole number of milliseconds (1 to 2147483647), got "${raw}"`)
+  return n
+}

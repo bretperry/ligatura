@@ -133,8 +133,9 @@ function chatJudge(spec: string, task: string): Reranker {
       const body = (await postJson(url, auth('rerank', url), { model, temperature: 0, messages: [{ role: 'user', content: JUDGE(task, query, candidates) }] })) as { choices?: { message?: { content?: unknown } }[] }
       const content = body.choices?.[0]?.message?.content
       const refs = judgeRefs(typeof content === 'string' ? content : '', candidates.map((c) => c.ref))
-      if (!refs) log(`judge: unreadable reply for ${query.ref}`)
-      return candidates.map((c) => { const k = (refs ?? []).indexOf(c.ref); return k < 0 ? 0 : 1 - k / 100 })
+      // Scoring every candidate 0 would drop links under --min-score without a word.
+      if (!refs) throw new Error(`${url}: the judge's reply for ${query.ref} has no {"refs": [...]} object; try a larger model or --rerank none`)
+      return candidates.map((c) => { const k = refs.indexOf(c.ref); return k < 0 ? 0 : 1 - k / 100 })
     },
   }
 }
