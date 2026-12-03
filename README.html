@@ -359,7 +359,7 @@ cd ligatura
 npm install
 npm run build
 node dist/cli.js eval fixtures/kempis-gospels --neighbours 1</code></pre>
-      <p><code>eval</code> reads a fixture directory (<code>source.jsonl</code>, <code>target.jsonl</code>, <code>gold.jsonl</code>) and prints recall at 1, 3, 5 and 10. For another fixture, use the same command with that <code>fixtures/…</code> directory and the language flags in its README. Fusion experiments: <code>node lab/keep-top.mjs &lt;fixture&gt; [--grid]</code>. Versions: Node 20+, transformers.js ^4.3.2 (package.json).</p>
+      <p><code>eval</code> reads a fixture directory (<code>source.jsonl</code>, <code>target.jsonl</code>, <code>gold.jsonl</code>) and prints recall at 1, 3, 5 and 10. For another fixture, use the same command with that <code>fixtures/…</code> directory and the language flags in its README. The fusion experiments are written up in <a href="lab/fusion-keep-top.md">lab/fusion-keep-top.md</a>; the script that ran them is no longer in the repo. Versions: Node 20+, transformers.js ^4.3.2 (package.json).</p>
     </div>
   </details>
 
