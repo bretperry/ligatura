@@ -32,7 +32,7 @@ ligatura eval fixtures/augustine-vulgate --neighbours 1
 
 Embedding and fused rows re-run 2026-11-13 under transformers.js 4.3.2.
 
-Of 713 scored links (after the corrections below), `--neighbours 1`. Run 2026-11-10 on a Mac mini (Apple M2 Pro, 10 CPU cores) with bge-m3 q8, from cached vectors (the first run, 2026-11-09, took 929 s, nearly all of it embedding the 35,837 verses).
+Of 713 scored links (after the corrections below), `--neighbours 1`. Run 2026-11-10 on an Apple M2 Pro (10 CPU cores) with bge-m3 q8, from cached vectors (the first run, 2026-11-09, took 929 s, nearly all of it embedding the 35,837 verses).
 Fused, 65% are in the top 10 (56% before character overlap, 62% before the corrections).
 
 ### What the misses are

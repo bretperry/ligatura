@@ -7,10 +7,58 @@ let quiet = false
 export const setQuiet = (q: boolean) => { quiet = q }
 
 // Progress goes to stderr so stdout stays clean JSONL. Progress lines overwrite each other on a TTY.
-export function log(msg: string, progress = false) {
-  if (quiet) return
+// force: a warning that must show even with --quiet.
+export function log(msg: string, progress = false, force = false) {
+  if (quiet && !force) return
   if (progress && process.stderr.isTTY) process.stderr.write(`\r\x1b[K${msg}`)
   else if (!progress) process.stderr.write(`${process.stderr.isTTY ? '\r\x1b[K' : ''}${msg}\n`)
+}
+
+const MAX_BODY_BYTES = 65_536 // an error body is read this far, then the stream is cancelled
+const ERROR_BODY_CHARS = 200
+
+// An error body cut to one short line: a server may return a page of HTML or echo the request.
+export const clip = (s: string, max = ERROR_BODY_CHARS) => {
+  const t = s.replace(/\s+/g, ' ').trim()
+  return t.length > max ? `${t.slice(0, max)}…` : t
+}
+
+// At most MAX_BODY_BYTES of a response as text; the rest of the stream is dropped.
+async function readCapped(res: Response): Promise<string> {
+  if (!res.body) return ''
+  const reader = res.body.getReader()
+  const chunks: Uint8Array[] = []
+  let n = 0
+  try {
+    while (n < MAX_BODY_BYTES) {
+      const { done, value } = await reader.read()
+      if (done) break
+      chunks.push(value)
+      n += value.length
+    }
+  } finally {
+    await reader.cancel().catch(() => {})
+  }
+  return new TextDecoder().decode(Buffer.concat(chunks).subarray(0, MAX_BODY_BYTES))
+}
+
+// POST JSON and read JSON back. Times out (the body read included), and names the server and
+// status on failure.
+export async function postJson(url: string, headers: Record<string, string>, body: unknown): Promise<unknown> {
+  const ms = timeoutMs()
+  const signal = AbortSignal.timeout(ms)
+  try {
+    const res = await fetch(url, { method: 'POST', headers: { 'content-type': 'application/json', ...headers }, body: JSON.stringify(body), signal })
+    if (!res.ok) {
+      const text = await readCapped(res).catch(() => '')
+      throw new Error(`${url}: ${res.status} ${clip(text)}`)
+    }
+    return await res.json()
+  } catch (err) {
+    if (signal.aborted) throw new Error(`${url}: no reply within ${ms / 1000} s; raise LIGATURA_TIMEOUT_MS if the server is just slow`)
+    const e = err as Error
+    throw new Error(e.message.startsWith(url) ? e.message : `${url}: ${e.message}`)
+  }
 }
 
 export const dot = (a: Float32Array, b: Float32Array) => {
@@ -63,3 +111,14 @@ export function fuseWeighted(lists: [Float32Array, number][]): Float32Array {
 }
 
 export const topK = (scores: Float32Array, k: number) => [...scores.keys()].sort((a, b) => scores[b] - scores[a]).slice(0, k)
+
+// Longest a server may take to answer one request, in ms. LIGATURA_TIMEOUT_MS overrides it; a
+// local chat judge reading a full pool can need minutes.
+export const DEFAULT_TIMEOUT_MS = 300_000
+export function timeoutMs(): number {
+  const raw = process.env.LIGATURA_TIMEOUT_MS
+  if (raw === undefined) return DEFAULT_TIMEOUT_MS
+  const n = Number(raw)
+  if (raw.trim() === '' || !Number.isInteger(n) || n < 1 || n > 2_147_483_647) throw new Error(`LIGATURA_TIMEOUT_MS must be a whole number of milliseconds (1 to 2147483647), got "${raw}"`)
+  return n
+}

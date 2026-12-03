@@ -1,7 +1,7 @@
-"""Build the Akkadian-to-English fixture from the SAAo/SAA10 letter pages on the NAS.
+"""Build the Akkadian-to-English fixture from the SAAo/SAA10 letter pages.
 
-    bash scripts/fetch.sh                              # downloads the 389 pages to the NAS
-    python3 -I scripts/build.py PAGES_DIR              # writes source.jsonl, target.jsonl, gold.jsonl
+    bash scripts/fetch.sh                              # downloads the 389 pages to raw/
+    python3 -I scripts/build.py raw                    # writes source.jsonl, target.jsonl, gold.jsonl
 
 PAGES_DIR holds P<id>.html, one ORACC page per letter (https://oracc.museum.upenn.edu/saao/saa10/<id>/html).
 Each page prints the transliterated lines in a table; a translation cell spans the rows of the

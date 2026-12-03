@@ -23,7 +23,7 @@ ligatura eval fixtures/ghazali-quran
 | Retrieval (fused; embedder votes 0, see below) | 401 | 483 | 503 | 510 |
 | Retrieval, equal votes (before 2026-11-14) | 253 | 334 | 358 | 399 |
 
-Of 526 links, `--neighbours 0`. Run 2026-11-14 on the Mac mini (first embedding pass 100 minutes,
+Of 526 links, `--neighbours 0`. Run 2026-11-14 on the same Apple M2 Pro (first embedding pass 100 minutes,
 shared load), bge-m3 q8. Word overlap alone finds 97% in the top 10; 16 links are outside the
 overlap top 10 (not examined).
 
