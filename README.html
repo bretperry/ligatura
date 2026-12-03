@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ligatura</title>
+<meta name="description" content="Find where one text quotes, paraphrases or alludes to another. Local models, no account.">
+<style>
+  :root {
+    --bg: #fbfaf7; --ink: #23221f; --muted: #6b6860; --accent: #9b2c3f; --code-bg: #f1eee7; --rule: #e4e0d6;
+    --paper: #f3efdc; --paper-line: #d9d2ae; --paper-ink: #2c2a1e; --paper-accent: #8a4b14; --paper-edge: #8c8660;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17181a; --ink: #e8e6e0; --muted: #9a978e; --accent: #e58a99; --code-bg: #232427; --rule: #2d2f33;
+      --paper: #26261b; --paper-line: #3a3a28; --paper-ink: #e6e3c6; --paper-accent: #e0a96a; --paper-edge: #6f6b4a;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #17181a; --ink: #e8e6e0; --muted: #9a978e; --accent: #e58a99; --code-bg: #232427; --rule: #2d2f33;
+    --paper: #26261b; --paper-line: #3a3a28; --paper-ink: #e6e3c6; --paper-accent: #e0a96a; --paper-edge: #6f6b4a;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.65 Georgia, "Iowan Old Style", serif; }
+  main { max-width: 44rem; margin: 0 auto; padding: 4rem 16px; }
+  h1 { font-size: 2.6rem; line-height: 1.1; margin: 0 0 .4rem; }
+  h2 { font-size: 1.5rem; margin: 3rem 0 .6rem; }
+  .tagline { color: var(--muted); font-size: 1.2rem; margin: 0 0 2rem; }
+  a { color: var(--accent); }
+  pre { position: relative; background: var(--code-bg); border-radius: 8px; padding: 1rem; overflow-x: auto; font: 15px/1.5 ui-monospace, Menlo, monospace; }
+  code { font-family: ui-monospace, Menlo, monospace; font-size: .92em; }
+  .says { color: var(--muted); font-size: .95rem; margin-top: -.4rem; }
+  .copy { position: absolute; top: 6px; right: 6px; font: 12px system-ui; padding: 2px 8px; border: 1px solid var(--rule); border-radius: 6px; background: var(--bg); color: var(--muted); cursor: pointer; }
+
+  /* Section 2: utility paper */
+  .lab { margin: 4rem 0 2rem; position: relative; border: 1.5px solid var(--paper-edge); border-radius: 4px; color: var(--paper-ink);
+    background-color: var(--paper);
+    background-image: linear-gradient(var(--paper-line) 1px, transparent 1px), linear-gradient(90deg, var(--paper-line) 1px, transparent 1px);
+    background-size: 24px 24px; font: 15px/1.6 ui-monospace, Menlo, monospace; box-shadow: 4px 4px 0 var(--paper-edge); }
+  .lab > summary { cursor: pointer; padding: 1rem 1.2rem; list-style: none; background: var(--paper); border-bottom: 1.5px dashed var(--paper-edge); }
+  .lab > summary::-webkit-details-marker { display: none; }
+  .lab .tab { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--paper-accent); }
+  .lab .skip { display: block; font-size: 13px; opacity: .8; }
+  .lab .body { padding: 1rem 1.2rem 1.4rem; background: color-mix(in srgb, var(--paper) 88%, transparent); }
+  .lab h3 { margin: 1.6rem 0 .4rem; color: var(--paper-accent); text-transform: uppercase; font-size: 14px; letter-spacing: .06em; }
+  .lab .scroll { overflow-x: auto; }
+  .lab table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  .lab th, .lab td { border: 1px solid var(--paper-edge); padding: 4px 8px; text-align: left; }
+  .lab .warn { border-left: 4px solid var(--paper-accent); padding: .3rem .8rem; margin: .8rem 0; }
+  .lab pre { background: transparent; border: 1px solid var(--paper-edge); border-radius: 2px; }
+  .copy { user-select: none; -webkit-user-select: none; }
+
+  /* Aside: plan B, edge case, exegesis. Inset, quiet, collapsed, clearly not for everyone. */
+  .aside { margin: 1.6rem 0 1.6rem 1.2rem; border-left: 2px solid var(--rule); padding-left: 1rem; color: var(--muted); font-size: 16px; line-height: 1.55; }
+  .aside > summary { cursor: pointer; list-style: none; font: 600 12px/1.4 system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+  .aside > summary::-webkit-details-marker { display: none; }
+  .aside > summary::before { content: "+ "; }
+  .aside[open] > summary::before { content: "– "; }
+  .aside .why { font-weight: 400; text-transform: none; letter-spacing: 0; opacity: .85; }
+  .aside pre { background: transparent; border: 1px dashed var(--rule); font-size: 14px; }
+  .aside[open] > summary { margin-bottom: .6rem; }
+  footer { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--rule); padding-top: 1rem; margin-top: 3rem; }
+
+  ul, ol { padding-left: 1.2rem; } li { margin: .35rem 0; }
+  .lab p { margin: .5rem 0; } .lab ul, .lab ol { padding-left: 1.1rem; }
+  .lab code { font-size: 13px; }
+  .lab .meta { font-size: 12.5px; opacity: .85; }
+  .lab table { min-width: 30rem; }
+  .lab td, .lab th { vertical-align: top; }
+  .lab svg { width: 100%; height: auto; display: block; min-width: 30rem; }
+  .lab svg text { fill: var(--paper-ink); font: 12px ui-monospace, Menlo, monospace; }
+  .lab svg .bar { fill: var(--paper-accent); } .lab svg .axis { stroke: var(--paper-edge); }
+  .lab > summary { border-bottom: 0; } .lab[open] > summary { border-bottom: 1.5px dashed var(--paper-edge); }
+  .copy { user-select: none; -webkit-user-select: none; }
+  .aside { margin: 1.6rem 0 1.6rem 1.2rem; border-left: 2px solid var(--rule); padding-left: 1rem; color: var(--muted); font-size: 16px; line-height: 1.55; }
+  .aside > summary { cursor: pointer; list-style: none; font: 600 12px/1.4 system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+  .aside > summary::-webkit-details-marker { display: none; }
+  .aside > summary::before { content: "+ "; }
+  .aside[open] > summary::before { content: "– "; }
+  .aside .why { font-weight: 400; text-transform: none; letter-spacing: 0; opacity: .85; }
+  .aside pre { background: transparent; border: 1px dashed var(--rule); font-size: 14px; }
+  .aside[open] > summary { margin-bottom: .6rem; }
+  .epigraph { margin: 2.4rem 0 1.2rem; padding: .2rem 0 .2rem 1.2rem; border-left: 3px solid var(--accent); }
+  .epigraph p.line { font-size: 1.7rem; line-height: 1.3; font-style: italic; margin: 0 0 .4rem; }
+  .epigraph cite { color: var(--muted); font-size: .95rem; font-style: normal; }
+  .lab .tab::before { content: "▸ "; } .lab[open] .tab::before { content: "▾ "; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ligatura</h1>
+  <p class="tagline">Find where one text quotes, paraphrases or alludes to another.</p>
+  <p><a href="#lab-notes">How well does it work? → lab notes</a></p>
+
+  <blockquote class="epigraph" style="margin-left:0">
+    <p class="line">Manibus, o, date lilia plenis</p>
+    <cite>Dante, <i>Purgatorio</i> XXX.21, singing Virgil's own line from the <i>Aeneid</i></cite>
+  </blockquote>
+  <p>Near the top of Mount Purgatory, Beatrice arrives and Dante's guide Virgil, who has led him all the way from hell, vanishes. Angels greet her with two Latin lines. The first, <em>Benedictus qui venis</em>, is the crowd's cry to Christ in the Gospel of Matthew, with one word bent to address her. The second is Virgil's, word for word, from the <em>Aeneid</em>: his own voice, ringing out as he leaves.</p>
+  <p>Finding a hidden line like that is what ligatura does. Here it is on those two lines. Save them as <code>dante.jsonl</code>:</p>
+  <pre><code>{"ref":"Purg.30.19","text":"Benedictus qui venis"}
+{"ref":"Purg.30.21","text":"Manibus, o, date lilia plenis"}</code></pre>
+  <p class="says">Save as <code>dante.jsonl</code>.</p>
+  <p>And a small library to search, saved as <code>library.jsonl</code>: the Gospel verse, the <em>Aeneid</em> line, and a decoy from Genesis.</p>
+  <pre><code>{"ref":"Matt.21.9 (Vulgate)","text":"Benedictus qui venit in nomine Domini"}
+{"ref":"Aeneid.6.883","text":"manibus date lilia plenis"}
+{"ref":"Gen.1.1 (Vulgate)","text":"In principio creavit Deus caelum et terram"}</code></pre>
+  <p class="says">Save as <code>library.jsonl</code>.</p>
+  <pre><code>ligatura link --lang la dante.jsonl library.jsonl --top 1 --min-score 0.7</code></pre>
+  <p class="says">Prints two links. <code>Purg.30.21</code> finds <code>Aeneid.6.883</code> with a score of 0.906 and four shared words, <code>manibus date lilia plenis</code>. <code>Purg.30.19</code> finds the Gospel verse (0.787); only <code>benedictus</code> is shared, since Dante wrote <i>venis</i> where Matthew has <i>venit</i>. The Genesis decoy is never chosen. The first run downloads a larger model (about 540 MB), because the texts are Latin.</p>
+  <p>The rest of this page uses small English examples, so you can follow along quickly.</p>
+
+  <h2>What it is</h2>
+  <p>You give ligatura two texts. For each sentence (or verse, or paragraph) of the first, it looks through the second for passages that echo it, and tells you why it thinks so.</p>
+  <p>An <em>echo</em> can be a direct quotation, a paraphrase, or a looser allusion. Scholars hunt for these by hand. ligatura gives you a list of candidates to check.</p>
+  <p>It only suggests. A person confirms every link.</p>
+
+  <h2>Why you might want it</h2>
+  <ul>
+    <li>You are reading a book and want to know which Bible verses it leans on.</li>
+    <li>You are comparing two authors and want the shared lines.</li>
+    <li>You work with Latin, Greek, Hebrew, Sanskrit and other languages. It reads fourteen (listed below).</li>
+    <li>It runs on your own machine. No account, no API key. The models download once.</li>
+  </ul>
+
+  <h2>Install</h2>
+  <p>You need Node 20 or later. Check yours:</p>
+  <pre><code>node --version</code></pre>
+  <p class="says">Prints a version such as <code>v22.4.0</code>. If it is older than 20 or the command is not found, install Node from nodejs.org first.</p>
+  <p>The install command is the same on macOS, Linux and Windows (in PowerShell or Command Prompt):</p>
+  <pre><code>npm install -g ligatura</code></pre>
+  <p class="says">Adds the <code>ligatura</code> command. Check with <code>ligatura --version</code>, which prints <code>0.2.1</code> at the time of writing.</p>
+  <details class="aside">
+    <summary>Skip the install: use npx <span class="why">· only if you cannot or will not install globally</span></summary>
+    <p>Put <code>npx</code> in front of any command below, as in <code>npx ligatura --version</code>.</p>
+  </details>
+  <details class="aside">
+    <summary>Plan B: build from source <span class="why">· only if the install above fails or you need the newest code</span></summary>
+    <pre><code>git clone https://github.com/bretperry/ligatura
+cd ligatura
+npm install
+npm run build
+node dist/cli.js --version</code></pre>
+    <p>Then run <code>node dist/cli.js</code> wherever these pages say <code>ligatura</code>.</p>
+  </details>
+
+  <h2>Your first example</h2>
+  <p>A text is a file with one unit per line. Each line is JSON with a <code>ref</code> (any name you like for that unit) and its <code>text</code>. Save these two files.</p>
+  <pre><code>{"ref":"1","text":"Whoever follows me will not walk in darkness."}
+{"ref":"2","text":"The weather was mild and the harbour was quiet."}</code></pre>
+  <p class="says">Save as <code>poem.jsonl</code>.</p>
+  <pre><code>{"ref":"JHN.8.12","text":"I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life."}
+{"ref":"GEN.1.1","text":"In the beginning God created the heaven and the earth."}
+{"ref":"PSA.23.1","text":"The Lord is my shepherd; I shall not want."}</code></pre>
+  <p class="says">Save as <code>bible.jsonl</code>.</p>
+  <p>Now ask which lines of <code>poem.jsonl</code> echo something in <code>bible.jsonl</code>:</p>
+  <pre><code>ligatura link poem.jsonl bible.jsonl --top 1</code></pre>
+  <p class="says">Prints one JSON link per line. Line 1 links to <code>JHN.8.12</code> and shares the words <code>walk</code> and <code>darkness</code>. The first run downloads a model, so it takes a moment.</p>
+  <p>Line 2 gets a link too, to <code>PSA.23.1</code>, with no shared words. Nothing in this small Bible matches a quiet harbour, but ligatura always hands back its best guess. The next step filters that out.</p>
+
+  <h2>Keep only the strong links</h2>
+  <pre><code>ligatura link poem.jsonl bible.jsonl --top 1 --min-score 0.7</code></pre>
+  <p class="says">Prints only the <code>JHN.8.12</code> link. Its <code>score</code> is 0.759; the harbour line scored 0.562 and is dropped.</p>
+  <p>Try a few thresholds on your own texts to find one that suits them.</p>
+  <details class="aside">
+    <summary>Why the score is not a percentage <span class="why">· for the curious</span></summary>
+    <p>It measures how close two passages are in meaning and wording, not how likely a link is to be right. Compare scores only within one run.</p>
+  </details>
+
+  <h2>Reading one link</h2>
+  <p>Each output line is one suggested link, written as JSON. Here is the first one, spread over lines:</p>
+  <pre><code>{"source": "1",            // the unit from your first file
+ "target": "JHN.8.12",      // the unit it echoes in your second file
+ "rank": 1,                 // 1 = best match for this source unit
+ "score": 0.759,            // overall similarity; higher is closer
+ "dense": 0.759,            // the meaning-based part of the score
+ "lex": 0.463,              // the shared-words part
+ "shared": ["walk", "darkness"],   // the words behind the match
+ "status": "suggested",     // always this: you confirm it
+ "date": "2026-12-01"}</code></pre>
+  <p class="says">A plain description of the real output. The line also has a <code>method</code> field naming the model used.</p>
+  <details class="aside">
+    <summary>Shortcut: print links as a short list <span class="why">· for scripting, optional</span></summary>
+    <p>Pipe the output through a one-line script:</p>
+    <pre><code>ligatura link poem.jsonl bible.jsonl --top 1 --min-score 0.7 --quiet \
+  | node -e 'for (const l of require("fs").readFileSync(0,"utf8").trim().split("\n")) { const k = JSON.parse(l); console.log(k.source, "->", k.target, k.shared.join(",")) }'</code></pre>
+  <p class="says">Prints <code>1 -&gt; JHN.8.12 walk,darkness</code>. <code>--quiet</code> hides the progress messages. To keep results, add <code>&gt; links.jsonl</code> to any command.</p>
+  </details>
+
+  <h2>The settings people change</h2>
+  <ul>
+    <li><code>--top n</code>: how many links to keep per source unit (default 3).</li>
+    <li><code>--min-score x</code>: drop links scoring below <code>x</code>.</li>
+    <li><code>--split sentence|paragraph|line</code>: how to cut plain text into units (default <code>sentence</code>).</li>
+    <li><code>--lang</code>, <code>--source-lang</code>, <code>--target-lang</code>: the text's language (default <code>en</code>).</li>
+  </ul>
+  <p>For example, two links per line, with a loose threshold:</p>
+  <pre><code>ligatura link poem.jsonl bible.jsonl --top 2 --min-score 0.5 --quiet</code></pre>
+  <p class="says">Prints four lines: for source 1, <code>JHN.8.12</code> (score 0.759) then <code>PSA.23.1</code> (0.615); for source 2, <code>PSA.23.1</code> (0.562) then <code>JHN.8.12</code> (0.536).</p>
+
+  <h2>Plain text works too</h2>
+  <p>No JSONL? Give it a plain text file. Blank lines separate paragraphs. Here each paragraph becomes a unit.</p>
+  <pre><code>printf 'He that followeth me shall not walk in darkness.\n\nThe weather was mild.\n' > essay.txt
+ligatura link essay.txt bible.jsonl --split paragraph --top 1 --min-score 0.7</code></pre>
+  <p class="says">Prints one link, from paragraph <code>1</code> to <code>JHN.8.12</code>. Without <code>--split</code>, ligatura splits into sentences. Refs are the unit numbers.</p>
+
+  <h2>Other languages</h2>
+  <p>Add <code>--lang</code> when both texts are in one language. Save a Latin line as <code>src.jsonl</code> and two Latin verses as <code>tgt.jsonl</code>:</p>
+  <pre><code>{"ref":"1","text":"In principio erat Verbum, et Verbum erat apud Deum."}</code></pre>
+  <p class="says">Save as <code>src.jsonl</code>.</p>
+  <pre><code>{"ref":"JHN.1.1","text":"In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum."}
+{"ref":"GEN.1.1","text":"In principio creavit Deus caelum et terram."}</code></pre>
+  <p class="says">Save as <code>tgt.jsonl</code>.</p>
+  <pre><code>ligatura link --lang la src.jsonl tgt.jsonl --top 1</code></pre>
+  <p class="says">Links <code>1</code> to <code>JHN.1.1</code> with a score of 0.966. The shared words are shown in a simplified form (<code>uerbum</code> for <i>verbum</i>), because ligatura folds spelling variants together. The first run downloads a larger model, about 540 MB.</p>
+  <details class="aside">
+    <summary>Two languages: a text and its translation <span class="why">· only if your two texts are in different languages</span></summary>
+    <p>Name each side:</p>
+  <pre><code>ligatura link --source-lang la --target-lang en src.jsonl en.jsonl --top 1</code></pre>
+  <p class="says">With <code>en.jsonl</code> holding English lines (John 1:1 and Genesis 1:1), it links <code>1</code> to <code>JHN.1.1</code>, score 0.841, with no shared words, because Latin and English share none. The meaning model does the matching.</p>
+  </details>
+  <details class="aside">
+    <summary>All language codes <span class="why">· only if your language is not Latin</span></summary>
+    
+    <p>Supported codes: <code>en</code> English, <code>la</code> Latin, <code>grc</code> Ancient Greek, <code>sa</code> Sanskrit, <code>fr</code> French, <code>es</code> Spanish, <code>it</code> Italian, <code>de</code> German, <code>ar</code> Arabic, <code>akk</code> Akkadian (transliteration), <code>lzh</code> Classical Chinese, <code>syc</code> Syriac, <code>hbo</code> Biblical Hebrew, <code>cop</code> Coptic.</p>
+  </details>
+
+  <details class="aside">
+    <summary>Check your results with eval <span class="why">· only if you already know some correct links</span></summary>
+    
+  <p>Have a few links you already know are right? Put them in a folder with the two texts and a <code>gold.jsonl</code> of answers, and <code>eval</code> reports how many ligatura finds. Make a folder <code>mini</code> holding <code>poem.jsonl</code> renamed to <code>source.jsonl</code>, <code>bible.jsonl</code> renamed to <code>target.jsonl</code>, and this <code>gold.jsonl</code>:</p>
+  <pre><code>{"source":"1","target":"JHN.8.12"}</code></pre>
+  <p class="says">Save as <code>mini/gold.jsonl</code>.</p>
+  <pre><code>ligatura eval mini --quiet</code></pre>
+  <p class="says">Prints a table of <code>R@1</code>, <code>R@3</code>, <code>R@5</code> and <code>R@10</code>: the number of known links found in the top 1, 3, 5 and 10 results. Here every cell is <code>1</code> of the 1 gold link.</p>
+  
+  </details>
+
+  <h2>If something goes wrong</h2>
+  <ul>
+    <li><b>The file name is wrong.</b> <code>ligatura: ENOENT: no such file or directory, open 'nope.jsonl'</code>. Check the name and the folder you are in (<code>ls</code> on macOS and Linux, <code>dir</code> on Windows).</li>
+    <li><b>A ref repeats.</b> <code>dup.jsonl:2: ref "a" already used on line 1; refs must be unique</code>. Give every line its own <code>ref</code>.</li>
+    <li><b>A setting is not a number.</b> <code>--min-score must be a number, got "high"</code>. Use a number such as <code>0.7</code>.</li>
+  </ul>
+  <details class="aside">
+    <summary>Other hiccups <span class="why">· platform quirks, only if you hit them</span></summary>
+    <ul>
+      <li><b>The first run seems stuck.</b> It is downloading a model, once. Later runs reuse it.</li>
+      <li><b>Command not found after installing.</b> Close and reopen the terminal, or run it as <code>npx ligatura</code>.</li>
+      <li>Each error above exits with code 2 and prints nothing to stdout.</li>
+    </ul>
+  </details>
+
+  <h2>Update and remove</h2>
+  <pre><code>npm update -g ligatura</code></pre>
+  <p class="says">Moves to the newest version. Check with <code>ligatura --version</code>.</p>
+  <pre><code>npm uninstall -g ligatura</code></pre>
+  <p class="says">Removes the command.</p>
+  <details class="aside">
+    <summary>Free the disk space <span class="why">· only if you want the downloaded models gone</span></summary>
+    <p>Models stay in <code>~/.cache/ligatura</code> (or the folder named by <code>LIGATURA_CACHE</code>). Delete that folder to get the space back.</p>
+  </details>
+
+  <h2>Where next</h2>
+  <ul>
+    <li><code>ligatura --help</code> lists every option, including rare ones.</li>
+    <li>Wondering how often it finds the right link, and where it fails? Open the lab notes below.</li>
+    <li>Source and issues: <a href="https://github.com/bretperry/ligatura">github.com/bretperry/ligatura</a>.</li>
+  </ul>
+
+  <details class="lab" id="lab-notes">
+    <summary>
+      <span class="tab">Lab notes · for the curious · the real fun</span>
+      <span class="skip">Optional: method, test results, limits and warnings. A learner can skip this and lose nothing from the tutorial above.</span>
+    </summary>
+    <div class="body">
+      <p class="meta">Numbers come from this repo's README.md and lab files as of 2026-12-01, with the run dates they give. "Measured" = run by the maintainer, as recorded there. "Derived" = percentages computed on this page from those counts. "Inferred" is marked where it applies.</p>
+
+      <h3>Method</h3>
+      <ol>
+        <li><b>Embed</b> both texts and score every target unit by meaning. English uses nomic-embed-text-v1.5; every other language, and any pair of two languages, uses bge-m3.</li>
+        <li><b>Overlap:</b> score every target unit by shared rare words. This catches quotation, which embeddings blur. Archaic forms (followeth, walketh) fold to their stems. Latin, Greek, Coptic, Sanskrit and Hebrew also score shared character n-grams, which catch inflected forms the stems miss. Overlap needs one language on both sides, so it is left out when the two texts differ.</li>
+        <li><b>Fuse</b> the rankings (reciprocal rank fusion). A language profile can weight each list; Sanskrit and Coptic give the embedder and word overlap no vote (see Results).</li>
+        <li><b>Rerank (opt-in):</b> with <code>--rerank</code>, a reranker model reads the top 30 for each unit and scores each pair. It is off by default: the in-process Qwen3-Reranker-0.6B scored below plain retrieval on the test fixture. A reranker server or a chat model as judge may do better; measure it with <code>eval</code> first.</li>
+      </ol>
+      <p>Output fields: <code>score</code> is the embedding cosine by default (roughly 0 to 1, not a probability); <code>qwen3-reranker-0.6b</code> gives P(yes), 0 to 1; <code>api:</code> gives the server's own scale; <code>chat:</code> gives rank order only (1, 0.99, …). Set <code>--min-score</code> per backend, since the scales differ. Stems are suffix stripping, not lemmatizing; per-language rules are in the README's Languages table.</p>
+
+      <h3>Results: Kempis against the Gospels</h3>
+      <p>The Imitation of Christ against the four Gospels, scored against the edition's own footnotes (49 links; <code>fixtures/kempis-gospels/README.md</code>). Recall counts a link found when the gold verse or its neighbour is in the top k (<code>--neighbours 1</code>), of 49. Measured; runs from 2026-11-09 on an Apple M3 CPU. The q8 reranker took 1,100 to 2,700 s for the 1,320 pairs.</p>
+      <div class="scroll"><table><tr><th>Stage</th><th>R@1</th><th>R@3</th><th>R@5</th><th>R@10</th></tr><tr><td>Retrieval (embedding + overlap)</td><td>32</td><td>42</td><td>42</td><td>44</td></tr><tr><td>Reranked, <code>--rerank qwen3-reranker-0.6b</code> (ONNX q8, generic task)</td><td>29</td><td>41</td><td>43</td><td>43</td></tr><tr><td>Reranked, q8, <code>--task</code> naming the two texts</td><td>30</td><td>43</td><td>43</td><td>45</td></tr></table></div>
+      <p>Reranking costs R@1 here, so it is off by default. The cause is the q8 quantization of the only ONNX export: an fp32 export of the same model, built locally, scores pairs within 0.006 of the Python (MLX) run but still reached only 32 / 43 / 44 / 45 (measured 2026-11-08, before ties shared a rank; not re-run). The retrieval row was re-run 2026-11-13 under transformers.js 4.3.2.</p>
+
+      <h3>Results: Latin, Greek, Sanskrit, Coptic and others</h3>
+      <p>Runs of 2026-11-09 and 2026-11-10 on a Mac mini (Apple M2 Pro CPU), bge-m3 q8, <code>--neighbours 1</code>; R@10 is shown for each list alone, then fused. The <code>lxx-nt</code>, <code>augustine-vulgate</code> and <code>shankara-upanisads</code> rows and the retrieval row above were re-run 2026-11-13 under transformers.js 4.3.2, whose newer ONNX runtime moves q8 vectors about 0.02 in cosine. Measured. Rows with a dash under Words have different languages on each side, so word overlap is left out (see Method).</p>
+      <div class="scroll"><table><tr><th>Fixture</th><th>Languages</th><th>Links</th><th>Embedding</th><th>Words</th><th>Characters</th><th>Fused R@1 / R@10</th></tr><tr><td><code>lxx-nt</code>: NT quotations of the Septuagint, from Swete's tables</td><td>grc → grc</td><td>266</td><td>164</td><td>208</td><td>217</td><td>165 / 228 (86%)</td></tr><tr><td><code>augustine-vulgate</code>: Augustine's <i>Confessions</i>, from Pusey's sidenotes</td><td>la → la</td><td>713</td><td>275</td><td>374</td><td>441</td><td>272 / 470 (66%)</td></tr><tr><td><code>augustine-drc</code>: the same links, against the Douay-Rheims</td><td>la → en</td><td>712</td><td>203</td><td>–</td><td>–</td><td>103 / 203 (29%)</td></tr><tr><td><code>shankara-upanisads</code>: Śaṅkara's quotations, from the edition's citations</td><td>sa → sa</td><td>1,217</td><td>570</td><td>882</td><td>1,153</td><td>1,004 / 1,154 (95%)</td></tr><tr><td><code>ghazali-quran</code>: Quranic verses quoted in {braces} in al-Ghazālī's <i>Iḥyāʾ</i>, matched by text</td><td>ar → ar</td><td>526</td><td>251</td><td>510</td><td>–</td><td>401 / 510 (97%)</td></tr><tr><td><code>sahidic-nt-ot</code>: Sahidic NT quotations of the Sahidic OT, from Swete's tables</td><td>cop → cop</td><td>251</td><td>0</td><td>151</td><td>196</td><td>141 / 196 (78%)</td></tr><tr><td><code>itihasa-sa-en</code>: epic shlokas to Dutt's English, Itihāsa test split</td><td>sa → en</td><td>500</td><td>311</td><td>–</td><td>–</td><td>169 / 311 (62%)</td></tr><tr><td><code>saao-akk-en</code>: Neo-Assyrian scholars' letters to their English, SAAo/SAA10</td><td>akk → en</td><td>1,944</td><td>141</td><td>–</td><td>–</td><td>36 / 141 (7%)</td></tr></table></div>
+      <div class="scroll"><svg viewBox="0 0 640 290" role="img" aria-label="Horizontal bar chart: share of gold links found in the top 10 after fusion, per fixture. From 98.5 percent for hbo-parallels down to 7.3 percent for saao-akk-en."><text x="0" y="27">hbo-parallels</text><rect class="bar" x="160" y="14" width="295.5" height="16"/><text x="461.5" y="27">98.5% (464/471)</text><text x="0" y="53">ghazali-quran</text><rect class="bar" x="160" y="40" width="290.9" height="16"/><text x="456.9" y="53">97.0% (510/526)</text><text x="0" y="79">shankara-upanisads</text><rect class="bar" x="160" y="66" width="284.5" height="16"/><text x="450.5" y="79">94.8% (1154/1217)</text><text x="0" y="105">lxx-nt</text><rect class="bar" x="160" y="92" width="257.1" height="16"/><text x="423.1" y="105">85.7% (228/266)</text><text x="0" y="131">sahidic-nt-ot</text><rect class="bar" x="160" y="118" width="234.3" height="16"/><text x="400.3" y="131">78.1% (196/251)</text><text x="0" y="157">augustine-vulgate</text><rect class="bar" x="160" y="144" width="197.8" height="16"/><text x="363.8" y="157">65.9% (470/713)</text><text x="0" y="183">itihasa-sa-en</text><rect class="bar" x="160" y="170" width="186.6" height="16"/><text x="352.6" y="183">62.2% (311/500)</text><text x="0" y="209">augustine-drc</text><rect class="bar" x="160" y="196" width="85.5" height="16"/><text x="251.5" y="209">28.5% (203/712)</text><text x="0" y="235">saao-akk-en</text><rect class="bar" x="160" y="222" width="21.8" height="16"/><text x="187.8" y="235">7.3% (141/1944)</text><line class="axis" x1="160" y1="8" x2="160" y2="250"/><line class="axis" x1="160" y1="250" x2="460" y2="250"/><text x="160" y="266">0%</text><text x="436" y="266">100%</text><text x="100" y="282">gold links found in fused top 10 (R@10, %)</text></svg></div>
+      <p class="meta">Chart: fused R@10 divided by link count. Derived from the table above and the Hebrew run below; no new measurement. Bars are not comparable across fixtures: the texts, languages and answer keys differ.</p>
+      <ul>
+        <li><b>Character overlap</b> (4-grams inside words, a third list in the fusion) added 6 points of R@10 to Latin and 4 to Greek. It was chosen on one half of the links and held on the other.</li>
+        <li><b>Latin</b> gives character overlap 4 votes in the fusion (2026-11-13). With equal votes the embedding buried 39 links that character overlap had in its top 10; now 31. R@1 went from 256 to 272 and R@10 from 463 to 470, with the same number of rows to review. Chosen on half the links and held on the other (<a href="lab/fusion-keep-top.md">lab/fusion-keep-top.md</a>). Keeping each list's top hits in the top 10 was tried too and lost R@10.</li>
+        <li><b>Arabic</b> fuses on word overlap alone, for the same reason: equal votes gave 399 of 526 in the top 10 against 510 for overlap. The links are verbatim quotations, so this favours overlap; no paraphrase fixture exists yet.</li>
+        <li><b>Coptic</b> also fuses on character overlap alone: bge-m3 finds none of the 251 links, and the weights were chosen on the whole fixture, not a held-out half (see the fixture's README).</li>
+        <li><b>Sanskrit</b> fuses on character overlap alone. bge-m3 is weak in Sanskrit, and with equal votes it dragged the fused list to 695 / 1,031, below character overlap alone. The weights were chosen on half the links and held on the other (see the fixture's README).</li>
+        <li><b>The Latin answer key</b> was corrected: 31 sidenotes cite the wrong verse while the sentence quotes another word for word (see the fixture's README).</li>
+        <li><b>Reranking</b> the Latin top 30 with <code>qwen3-reranker-0.6b</code> moved R@10 from 463 to 469 but R@1 from 256 to 210, in 58 minutes, so it stays off.</li>
+        <li><b>Ceilings:</b> a reranker only reorders what retrieval found. Latin has 80.4% of its links in the top 100; Latin to English has 71.9% even in the top 1,000.</li>
+      </ul>
+
+      <h3>Results: French, Spanish, German, Italian, Arabic</h3>
+      <p>The same Swete quotations, renumbered for Bibles translated from the Hebrew: each New Testament against its own Old Testament, and against the KJV Old Testament. Built by <code>fixtures/nt-ot-fr/scripts/build.py</code>; runs of 2026-11-10 (Italian and Arabic 2026-11-13) on the same Mac mini, bge-m3 q8, <code>--neighbours 1</code>, 269 links each. Measured.</p>
+      <div class="scroll"><table><tr><th>Fixture</th><th>Bible</th><th>Languages</th><th>Embedding</th><th>Overlap</th><th>Fused R@1 / R@10</th></tr><tr><td>nt-ot-fr</td><td>Ostervald</td><td>fr → fr</td><td>201</td><td>186</td><td>150 / 225</td></tr><tr><td>nt-ot-fr-en</td><td>Ostervald, KJV</td><td>fr → en</td><td>185</td><td>–</td><td>100 / 185</td></tr><tr><td>nt-ot-es</td><td>Reina-Valera 1909</td><td>es → es</td><td>192</td><td>183</td><td>143 / 218</td></tr><tr><td>nt-ot-es-en</td><td>Reina-Valera 1909, KJV</td><td>es → en</td><td>186</td><td>–</td><td>107 / 186</td></tr><tr><td>nt-ot-de</td><td>Luther 1912</td><td>de → de</td><td>200</td><td>198</td><td>154 / 233</td></tr><tr><td>nt-ot-de-en</td><td>Luther 1912, KJV</td><td>de → en</td><td>175</td><td>–</td><td>104 / 175</td></tr><tr><td>nt-ot-it</td><td>Riveduta 1927</td><td>it → it</td><td>192</td><td>174</td><td>122 / 232</td></tr><tr><td>nt-ot-it-en</td><td>Riveduta 1927, KJV</td><td>it → en</td><td>175</td><td>–</td><td>104 / 175</td></tr><tr><td>nt-ot-ar</td><td>Van Dyck</td><td>ar → ar</td><td>186</td><td>206</td><td>165 / 225</td></tr><tr><td>nt-ot-ar-en</td><td>Van Dyck, KJV</td><td>ar → en</td><td>149</td><td>–</td><td>88 / 149</td></tr></table></div>
+      <p>The Van Dyck is printed with full vowel marks, which bge-m3 reads poorly: with them it found 124 (ar → ar) and 80 (ar → en) links in the top 10. The Arabic profile now hands the embedder the text without them (<code>embedText</code>), which gives the 186 and 149 above and lifts fused R@10 from 211 to 225; word overlap already ignored the marks.</p>
+
+      <h3>Results: Hebrew</h3>
+      <p><code>hbo-parallels</code>: Chronicles, Isaiah, Obadiah and Deuteronomy against the passages they retell in Samuel–Kings, Psalms, Jeremiah and Exodus, 471 verse links, from the Open Scriptures Hebrew Bible (pointed text with cantillation). Run 2026-11-14 on the Mac mini, bge-m3 q8: R@10 453 for the embedder, 464 for words, 464 for character 3-grams; fused R@1 / R@10 448 / 464 (98.5%). The Chronicler copied closely, so this checks the Hebrew folding more than it tests recall of loose allusions. Measured.</p>
+      <p>Classical Chinese and Syriac have profiles and tests but no fixture yet, so their numbers are unmeasured.</p>
+
+      <h3>Fusion experiments</h3>
+      <p>Full tables, dev/test splits and the sweeps that picked the Latin weights are in <a href="lab/fusion-keep-top.md">lab/fusion-keep-top.md</a> (2026-11-13, Mac mini M2 Pro). Headlines, measured there:</p>
+      <ul>
+        <li>Reserving slots for each list's top hits in the top 10 lowers R@10 (735 → 731 to 718 on dev). Appending them gains 5 to 14 links of 2,624 for 0.2 to 3.5 more rows per source. Not adopted.</li>
+        <li>Latin weights (embedding 1 vote, words 1, characters 4): R@1 +11 dev / +5 test, R@10 +4 / +3 on <code>augustine-vulgate</code>. Now the default.</li>
+        <li>A max-of-ranks blend: no global setting passes the adoption rule. French passed alone but is one fixture; the blend was added and then removed 2026-11-13. Parked, not rejected.</li>
+        <li>Not checked: keep-top on top of the Latin weights; reranking with the new Latin and French orders.</li>
+      </ul>
+
+      <h3>Testing</h3>
+      <ul>
+        <li><b>Unit tests:</b> <code>npm test</code> (<code>tsc</code>, then <code>node --test 'test/*.test.js'</code>) ran 62 tests: 62 pass, 0 fail. Commit <code>bfa11a9</code>, 2026-12-01, MacBook, Node 26.7.0. Measured for this page; the README records no earlier count. Files: <code>test/core.test.js</code>, <code>test/lang.test.js</code>, <code>test/lzh.test.js</code>.</li>
+        <li><b>Quality:</b> the fixtures above, run with <code>ligatura eval</code>. Fixtures are in the repository, not the npm package.</li>
+        <li><b>Page samples:</b> the learner examples were run as written on 2026-12-01. English samples, <code>--version</code>, the three errors, <code>eval</code> and <code>npm update</code>/<code>uninstall</code> ran against the published <code>ligatura@0.2.1</code> installed into a scratch prefix (macOS, Node 26.7.0); the first sample also ran on a local build of <code>bfa11a9</code>. The two Latin samples ran on the Mac mini against the published package. Not run: Windows, an old Node, the "command not found" fix, and deleting the cache folder.</li>
+        <li><b>Not covered:</b> Classical Chinese and Syriac recall (no fixture); paraphrase and story-level allusion (the fixtures are mostly near-verbatim quotation).</li>
+      </ul>
+
+      <h3>Warnings</h3>
+      <div class="warn"><b>Suggestions, not findings.</b> Check every link against the texts.</div>
+      <div class="warn"><b>Fixture scores are not your texts' scores.</b> Most fixtures are close quotations, several within one translation. Across languages only the embedder ranks: bge-m3 finds 29% of the Latin-to-English links in the top 10, against 65% fused within Latin.</div>
+      <ul>
+        <li><b>Latin and Greek morphology is suffix stripping.</b> Without a lemmatizer, irregular stems and augmented verbs don't match their other forms. Sanskrit has no sandhi splitter.</li>
+        <li><b>Akkadian stems are light, and dialects aren't unified.</b> Old Babylonian, Neo-Assyrian and Standard Babylonian spell the same word differently (voicing, vowel contraction, mimation); only plene writing, gemination and case endings are folded. Logograms (Sumerian signs) match only other logograms. Transliteration only: cuneiform Unicode folds to nothing.</li>
+        <li><b>Hebrew prefixes are guessed.</b> ו, ה, ב, כ, ל, מ and ש come off any word of four letters or more, so a word that begins with one of them loses it too: מלכים (kings) stems to לכ. Both sides lose it alike, so overlap still matches; character 3-grams catch more. No roots.</li>
+        <li><b>French, Spanish, Italian, German and Arabic stems are light.</b> They strip regular endings only; Arabic splits off و, ف, ال, بال, كال and لل but not a lone ب, ل or ك, and finds no roots.</li>
+        <li><b>Syriac is light.</b> It reads Syriac script only (not Latin transliteration, Garshuni, or Biblical and Imperial Aramaic in Hebrew script), splits ܘ ܕ ܒ ܠ but not ܟ or ܡ, and finds no roots.</li>
+        <li><b>One translator on both sides.</b> The modern-language fixtures quote within one Bible, whose translators often matched the two Testaments' wording, so overlap is easier there than in a later author quoting from memory.</li>
+        <li><b>SPhilBERTa</b> scored higher on Latin and Greek in a lab test but has no ONNX export yet; <code>--embed openai:...</code> can serve it.</li>
+        <li><b>bge-m3 is large</b> (about 540 MB at q8). Embedding a 36,000-verse Bible takes 15 to 20 minutes on 10 CPU cores; later runs read the cache.</li>
+        <li><b>Allusions to a whole story</b> (the prodigal son), or sayings with no shared words, rarely reach the top 30, so no reranker sees them.</li>
+        <li><b>The in-process reranker is slow:</b> 0.5 to 0.75 s per pair on CPU; a 2,400-sentence book at <code>--pool 30</code> takes many hours. The same model under MLX on an Apple M3 took 0.17 s per pair. Long passages are cut to 256 tokens (source) and 384 (candidate).</li>
+        <li><b>Paid APIs bill your API account,</b> not a chat subscription. ligatura has no paid backend built in. Keys (<code>LIGATURA_EMBED_API_KEY</code>, <code>LIGATURA_RERANK_API_KEY</code>, or <code>LIGATURA_API_KEY</code> when only one server needs one) go only over https or to this machine, each only to its own server.</li>
+        <li><b>Cache:</b> vectors from built-in models are cached in <code>~/.cache/ligatura</code> (or <code>LIGATURA_CACHE</code>); server vectors are not. If that path is a broken symlink the run fails with <code>ENOENT … mkdir …/vectors</code>; set <code>LIGATURA_CACHE</code> to a real directory. Observed 2026-12-01 on the maintainer's machine.</li>
+        <li><b>Licenses differ.</b> Fixture texts mix public domain, CC BY, CC BY-SA, CC BY-NC-SA and Apache-2.0; the Sahidica NT is academic use only and is rebuilt by script, not shipped. Fixtures are not in the npm package. Check each model card before redistributing a model.</li>
+        <li><b>Unverified here:</b> the Mac mini and M3 timings were not re-run; no reproduce command is recorded for the Latin-to-English ceiling figures, the SPhilBERTa comparison or the fp32 reranker export.</li>
+      </ul>
+
+      <h3>Reproduce</h3>
+      <p>The README's own command sequence for the Kempis fixture (not re-run for this page):</p>
+      <pre><code>git clone https://github.com/bretperry/ligatura
+cd ligatura
+npm install
+npm run build
+node dist/cli.js eval fixtures/kempis-gospels --neighbours 1</code></pre>
+      <p><code>eval</code> reads a fixture directory (<code>source.jsonl</code>, <code>target.jsonl</code>, <code>gold.jsonl</code>) and prints recall at 1, 3, 5 and 10. For another fixture, use the same command with that <code>fixtures/…</code> directory and the language flags in its README. The fusion experiments are written up in <a href="lab/fusion-keep-top.md">lab/fusion-keep-top.md</a>; the script that ran them is no longer in the repo. Versions: Node 20+, transformers.js ^4.3.2 (package.json).</p>
+    </div>
+  </details>
+
+  <footer>MIT license · <a href="https://github.com/bretperry/ligatura/issues">Issues</a> · Security: the repo lists no security contact yet; open a private report on GitHub · Updated 2026-12-01</footer>
+</main>
+<script>
+  document.querySelectorAll("main pre").forEach(function (pre) {
+    if (pre.closest(".lab")) return;
+    var b = document.createElement("button");
+    b.className = "copy"; b.textContent = "Copy";
+    b.onclick = function () {
+      navigator.clipboard.writeText(pre.innerText.replace(/^Copy\n?/, "")).then(function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1200); });
+    };
+    pre.appendChild(b);
+  });
+  if (matchMedia("print").matches) document.getElementById("lab-notes").open = true;
+  addEventListener("beforeprint", function () { document.getElementById("lab-notes").open = true; });
+</script>
+</body>
+</html>
