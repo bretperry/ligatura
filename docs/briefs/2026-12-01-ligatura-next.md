@@ -1,6 +1,6 @@
 # Ligatura: next (blueprint brief)
 
-TL;DR: v0.2.1 is on npm. `dev` is 20 commits ahead of `main` with cross-language matching, fused embedders and fixtures; PR #9 brings it to main. Release, critique fixes and new-language work are open. Owner interview below; not yet run.
+TL;DR: 0.3.0 bump merged (#17, 2026-12-02); PR #9 (dev → main) open, CI green. `dev` is 38 commits ahead of `main` with cross-language matching, fused embedders and fixtures; #9 brings it to main. Release and new-language work are open. Owner interview below; not yet run.
 
 ## What exists (2026-12-01)
 
@@ -12,18 +12,16 @@ TL;DR: v0.2.1 is on npm. `dev` is 20 commits ahead of `main` with cross-language
 
 ## What is unfinished
 
-- **PR #9** (dev → main, ready, CI green, mergeable): ships cross-language matching. `package.json` still 0.2.1; release needs a bump.
-- **PR #14** (draft, → dev): critique fixes (leakage, licensing, timeouts, CLI). Conflicts with dev; no CI run yet.
-- **PR #15** (draft, → dev): `README.html`, owned by another session; behind dev.
+- **PR #9** (dev → main, ready, CI green, mergeable): ships cross-language matching. `package.json` is 0.3.0.
 - Branch `petunia/lang-akkadian-cd1320` in flight.
 - Checkout `~/Dev/ligatura` has uncommitted work: `evals.toml`, `evals/`, `src/lang/ang.ts` (Old English), `fa.ts` (Persian), `pi.ts` (Pali), new fixtures, `lab/misses*`. Not on any PR.
 - Reranker and `bge-m3-classics` not re-run on merged code (per #9 test plan).
-- No `docs/plans/`, no roadmap, no CHANGELOG on dev.
+- No `docs/plans/`, no roadmap.
 
 ## Interview questions for the owner
 
 1. **Goal:** is ligatura a research artifact (numbers, report) or a tool people install? That sets whether 0.3.0 waits on more languages.
-2. **Release order:** merge #14 into dev first, then #9 to main, then tag 0.3.0? Or ship #9 now and fix after?
+2. **Release order:** ship #9 now?
 3. **Languages:** which of Old English, Persian, Pali, Akkadian ship in 0.3.0, and what recall floor must a language meet to ship?
 4. **Models:** keep the ~700 MB first download (two English embedders), or add a smaller default?
 5. **Evals:** should `evals.toml` and `evals/` become the CI gate, and where do heavy runs live (mini only)?
