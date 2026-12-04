@@ -103,7 +103,7 @@ No source found applies argument mining, AMR or stance detection to allusion or 
 - AMR: parsers are English-centric and slow; AMR over Latin, Pali, Akkadian is not available. Low expected payoff relative to cost.
 - Hallucination risk: LLM views must be generated per unit independently (not per candidate pair) so the model cannot invent links; Werner & Reiter's 90% over-claiming shows pairwise LLM judgment needs a strict gold-based check.
 - Measure: build a small "philosophical extension" fixture (e.g., Aristotle → Aquinas commentary, Kant ↔ Hume replies, `shankara-upanisads` already partly fits) and compare recall@k with and without the claim channel.
-- Evidence strength: **weak** for allusion (indirect from IR). Local cost: **moderate** (one LLM call per unit offline; a 3–8B local model on the Mac mini).
+- Evidence strength: **weak** for allusion (indirect from IR). Local cost: **moderate** (one LLM call per unit offline; a 3–8B local model).
 
 ### Gaps
 - No paper found on computational detection of philosophical influence/response between historical texts.
@@ -167,7 +167,7 @@ IR work shows LLM-generated document expansions, indexed separately and fused, i
 ### Inferences
 - Concrete design: per unit, a local LLM writes 4 short views in English (theme; concrete images/motifs; claim/argument; emotional register), each embedded; each view becomes one RRF list (keep them separate per Doc2Query++'s dual-index finding). Writing views in English also serves as a pivot for cross-lingual pairs (Akkadian, Pali, Coptic) where the encoder is weak.
 - The "images/motifs" view targets "shared rare image" allusions; the "claim" view targets philosophical extension.
-- Cost: units × 4 LLM calls, one-off per corpus, cacheable. Heavy work: run on the Mac mini.
+- Cost: units × 4 LLM calls, one-off per corpus, cacheable. Heavy: run on a dedicated machine.
 - Measure: ablate each view as its own list; recall@k per fixture; check that gains are not only on pairs already found by the raw-text channel (report "new finds at k").
 - Evidence strength: **moderate** (IR benchmarks, not allusion). Local cost: **moderate** (offline LLM generation).
 

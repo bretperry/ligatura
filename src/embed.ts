@@ -9,17 +9,20 @@ import { cacheDir, log, postJson } from './util.js'
 
 // The runtime decides q8 vectors as much as the model file does: transformers.js 4 (newer
 // onnxruntime) moved them about 0.02 in cosine. Keying the cache on it keeps old vectors out.
-const RUNTIME = (() => {
+let runtime: string | undefined
+function runtimeVersion(): string {
+  if (runtime) return runtime
+  runtime = 'unknown'
   try {
     // The package's exports hide package.json, so walk up from its entry point.
     let dir = dirname(createRequire(import.meta.url).resolve('@huggingface/transformers'))
     for (let i = 0; i < 5; i++, dir = dirname(dir)) {
       const p = join(dir, 'package.json')
-      if (existsSync(p)) { const j = JSON.parse(readFileSync(p, 'utf8')); if (j.name === '@huggingface/transformers') return j.version as string }
+      if (existsSync(p)) { const j = JSON.parse(readFileSync(p, 'utf8')); if (j.name === '@huggingface/transformers') { runtime = j.version as string; break } }
     }
   } catch {}
-  return 'unknown'
-})()
+  return runtime
+}
 
 export interface Embedder {
   name: string
@@ -42,7 +45,8 @@ interface LocalModel {
 }
 
 // Query and document prefixes follow each model card. The revision is part of the cache key;
-// a commit hash there pins the model, 'main' follows the Hugging Face repo.
+// a commit hash there pins the model, 'main' follows the Hugging Face repo. The three English
+// models below still follow 'main' (not yet pinned); every multilingual model is pinned.
 export const LOCAL_EMBEDDERS: Record<string, LocalModel> = {
   'nomic-embed-text-v1.5': { id: 'nomic-ai/nomic-embed-text-v1.5', revision: 'main', pooling: 'mean', query: 'search_query: ', doc: 'search_document: ' },
   'bge-small-en-v1.5': { id: 'Xenova/bge-small-en-v1.5', revision: 'main', pooling: 'cls' },
@@ -66,6 +70,9 @@ export const LOCAL_EMBEDDERS: Record<string, LocalModel> = {
 // English against English: two embedders fused (see "a+b" in link.ts and the README results).
 export const DEFAULT_EMBEDDER = 'nomic-embed-text-v1.5+bge-m3'
 const LOCAL_DTYPE = 'q8'
+const LOCAL_BATCH = 32 // texts per ONNX call; q8 quantizes per batch, so changing it changes vectors
+const OPENAI_BATCH = 64 // texts per /embeddings request
+const LOG_EVERY = 2048 // progress lines when stderr is not a terminal
 
 // "a+b" names several embedders to fuse. A "+" inside an openai: spec (a URL or a model name)
 // stays part of it: a new part starts only at "openai:" or at a local model's name.
@@ -90,14 +97,14 @@ const CACHE_VERSION = 2
 
 // Vectors are cached by everything that shapes them, so a rerun embeds nothing and a changed
 // model or prefix never reuses old vectors. LIGATURA_NO_CACHE=1 turns the cache off.
+// The cache only grows: one file (4 bytes per float) per distinct text list, model and role, and
+// ligatura never deletes any. Remove `<cache>/vectors` (see LIGATURA_CACHE) to reclaim the space.
 async function cached(e: Embedder, texts: string[], role: 'query' | 'doc'): Promise<Float32Array[]> {
   if (!e.cacheable || process.env.LIGATURA_NO_CACHE) return checked(await e.embed(texts, role), texts.length, e.name)
   const key = createHash('sha256').update(JSON.stringify({ v: CACHE_VERSION, fp: e.fingerprint, role, texts })).digest('hex')
   const dir = join(cacheDir(), 'vectors')
-  // Binary: two uint32 (count, dimension), then the floats. JSON from older versions is still read;
-  // it can't hold a large text (36k vectors of 1024 overflow a string), so new files are binary.
+  // Binary: two uint32 (count, dimension), then the floats.
   const file = join(dir, `${key}.bin`)
-  const legacy = join(dir, `${key}.json`)
   if (existsSync(file)) {
     try {
       const buf = readFileSync(file)
@@ -107,12 +114,6 @@ async function cached(e: Embedder, texts: string[], role: 'query' | 'doc'): Prom
       return checked(Array.from({ length: n }, (_, i) => all.slice(i * dim, (i + 1) * dim)), texts.length, e.name)
     } catch {
       log(`cache: ${file} is unreadable; embedding again`)
-    }
-  } else if (existsSync(legacy)) {
-    try {
-      return checked((JSON.parse(readFileSync(legacy, 'utf8')) as number[][]).map((v) => Float32Array.from(v)), texts.length, e.name)
-    } catch {
-      log(`cache: ${legacy} is unreadable; embedding again`)
     }
   }
   const out = checked(await e.embed(texts, role), texts.length, e.name)
@@ -155,7 +156,7 @@ function localEmbedder(name: string): Embedder {
     name,
     // A locally built model has no revision to pin, so its files' sizes and times stand in for one:
     // rebuilding it never reuses the old model's vectors.
-    fingerprint: JSON.stringify({ kind: 'local', ...cfg, dtype: cfg.dtype ?? LOCAL_DTYPE, runtime: RUNTIME, ...(cfg.local ? { files: filesStamp(join(cacheDir(), 'onnx', cfg.id)) } : {}) }),
+    fingerprint: JSON.stringify({ kind: 'local', ...cfg, dtype: cfg.dtype ?? LOCAL_DTYPE, runtime: runtimeVersion(), ...(cfg.local ? { files: filesStamp(join(cacheDir(), 'onnx', cfg.id)) } : {}) }),
     cacheable: true,
     async embed(texts, role) {
       if (!pipe) {
@@ -179,7 +180,7 @@ function localEmbedder(name: string): Embedder {
       // (say, by length) changes their vectors.
       // Last-token pooling reads the last position, padding or not: a batch is safe only when the
       // tokenizer pads on the left. Otherwise every text but the longest would pool a pad token.
-      const batch = cfg.pooling === 'last_token' && pipe!.tokenizer?.padding_side !== 'left' ? 1 : 32
+      const batch = cfg.pooling === 'last_token' && pipe!.tokenizer?.padding_side !== 'left' ? 1 : LOCAL_BATCH
       const out: Float32Array[] = []
       const started = Date.now()
       for (let i = 0; i < texts.length; i += batch) {
@@ -188,7 +189,7 @@ function localEmbedder(name: string): Embedder {
         const done = Math.min(i + batch, texts.length)
         const msg = `embed ${name} ${role}: ${done}/${texts.length}`
         if (process.stderr.isTTY) log(msg, true)
-        else if (done % 2048 < batch || done === texts.length) log(`${msg} (${Math.round((Date.now() - started) / 1000)} s)`)
+        else if (done % LOG_EVERY < batch || done === texts.length) log(`${msg} (${Math.round((Date.now() - started) / 1000)} s)`)
       }
       return out
     },
@@ -222,8 +223,8 @@ function openaiEmbedder(spec: string): Embedder {
     cacheable: false,
     async embed(texts) {
       const out: Float32Array[] = []
-      for (let i = 0; i < texts.length; i += 64) {
-        const batch = texts.slice(i, i + 64)
+      for (let i = 0; i < texts.length; i += OPENAI_BATCH) {
+        const batch = texts.slice(i, i + OPENAI_BATCH)
         const body = (await postJson(url, auth('embed', url), { model, input: batch })) as { data?: { index?: unknown; embedding?: unknown }[] }
         const got = new Array<Float32Array | undefined>(batch.length)
         for (const d of Array.isArray(body.data) ? body.data : []) {
@@ -236,7 +237,7 @@ function openaiEmbedder(spec: string): Embedder {
         const lost = got.findIndex((v) => !v)
         if (lost >= 0 || got.length !== batch.length) throw new Error(`${url}: no embedding for input ${i + Math.max(lost, 0)}`)
         out.push(...(got as Float32Array[]))
-        log(`embed ${model}: ${Math.min(i + 64, texts.length)}/${texts.length}`, true)
+        log(`embed ${model}: ${Math.min(i + OPENAI_BATCH, texts.length)}/${texts.length}`, true)
       }
       return out
     },

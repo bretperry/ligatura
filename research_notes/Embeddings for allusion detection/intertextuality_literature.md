@@ -92,8 +92,8 @@ Every paper that splits results by type finds the same cliff: verbatim reuse is 
 - ligatura's Qwen3-Reranker-0.6B result (hurt R@1) matches Loci Similes: off-the-shelf rerankers and pooled bi-encoders are weak on allusions; the gain came from a cross-encoder *fine-tuned on in-domain pairs*. A small fine-tuned XLM-R or domain BERT cross-encoder is the more promising reranker.
 - Kempis→Gospels misses (R@10 45/49 leaves 4 never retrieved; R@1 32/49) look like the McCarthy finding: most errors are ordering, a few are retrieval. Widening the candidate pool (k=50–100) before a stronger judge is the evidence-backed move.
 - Lemmatized BM25 is a missing signal in ligatura's fusion: it was the best single retriever on Latin allusions. Lemmatizers exist for Latin/Greek (CLTK), Hebrew, Arabic.
-- Cheapest likely dense gain: CSE (SimCSE-style) adaptation of bge-m3 or nomic on 4–8k raw sentences of each target corpus. No labels needed; minutes on the Mac mini.
-- A "register" track (LLM reads the target alone and names likely sources) is the only reported way to reach zero-overlap allusions. A local LLM could run it on the Mac mini; unproven at small model sizes.
+- Cheapest likely dense gain: CSE (SimCSE-style) adaptation of bge-m3 or nomic on 4–8k raw sentences of each target corpus. No labels needed; minutes on a laptop-class machine.
+- A "register" track (LLM reads the target alone and names likely sources) is the only reported way to reach zero-overlap allusions. A local LLM could run it on one machine; unproven at small model sizes.
 - Poetic and transformed-imagery allusions remain at 10–30% recall in every paper; expect diminishing returns there.
 
 ### Gaps
