@@ -13,8 +13,8 @@ TL;DR: 0.3.0 bump merged (#17, 2026-12-02); PR #9 (dev → main) open, CI green.
 ## What is unfinished
 
 - **PR #9** (dev → main, ready, CI green, mergeable): ships cross-language matching. `package.json` is 0.3.0.
-- Branch `petunia/lang-akkadian-cd1320` in flight.
-- Checkout `~/Dev/ligatura` has uncommitted work: `evals.toml`, `evals/`, `src/lang/ang.ts` (Old English), `fa.ts` (Persian), `pi.ts` (Pali), new fixtures, `lab/misses*`. Not on any PR.
+- Branch `petunia/lang-akkadian-cd1320`: not found on origin as of 2026-12-04.
+- Unverified: checkout `~/Dev/ligatura` has uncommitted work: `evals.toml`, `evals/`, `src/lang/ang.ts` (Old English), `fa.ts` (Persian), `pi.ts` (Pali), new fixtures, `lab/misses*`. Not on any PR.
 - Reranker and `bge-m3-classics` not re-run on merged code (per #9 test plan).
 - No `docs/plans/`, no roadmap.
 
