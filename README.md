@@ -75,7 +75,7 @@ ligatura link --source-lang sa --target-lang en gita.txt translation.jsonl
 ligatura link --lang cop nt.jsonl ot.jsonl
 ```
 
-The stems are suffix stripping, not a lemmatizer: they catch case endings but not stem changes
+The stems come from suffix stripping, which catches case endings but misses stem changes
 (Latin *fero, tuli*; Greek augments and reduplication). Latin and Greek also score character
 4-grams, which catch forms the stems miss (*mortuos, mortuis*) and some OCR and spelling variants.
 Sanskrit sandhi joins and alters words at their edges, so Sanskrit takes 6-grams from the whole
@@ -152,7 +152,7 @@ backend, since the scales differ.
 
 ## Measure before you trust it
 
-The test fixture lives in the repository, not the npm package. To run it:
+The test fixture lives only in the repository; the npm package leaves it out. To run it:
 
 ```
 git clone https://github.com/bretperry/ligatura
@@ -183,7 +183,7 @@ reranked rows from 2026-11-09 on an Apple M3 CPU, where the q8 reranker took 1,1
 the `--pool 20` rows from 2026-11-17 on the same machine. The first two reranked rows replaced the
 retrieval order, as ligatura did before 2026-11-18.
 
-Fusing, not replacing, keeps the reranker from undoing retrieval. At `--pool 20` (R@1/3/5/10; `lab/exp123.md`):
+Fusing the reranker with retrieval keeps the reranker from undoing retrieval. At `--pool 20` (R@1/3/5/10; `lab/exp123.md`):
 
 | Fixture | Retrieval | Reranker order | Fused |
 |---|---|---|---|
@@ -245,7 +245,7 @@ runtime moves q8 vectors about 0.02 in cosine:
   against 510 for overlap. The links are verbatim quotations, so this favours overlap; no paraphrase
   fixture exists yet.
 - **Coptic** also fuses on character overlap alone: bge-m3 finds none of the 251 links, and the
-  weights were chosen on the whole fixture, not a held-out half (see the fixture's README).
+  weights were chosen on the whole fixture, with no held-out half (see the fixture's README).
 - **Sanskrit** fuses on character overlap alone. bge-m3 is weak in Sanskrit, and with equal votes
   it dragged the fused list to 695 / 1,031, below character overlap alone. The weights were chosen
   on half the links and held on the other (see the fixture's README).
@@ -325,7 +325,7 @@ allusions.
   `--gloss` lets an English embedder such as nomic read the target in English too.
 - **Allusions to a whole story** (the prodigal son), or sayings with no shared words, rarely reach
   the top 30, so no reranker sees them.
-- **Suggestions, not findings.** Check every link against the texts.
+- **Links are suggestions.** Check every link against the texts.
 
 ## License
 
