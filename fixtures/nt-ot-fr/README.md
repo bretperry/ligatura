@@ -38,7 +38,7 @@ ligatura eval fixtures/nt-ot-fr --neighbours 1
 
 ## Results
 
-Of 269 links (fr → fr), `ligatura eval fixtures/nt-ot-fr --neighbours 1`, run 2026-11-10 on a Mac mini (Apple M2 Pro, 10 CPU cores), bge-m3 q8, no reranker. Time: 27 min, embedding both Testaments.
+Of 269 links (fr → fr), `ligatura eval fixtures/nt-ot-fr --neighbours 1`, run 2026-11-10 on an Apple M2 Pro (10 CPU cores), bge-m3 q8, no reranker. Time: 27 min, embedding both Testaments.
 
 | Stage | R@1 | R@3 | R@5 | R@10 |
 |---|---|---|---|---|

@@ -22,7 +22,7 @@ ligatura eval fixtures/itihasa-sa-en --neighbours 1
 and Søgaard, *Itihasa: A large-scale corpus for Sanskrit to English translation*, WAT 2021),
 Apache-2.0. It pairs 93,000 shlokas with Dutt's translations (1890s–1900s, public domain).
 
-The 5,000 rows are the test and pool of the Sanskrit yardstick in `ligatura-multilingual/lab`
+The 5,000 rows are the test and pool of the Sanskrit yardstick in `the lab/ directory`
 (`lab/corpora.py`, seed 20261108): rows of Itihāsa's **test** split only, shlokas of 20–600
 characters and English of 20–900, duplicate shlokas dropped. `scripts/queries.txt` and
 `scripts/pool.txt` list them. The lab's bge-m3 fine-tune trains on Itihāsa's train split and
@@ -44,7 +44,7 @@ python3 -I scripts/build.py       # writes source, target and gold
 |---|---|---|---|---|
 | Retrieval (bge-m3 only; no overlap across languages) | 169 | 231 | 269 | 311 |
 
-Of 500 links, `--neighbours 1`. Run 2026-11-10 on a Mac mini (Apple M2 Pro, 10 CPU cores) with
+Of 500 links, `--neighbours 1`. Run 2026-11-10 on an Apple M2 Pro (10 CPU cores) with
 bge-m3 q8; 738 s, nearly all of it embedding. 34% of shlokas find their own translation first,
 62% in the top 10; 15 are past rank 1,000. With one right answer among 5,000, R@1 is the
 number to watch.

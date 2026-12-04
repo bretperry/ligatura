@@ -31,7 +31,7 @@ ligatura eval fixtures/shankara-upanisads --neighbours 1
 | Retrieval (fused; character overlap only, see below) | 1,004 | 1,124 | 1,143 | 1,154 |
 | Retrieval, equal votes (before 2026-11-10) | 695 | 896 | 960 | 1,031 |
 
-Of 1,217 links, `--neighbours 1`. Run 2026-11-10 on a Mac mini (Apple M2 Pro, 10 CPU cores) with
+Of 1,217 links, `--neighbours 1`. Run 2026-11-10 on an Apple M2 Pro (10 CPU cores) with
 bge-m3 q8. Character overlap alone finds 95% in the top 10. Word stems lose to n-grams by 271
 links at R@10, which is sandhi at work.
 
