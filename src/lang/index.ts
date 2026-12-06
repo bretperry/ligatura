@@ -18,6 +18,10 @@ import { syc, foldSyriac, splitProclitics } from './syc.js'
 import { hbo, foldHebrew, splitHebrewProclitics } from './hbo.js'
 // Coptic.
 import { cop, foldCoptic } from './cop.js'
+// Pali, Persian, Old English.
+import { pi } from './pi.js'
+import { fa, foldPersian } from './fa.js'
+import { ang, foldOldEnglish } from './ang.js'
 
 export type { Lang } from './types.js'
 export { en, la, grc, sa }
@@ -42,6 +46,9 @@ LANGS.hbo = hbo
 export { hbo, foldHebrew, splitHebrewProclitics }
 // Coptic.
 export { cop, foldCoptic }
+// Pali, Persian, Old English.
+Object.assign(LANGS, { pi, fa, ang })
+export { pi, fa, ang, foldPersian, foldOldEnglish }
 export const DEFAULT_LANG = 'en'
 
 // The built-in embedder for cross-lingual runs (any two different languages).

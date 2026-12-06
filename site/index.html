@@ -193,7 +193,7 @@ node dist/cli.js eval fixtures/kempis-gospels --neighbours 1</pre><button type="
     </div>
     <div class="join">
       <svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M50 2 C 50 20, 50 20, 50 38"/></svg>
-      <div class="scores"><span>best match <b>#1</b></span><span>same meaning <b>0.79</b></span><span>same words <b>3</b></span><span>waiting for a person to check</span></div>
+      <div class="scores"><span>best match <b>#1</b></span><span>same meaning <b>0.79</b></span><span>same words <b>3</b></span><span>suggestion</span></div>
     </div>
     <div class="leaf">
       <div class="ref">LUK.24.35<small>Gospel of Luke</small></div>
@@ -203,8 +203,8 @@ node dist/cli.js eval fixtures/kempis-gospels --neighbours 1</pre><button type="
 
   <section>
     <p>Above is a real find. Thomas à Kempis wrote about knowing Jesus "in the breaking of bread". ligatura spotted that he was echoing the road to Emmaus in Luke.</p>
-    <p>It goes sentence by sentence through the first book. For each one, it lists the few spots in the second book that sound most like it, and shows why. <strong>You decide if each one is real.</strong> ligatura only points; it never decides.</p>
-    <p class="gloss">For editors, it drafts the <i>apparatus fontium</i>: the list of sources a critical edition prints beneath the text. For readers of reception history, it surfaces candidate intertexts across a whole corpus, ranked and with their evidence, for a human to adjudicate.</p>
+    <p>It goes sentence by sentence through the first book. For each one, it lists the few spots in the second book that sound most like it, and shows why.</p>
+    <p class="gloss">For editors, it drafts the <i>apparatus fontium</i>: the list of sources a critical edition prints beneath the text. For reception history, it surfaces candidate intertexts across a whole corpus, ranked and with their evidence.</p>
     <pre>npx ligatura link imitation.jsonl gospels.jsonl &gt; links.jsonl</pre>
   </section>
 
@@ -256,9 +256,9 @@ node dist/cli.js eval fixtures/kempis-gospels --neighbours 1</pre><button type="
   <section>
     <h2>What it can't do yet</h2>
     <ul class="plain">
-      <li><strong>Some languages work far better than others.</strong> English, Latin, Greek, Sanskrit, Hebrew, Arabic and Coptic have measured results. Akkadian is weak, and Classical Chinese and Syriac are untested.</li>
+      <li><strong>Some languages work far better than others.</strong> English, Latin, Greek, Sanskrit, Hebrew, Arabic and Coptic have measured results. Akkadian is weak, and Classical Chinese, Syriac, Pali, Persian and Old English are untested.</li>
       <li><strong>Nods to a whole story</strong>, like a hint at the prodigal son with none of its words, usually slip past.</li>
-      <li><strong>It suggests; you check.</strong> Read both passages before you trust a match.</li>
+      <li><strong>It suggests; it does not verify.</strong> A match is a candidate, not a confirmed source.</li>
     </ul>
   </section>
 

@@ -1,7 +1,7 @@
 {
   "name": "ligatura",
   "version": "0.2.1",
-  "description": "Find where one text quotes, paraphrases or alludes to another. Local models by default; every link is a suggestion for a person to confirm.",
+  "description": "Find where one text quotes, paraphrases or alludes to another.",
   "keywords": [
     "intertextuality",
     "allusion",

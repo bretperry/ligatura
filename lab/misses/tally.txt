@@ -1,0 +1,60 @@
+augustine-vulgate || No shared words | 104 |
+augustine-vulgate || Thin overlap | 98 |
+augustine-vulgate || Fusion buried it | 39 |
+augustine-vulgate || Shared words are common | 3 |
+augustine-vulgate || No rule fired | 2 |
+augustine-vulgate || Crowded source | 2 |
+augustine-vulgate || Near miss | 1 |
+augustine-vulgate || Neighbouring verse | 1 |
+kempis-gospels || No shared words | 2 |
+kempis-gospels || Neighbouring verse | 1 |
+kempis-gospels || Fusion buried it | 1 |
+kempis-gospels || Thin overlap | 1 |
+lxx-nt || Thin overlap | 17 |
+lxx-nt || No shared words | 16 |
+lxx-nt || Fusion buried it | 5 |
+nt-ot-de || Thin overlap | 18 |
+nt-ot-de || Fusion buried it | 8 |
+nt-ot-de || No shared words | 8 |
+nt-ot-de || Neighbouring verse | 2 |
+nt-ot-es || Thin overlap | 23 |
+nt-ot-es || Fusion buried it | 14 |
+nt-ot-es || No shared words | 12 |
+nt-ot-es || Near miss | 2 |
+nt-ot-fr || Thin overlap | 22 |
+nt-ot-fr || No shared words | 13 |
+nt-ot-fr || Fusion buried it | 8 |
+nt-ot-fr || Near miss | 1 |
+shankara-upanisads || No shared words | 29 |
+shankara-upanisads || Key cites the wrong verse | 28 |
+shankara-upanisads || Thin overlap | 4 |
+shankara-upanisads || Neighbouring verse | 3 |
+augustine-drc || Lost in translation | 271 |
+augustine-drc || Hard in any language | 194 |
+augustine-drc || Weak in both | 44 |
+itihasa-sa-en || Cross-language, embedding only | 189 |
+nt-ot-de-en || Lost in translation | 66 |
+nt-ot-de-en || Hard in any language | 17 |
+nt-ot-de-en || Weak in both | 9 |
+nt-ot-de-en || Cross-language, embedding only | 2 |
+nt-ot-es-en || Lost in translation | 42 |
+nt-ot-es-en || Hard in any language | 26 |
+nt-ot-es-en || Weak in both | 15 |
+nt-ot-fr-en || Lost in translation | 44 |
+nt-ot-fr-en || Hard in any language | 29 |
+nt-ot-fr-en || Weak in both | 9 |
+nt-ot-fr-en || Cross-language, embedding only | 2 |
+--- totals
+3 Shared words are common
+75 Fusion buried it
+7 Neighbouring verse
+183 Thin overlap
+2 Crowded source
+28 Key cites the wrong verse
+193 Cross-language, embedding only
+266 Hard in any language
+4 Near miss
+423 Lost in translation
+2 No rule fired
+184 No shared words
+77 Weak in both

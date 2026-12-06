@@ -1,0 +1,12 @@
+# cupel runs the suites this file declares. Each [suite.<name>] is one eval.
+# Every key is explained in the README, under "Config: evals.toml".
+
+[suite.example]
+cmd     = "echo '{\"score\": 1}'"        # prints JSON on stdout
+inputs  = ["src/**"]                      # file contents that go into the cache key
+metrics = { score = ".score" }            # jq-style paths into stdout
+
+[suite.recall]
+cmd     = "node lab/yardstick.mjs bge-m3 --langs la >&2 && jq -c '{mrr: .results[0].mrr, r1: .results[0].r1, r10: .results[0].r10}' lab/yardstick-results/bge-m3.json"
+inputs  = ["src/**", "lab/yardstick.mjs"]
+metrics = { mrr = ".mrr", r1 = ".r1", r10 = ".r10" }

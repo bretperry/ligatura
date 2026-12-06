@@ -1,0 +1,10998 @@
+{
+ "gold": 1217,
+ "scored": 1217,
+ "missingTargets": [],
+ "missingSources": [],
+ "dense": {
+  "1": 317,
+  "3": 413,
+  "5": 479,
+  "10": 557
+ },
+ "lexical": {
+  "1": 630,
+  "3": 785,
+  "5": 835,
+  "10": 882
+ },
+ "chars": {
+  "1": 1004,
+  "3": 1123,
+  "5": 1142,
+  "10": 1153
+ },
+ "fused": {
+  "1": 1004,
+  "3": 1124,
+  "5": 1143,
+  "10": 1154
+ },
+ "final": {
+  "1": 1001,
+  "3": 1122,
+  "5": 1142,
+  "10": 1153
+ },
+ "rows": [
+  {
+   "source": "BBs_1,1.1:1",
+   "target": "CHU.8.1.6",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.1:2",
+   "target": "TU.2.1",
+   "dense": 2,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.1:3",
+   "target": "TU.3.1",
+   "dense": 72,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.2:1",
+   "target": "TU.3.1",
+   "dense": 106,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.2:2",
+   "target": "BAU.2.4.5",
+   "dense": 121,
+   "lexical": 4,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.2:3",
+   "target": "CHU.6.14.2",
+   "dense": 11,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.2:4",
+   "target": "TU.3.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.2:5",
+   "target": "TU.3.6",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.3:1",
+   "target": "BAU.2.4.10",
+   "dense": 2,
+   "lexical": 9,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:1",
+   "target": "CHU.6.2.1",
+   "dense": 717,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:3",
+   "target": "BAU.2.5.19",
+   "dense": 1018,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:5",
+   "target": "BAU.2.4.13",
+   "dense": 1700,
+   "lexical": 66,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:6",
+   "target": "CHU.6.8.7",
+   "dense": 187,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,1.4:10",
+   "target": "BAU.2.4.5",
+   "dense": 2,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:11",
+   "target": "CHU.8.7.1",
+   "dense": 1,
+   "lexical": 7,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:12",
+   "target": "BAU.1.4.7",
+   "dense": 1208,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,1.4:13",
+   "target": "BAU.1.4.15",
+   "dense": 58,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:15",
+   "target": "BAU.2.4.5",
+   "dense": 197,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:17",
+   "target": "CHU.5.10.5",
+   "dense": 133,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:18",
+   "target": "CHU.8.12.1",
+   "dense": 124,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:19",
+   "target": "KU.2.21",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:21",
+   "target": "BAU.4.3.15",
+   "dense": 49,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:22",
+   "target": "KU.2.14",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:25",
+   "target": "TU.2.9",
+   "dense": 24,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:26",
+   "target": "BAU.4.2.4",
+   "dense": 119,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:27",
+   "target": "BAU.1.4.10",
+   "dense": 22,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:28",
+   "target": "PU.6.8",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:29",
+   "target": "CHU.7.1.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:30",
+   "target": "CHU.7.26.2",
+   "dense": 507,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:32",
+   "target": "BAU.3.1.9",
+   "dense": 52,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:33",
+   "target": "CHU.3.18.1",
+   "dense": 3,
+   "lexical": 27,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:34",
+   "target": "CHU.3.19.1",
+   "dense": 6,
+   "lexical": 56,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:35",
+   "target": "CHU.4.3.1",
+   "dense": 72,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:36",
+   "target": "CHU.6.8.7",
+   "dense": 80,
+   "lexical": null,
+   "chars": 13,
+   "fused": 13,
+   "final": 13
+  },
+  {
+   "source": "BBs_1,1.4:38",
+   "target": "BAU.2.5.19",
+   "dense": 691,
+   "lexical": 91,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,1.4:42",
+   "target": "BAU.2.4.13",
+   "dense": 202,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:45",
+   "target": "BAU.3.4.2",
+   "dense": 814,
+   "lexical": 17,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:47",
+   "target": "KU.3.4",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:48",
+   "target": "SU.6.11",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:51",
+   "target": "BAU.2.4.6",
+   "dense": 789,
+   "lexical": 109,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:52",
+   "target": "BAU.4.5.15",
+   "dense": 1,
+   "lexical": 3,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,1.4:53",
+   "target": "BAU.2.5.19",
+   "dense": 691,
+   "lexical": 91,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,1.4:54",
+   "target": "BAU.4.4.12",
+   "dense": 72,
+   "lexical": 4,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:55",
+   "target": "BG.15.20",
+   "dense": 1,
+   "lexical": 8,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:56",
+   "target": "BAU.3.9.26",
+   "dense": 275,
+   "lexical": 41,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:57",
+   "target": "KU.3.11",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:58",
+   "target": "BAU.3.9.23",
+   "dense": 1907,
+   "lexical": null,
+   "chars": null,
+   "fused": 191,
+   "final": null
+  },
+  {
+   "source": "BBs_1,1.4:59",
+   "target": "CHU.8.12.1",
+   "dense": 64,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:60",
+   "target": "BAU.4.4.7",
+   "dense": 4,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:61",
+   "target": "BG.2.54",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.4:63",
+   "target": "BG.14.17",
+   "dense": 1,
+   "lexical": 33,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.5:1",
+   "target": "CHU.6.2.1",
+   "dense": 227,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.5:2",
+   "target": "CHU.6.2.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.5:3",
+   "target": "AU.1.1.1",
+   "dense": 9,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.5:4",
+   "target": "PU.6.3",
+   "dense": 862,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.5:6",
+   "target": "SU.6.8",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.5:7",
+   "target": "SU.3.19",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.5:8",
+   "target": "BAU.3.7.23",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.5:10",
+   "target": "CHU.6.2.3",
+   "dense": 291,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.6:1",
+   "target": "CHU.6.2.1",
+   "dense": 518,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.6:2",
+   "target": "CHU.6.3.2",
+   "dense": 199,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.6:3",
+   "target": "CHU.6.14.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 5
+  },
+  {
+   "source": "BBs_1,1.7:1",
+   "target": "CHU.6.14.2",
+   "dense": 12,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.8:1",
+   "target": "CHU.6.1.1",
+   "dense": 1064,
+   "lexical": 109,
+   "chars": 23,
+   "fused": 23,
+   "final": 23
+  },
+  {
+   "source": "BBs_1,1.9:1",
+   "target": "CHU.6.8.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.9:2",
+   "target": "CHU.8.3.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.9:3",
+   "target": "CHU.6.8.3",
+   "dense": 54,
+   "lexical": 12,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.9:4",
+   "target": "BAU.4.3.21",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.10:2",
+   "target": "TU.2.1",
+   "dense": 149,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.10:3",
+   "target": "CHU.7.26.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.10:4",
+   "target": "PU.3.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.11:1",
+   "target": "SU.6.9",
+   "dense": 179,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.11:2",
+   "target": "BAU.4.5.15",
+   "dense": 1,
+   "lexical": 3,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,1.11:3",
+   "target": "CHU.7.24.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.11:5",
+   "target": "SU.6.19",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.11:6",
+   "target": "BAU.2.3.6",
+   "dense": 286,
+   "lexical": 6,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_1,1.11:7",
+   "target": "BAU.3.8.8",
+   "dense": 28,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.11:8",
+   "target": "CHU.3.14.1",
+   "dense": 4,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.11:8",
+   "target": "BG.8.6",
+   "dense": 371,
+   "lexical": null,
+   "chars": 405,
+   "fused": 405,
+   "final": null
+  },
+  {
+   "source": "BBs_1,1.11:9",
+   "target": "BG.10.41",
+   "dense": 1056,
+   "lexical": null,
+   "chars": 290,
+   "fused": 290,
+   "final": null
+  },
+  {
+   "source": "BBs_1,1.12:1",
+   "target": "TU.2.5",
+   "dense": 211,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.12:2",
+   "target": "TU.2.1",
+   "dense": 12,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.12:3",
+   "target": "TU.2.7",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.12:4",
+   "target": "TU.2.8",
+   "dense": 4,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.12:5",
+   "target": "TU.3.6",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.15:1",
+   "target": "TU.2.1",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.15:2",
+   "target": "TU.2.5",
+   "dense": 2,
+   "lexical": 4,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,1.15:3",
+   "target": "TU.3.6",
+   "dense": 152,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.16:1",
+   "target": "TU.2.6",
+   "dense": 78,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.17:1",
+   "target": "TU.2.7",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.17:2",
+   "target": "BAU.3.7.23",
+   "dense": 45,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.18:1",
+   "target": "TU.2.6",
+   "dense": 97,
+   "lexical": 4,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,1.19:1",
+   "target": "TU.2.7",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.19:2",
+   "target": "TU.2.1",
+   "dense": 17,
+   "lexical": 5,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_1,1.19:3",
+   "target": "TU.2.5",
+   "dense": 8,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.19:4",
+   "target": "TU.2.6",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.19:5",
+   "target": "BAU.4.3.32",
+   "dense": 165,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.19:6",
+   "target": "TU.2.9",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.19:7",
+   "target": "CHU.7.24.1",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.19:8",
+   "target": "TU.2.1",
+   "dense": 57,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.19:9",
+   "target": "SU.6.11",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.19:13",
+   "target": "TU.2.8",
+   "dense": 76,
+   "lexical": null,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_1,1.19:14",
+   "target": "TU.2.6",
+   "dense": 379,
+   "lexical": 3,
+   "chars": 9,
+   "fused": 9,
+   "final": 9
+  },
+  {
+   "source": "BBs_1,1.20:3",
+   "target": "KU.3.15",
+   "dense": 5,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.20:4",
+   "target": "CHU.7.24.1",
+   "dense": 46,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.20:5",
+   "target": "CHU.1.6.8",
+   "dense": 1057,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.20:6",
+   "target": "BAU.4.4.22",
+   "dense": 25,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.20:7",
+   "target": "CHU.8.7.1",
+   "dense": 126,
+   "lexical": null,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_1,1.20:8",
+   "target": "CHU.1.7.6",
+   "dense": 31,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.20:9",
+   "target": "CHU.3.14.2",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.21:1",
+   "target": "BAU.3.7.9",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.22:1",
+   "target": "CHU.1.9.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.22:2",
+   "target": "TU.2.7",
+   "dense": 21,
+   "lexical": 4,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.22:3",
+   "target": "CHU.8.14.1",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.22:4",
+   "target": "TU.2.1",
+   "dense": 24,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.22:5",
+   "target": "CHU.3.14.3",
+   "dense": 312,
+   "lexical": 115,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.22:7",
+   "target": "CHU.1.9.2",
+   "dense": 203,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.22:9",
+   "target": "TU.3.6",
+   "dense": 35,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.22:10",
+   "target": "CHU.4.10.5",
+   "dense": 6,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.23:1",
+   "target": "CHU.1.11.4",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.23:2",
+   "target": "CHU.6.8.2",
+   "dense": 10,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.23:3",
+   "target": "BAU.4.4.18",
+   "dense": 352,
+   "lexical": 21,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.24:1",
+   "target": "CHU.3.13.7",
+   "dense": 1,
+   "lexical": 4,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.24:2",
+   "target": "CHU.6.3.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.24:3",
+   "target": "CHU.3.13.7",
+   "dense": 224,
+   "lexical": 5,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,1.24:4",
+   "target": "BAU.5.5.3",
+   "dense": 9,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.24:5",
+   "target": "CHU.3.13.7",
+   "dense": 346,
+   "lexical": 9,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.24:7",
+   "target": "CHU.3.12.6",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.24:9",
+   "target": "BAU.4.3.5",
+   "dense": 10,
+   "lexical": 1,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_1,1.24:12",
+   "target": "BAU.4.4.16",
+   "dense": 2,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.24:13",
+   "target": "BAU.4.4.24",
+   "dense": 21,
+   "lexical": 4,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.25:1",
+   "target": "CHU.3.12.1",
+   "dense": 9,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.25:2",
+   "target": "CHU.3.12.5",
+   "dense": 855,
+   "lexical": null,
+   "chars": 19,
+   "fused": 19,
+   "final": 19
+  },
+  {
+   "source": "BBs_1,1.25:3",
+   "target": "CHU.3.11.3",
+   "dense": 181,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.25:4",
+   "target": "CHU.3.14.1",
+   "dense": 5,
+   "lexical": 13,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.25:7",
+   "target": "CHU.4.3.8",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.26:1",
+   "target": "CHU.3.12.5",
+   "dense": 40,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.26:3",
+   "target": "CHU.3.12.7",
+   "dense": 44,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.26:4",
+   "target": "CHU.3.13.6",
+   "dense": 25,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.28:4",
+   "target": "SU.3.8",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.29:3",
+   "target": "BAU.2.5.19",
+   "dense": 519,
+   "lexical": 91,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,1.30:1",
+   "target": "BAU.1.4.10",
+   "dense": 23,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.31:1",
+   "target": "PU.2.3",
+   "dense": 1,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,1.31:3",
+   "target": "CHU.3.14.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.1:1",
+   "target": "CHU.3.14.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.1:3",
+   "target": "CHU.3.14.4",
+   "dense": 150,
+   "lexical": null,
+   "chars": 37,
+   "fused": 37,
+   "final": null
+  },
+  {
+   "source": "BBs_1,2.2:1",
+   "target": "CHU.8.7.1",
+   "dense": 153,
+   "lexical": null,
+   "chars": 14,
+   "fused": 14,
+   "final": 14
+  },
+  {
+   "source": "BBs_1,2.2:2",
+   "target": "SU.4.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.2:3",
+   "target": "BG.13.13",
+   "dense": 1,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,2.4:1",
+   "target": "CHU.3.14.4",
+   "dense": 28,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.6:1",
+   "target": "BG.18.61",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.6:2",
+   "target": "BAU.3.7.23",
+   "dense": 11,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.6:3",
+   "target": "BG.13.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.8:1",
+   "target": "BAU.3.7.23",
+   "dense": 91,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.9:1",
+   "target": "BAU.1.4.6",
+   "dense": 137,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,2.10:1",
+   "target": "KU.2.18",
+   "dense": 5,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.11:1",
+   "target": "KU.3.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.11:2",
+   "target": "KU.1.20",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.11:3",
+   "target": "KU.2.14",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.11:4",
+   "target": "KU.2.12",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.11:5",
+   "target": "TU.2.1",
+   "dense": 34,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.12:1",
+   "target": "KU.3.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.12:2",
+   "target": "KU.3.9",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.12:3",
+   "target": "KU.2.12",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.12:6",
+   "target": "BG.13.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.12:7",
+   "target": "BAU.4.5.15",
+   "dense": 1,
+   "lexical": 8,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,2.13:1",
+   "target": "CHU.4.15.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.13:2",
+   "target": "BAU.5.5.2",
+   "dense": 96,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.13:3",
+   "target": "CHU.4.15.2",
+   "dense": 705,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.14:1",
+   "target": "BAU.3.7.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.14:2",
+   "target": "CHU.1.6.7",
+   "dense": 446,
+   "lexical": 30,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.15:1",
+   "target": "CHU.4.14.1",
+   "dense": 1,
+   "lexical": 38,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.15:2",
+   "target": "CHU.4.10.5",
+   "dense": 273,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.15:3",
+   "target": "CHU.4.14.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.15:4",
+   "target": "CHU.4.15.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.16:1",
+   "target": "PU.1.10",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.16:2",
+   "target": "BG.8.24",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.16:3",
+   "target": "CHU.4.17.5",
+   "dense": 1070,
+   "lexical": 23,
+   "chars": 239,
+   "fused": 239,
+   "final": null
+  },
+  {
+   "source": "BBs_1,2.17:1",
+   "target": "CHU.8.9.1",
+   "dense": 92,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.17:2",
+   "target": "TU.2.8",
+   "dense": 11,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.18:1",
+   "target": "BAU.3.7.1",
+   "dense": 23,
+   "lexical": 20,
+   "chars": 22,
+   "fused": 22,
+   "final": 22
+  },
+  {
+   "source": "BBs_1,2.18:2",
+   "target": "BAU.3.9.10",
+   "dense": 17,
+   "lexical": 74,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.19:3",
+   "target": "BAU.3.7.23",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.19:4",
+   "target": "BAU.3.4.2",
+   "dense": 863,
+   "lexical": 57,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.20:1",
+   "target": "BAU.3.7.22",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.24:1",
+   "target": "CHU.5.11.1",
+   "dense": 87,
+   "lexical": 10,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,2.24:2",
+   "target": "CHU.5.18.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.24:6",
+   "target": "CHU.5.24.3",
+   "dense": 5,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.26:1",
+   "target": "CHU.5.18.2",
+   "dense": 80,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,2.26:2",
+   "target": "CHU.5.10.1",
+   "dense": 410,
+   "lexical": null,
+   "chars": null,
+   "fused": 218,
+   "final": null
+  },
+  {
+   "source": "BBs_1,2.26:4",
+   "target": "CHU.3.18.1",
+   "dense": 115,
+   "lexical": 51,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,2.26:5",
+   "target": "CHU.3.14.2",
+   "dense": 5,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.1:2",
+   "target": "BAU.2.4.12",
+   "dense": 891,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.1:3",
+   "target": "BAU.3.7.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.1:4",
+   "target": "CHU.6.8.4",
+   "dense": 366,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.1:7",
+   "target": "BAU.4.5.13",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.2:3",
+   "target": "BAU.4.4.7",
+   "dense": 7,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,3.2:4",
+   "target": "BAU.4.4.21",
+   "dense": 174,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.8:3",
+   "target": "CHU.7.15.1",
+   "dense": 776,
+   "lexical": 7,
+   "chars": 5,
+   "fused": 5,
+   "final": 5
+  },
+  {
+   "source": "BBs_1,3.8:4",
+   "target": "CHU.7.1.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.8:7",
+   "target": "PU.4.6",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.8:8",
+   "target": "CHU.7.24.1",
+   "dense": 169,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.8:10",
+   "target": "CHU.7.15.1",
+   "dense": 6,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.8:12",
+   "target": "TU.2.1",
+   "dense": 22,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.8:13",
+   "target": "SU.6.15",
+   "dense": 20,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,3.8:14",
+   "target": "CHU.7.1.3",
+   "dense": 16,
+   "lexical": 86,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.8:15",
+   "target": "CHU.7.26.2",
+   "dense": 317,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.8:16",
+   "target": "CHU.7.26.2",
+   "dense": 6,
+   "lexical": 4,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.8:17",
+   "target": "CHU.7.24.1",
+   "dense": 56,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.9:1",
+   "target": "BAU.4.5.15",
+   "dense": 2,
+   "lexical": 8,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,3.9:2",
+   "target": "BAU.4.3.32",
+   "dense": 15,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.9:3",
+   "target": "BAU.3.4.2",
+   "dense": 598,
+   "lexical": 9,
+   "chars": 5,
+   "fused": 5,
+   "final": 5
+  },
+  {
+   "source": "BBs_1,3.10:1",
+   "target": "BAU.3.8.7",
+   "dense": 3,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.10:2",
+   "target": "CHU.2.23.3",
+   "dense": 3,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.11:1",
+   "target": "BAU.3.8.9",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.12:1",
+   "target": "BAU.3.8.11",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.12:2",
+   "target": "BAU.3.8.8",
+   "dense": 34,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.13:1",
+   "target": "PU.5.2",
+   "dense": 315,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.14:1",
+   "target": "CHU.8.1.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.14:2",
+   "target": "CHU.8.1.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.14:5",
+   "target": "BAU.2.5.18",
+   "dense": 12,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.14:6",
+   "target": "CHU.8.1.6",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.15:1",
+   "target": "CHU.8.3.2",
+   "dense": 2,
+   "lexical": 11,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.15:2",
+   "target": "CHU.6.8.1",
+   "dense": 5,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.16:1",
+   "target": "CHU.8.4.1",
+   "dense": 7,
+   "lexical": 98,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.17:1",
+   "target": "CHU.8.1.4",
+   "dense": 47,
+   "lexical": 68,
+   "chars": null,
+   "fused": 127,
+   "final": null
+  },
+  {
+   "source": "BBs_1,3.17:2",
+   "target": "CHU.1.9.1",
+   "dense": 509,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.18:1",
+   "target": "CHU.8.3.4",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.19:1",
+   "target": "CHU.8.7.4",
+   "dense": 29,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,3.19:2",
+   "target": "CHU.8.9.3",
+   "dense": 8,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.19:3",
+   "target": "CHU.8.10.1",
+   "dense": 11,
+   "lexical": 13,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.19:4",
+   "target": "CHU.8.11.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.19:6",
+   "target": "KU.2.22",
+   "dense": 40,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.19:7",
+   "target": "BG.13.31",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.19:8",
+   "target": "BAU.4.3.30",
+   "dense": 5,
+   "lexical": 4,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.20:1",
+   "target": "CHU.8.3.4",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.22:2",
+   "target": "CHU.3.14.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.22:3",
+   "target": "BAU.4.4.16",
+   "dense": 3,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.22:5",
+   "target": "BAU.4.3.6",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.22:6",
+   "target": "BAU.4.2.4",
+   "dense": 706,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.24:3",
+   "target": "KU.2.14",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.26:1",
+   "target": "CHU.8.11.3",
+   "dense": 106,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.26:2",
+   "target": "TU.3.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.27:1",
+   "target": "BAU.3.9.1",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.28:2",
+   "target": "BAU.1.2.4",
+   "dense": 41,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.31:1",
+   "target": "CHU.3.1.1",
+   "dense": 6,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.31:2",
+   "target": "CHU.3.18.2",
+   "dense": 16,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.31:3",
+   "target": "CHU.4.3.1",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.31:4",
+   "target": "CHU.3.11.1",
+   "dense": 146,
+   "lexical": null,
+   "chars": null,
+   "fused": 97,
+   "final": null
+  },
+  {
+   "source": "BBs_1,3.31:5",
+   "target": "BAU.2.2.4",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.33:1",
+   "target": "BAU.1.4.10",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.33:2",
+   "target": "CHU.8.7.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.33:6",
+   "target": "SU.2.12",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.34:2",
+   "target": "CHU.4.2.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.34:3",
+   "target": "CHU.4.1.3",
+   "dense": 18,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.35:1",
+   "target": "CHU.4.3.5",
+   "dense": 146,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.36:2",
+   "target": "CHU.7.1.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.36:3",
+   "target": "PU.1.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.36:4",
+   "target": "CHU.5.11.7",
+   "dense": 797,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.37:1",
+   "target": "CHU.4.4.5",
+   "dense": 4,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.39:3",
+   "target": "BAU.4.4.18",
+   "dense": 1186,
+   "lexical": 22,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.39:7",
+   "target": "SU.6.15",
+   "dense": 3,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,3.39:9",
+   "target": "KU.2.14",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.40:1",
+   "target": "CHU.8.12.3",
+   "dense": 2,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,3.40:3",
+   "target": "CHU.8.6.5",
+   "dense": 13,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.40:4",
+   "target": "CHU.8.7.1",
+   "dense": 464,
+   "lexical": null,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_1,3.40:5",
+   "target": "CHU.8.9.3",
+   "dense": 12,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.40:6",
+   "target": "CHU.8.12.1",
+   "dense": 58,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.40:7",
+   "target": "CHU.8.12.3",
+   "dense": 365,
+   "lexical": 117,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,3.41:1",
+   "target": "CHU.8.14.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.41:2",
+   "target": "CHU.6.3.2",
+   "dense": 2,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.42:1",
+   "target": "BAU.4.3.7",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.42:2",
+   "target": "BAU.4.4.22",
+   "dense": 160,
+   "lexical": 5,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,3.42:3",
+   "target": "BAU.4.3.21",
+   "dense": 10,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.42:4",
+   "target": "BAU.4.3.35",
+   "dense": 25,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,3.42:5",
+   "target": "BAU.4.3.14",
+   "dense": 15,
+   "lexical": 139,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.1:2",
+   "target": "KU.3.3",
+   "dense": 216,
+   "lexical": null,
+   "chars": null,
+   "fused": 278,
+   "final": null
+  },
+  {
+   "source": "BBs_1,4.1:3",
+   "target": "KU.3.10",
+   "dense": 28,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.1:6",
+   "target": "KU.3.12",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.1:7",
+   "target": "KU.3.13",
+   "dense": 2,
+   "lexical": 10,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.2:2",
+   "target": "BAU.1.4.7",
+   "dense": 118,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.3:1",
+   "target": "BAU.3.8.11",
+   "dense": 3,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.3:3",
+   "target": "SU.4.10",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.3:4",
+   "target": "BAU.3.1.1",
+   "dense": 658,
+   "lexical": null,
+   "chars": 396,
+   "fused": 396,
+   "final": null
+  },
+  {
+   "source": "BBs_1,4.5:1",
+   "target": "KU.6.15",
+   "dense": 148,
+   "lexical": null,
+   "chars": 47,
+   "fused": 47,
+   "final": null
+  },
+  {
+   "source": "BBs_1,4.6:1",
+   "target": "KU.1.13",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.6:1",
+   "target": "KU.1.20",
+   "dense": 133,
+   "lexical": null,
+   "chars": 16,
+   "fused": 16,
+   "final": 16
+  },
+  {
+   "source": "BBs_1,4.6:1",
+   "target": "KU.2.14",
+   "dense": 162,
+   "lexical": null,
+   "chars": null,
+   "fused": 195,
+   "final": null
+  },
+  {
+   "source": "BBs_1,4.6:2",
+   "target": "KU.1.15",
+   "dense": 4,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.6:4",
+   "target": "KU.2.18",
+   "dense": 1,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.6:5",
+   "target": "KU.1.20",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.6:7",
+   "target": "KU.2.4",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.6:7",
+   "target": "KU.2.12",
+   "dense": 462,
+   "lexical": 10,
+   "chars": 4,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "BBs_1,4.7:1",
+   "target": "KU.3.10",
+   "dense": 61,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.7:2",
+   "target": "KU.2.22",
+   "dense": 69,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.7:3",
+   "target": "SU.3.8",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.8:1",
+   "target": "SU.4.5",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.8:2",
+   "target": "BAU.2.2.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.9:1",
+   "target": "SU.1.1",
+   "dense": 24,
+   "lexical": 68,
+   "chars": 4,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "BBs_1,4.9:2",
+   "target": "SU.1.3",
+   "dense": 1,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.9:3",
+   "target": "SU.4.10",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.11:1",
+   "target": "BAU.4.4.17",
+   "dense": 85,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.12:1",
+   "target": "CHU.3.13.6",
+   "dense": 219,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.12:2",
+   "target": "CHU.7.15.1",
+   "dense": 9,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.14:1",
+   "target": "TU.2.1",
+   "dense": 23,
+   "lexical": 8,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.14:2",
+   "target": "CHU.6.2.3",
+   "dense": 17,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.14:3",
+   "target": "PU.6.4",
+   "dense": 214,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.14:5",
+   "target": "TU.2.7",
+   "dense": 7,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.14:6",
+   "target": "CHU.3.19.1",
+   "dense": 12,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.14:7",
+   "target": "CHU.6.2.1",
+   "dense": 356,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.14:8",
+   "target": "BAU.1.4.7",
+   "dense": 3,
+   "lexical": 4,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.14:9",
+   "target": "TU.2.1",
+   "dense": 27,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.14:10",
+   "target": "TU.2.6",
+   "dense": 506,
+   "lexical": 23,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,4.14:11",
+   "target": "TU.2.6",
+   "dense": 73,
+   "lexical": 1,
+   "chars": 4,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "BBs_1,4.14:12",
+   "target": "CHU.6.2.1",
+   "dense": 2046,
+   "lexical": null,
+   "chars": null,
+   "fused": 18,
+   "final": null
+  },
+  {
+   "source": "BBs_1,4.14:15",
+   "target": "CHU.6.8.4",
+   "dense": 13,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.14:16",
+   "target": "TU.2.1",
+   "dense": 14,
+   "lexical": 6,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.14:17",
+   "target": "CHU.7.1.3",
+   "dense": 28,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.14:18",
+   "target": "SU.3.8",
+   "dense": 8,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.15:1",
+   "target": "TU.2.7",
+   "dense": 8,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.15:2",
+   "target": "CHU.3.19.1",
+   "dense": 112,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,4.15:3",
+   "target": "CHU.6.2.1",
+   "dense": 65,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.15:4",
+   "target": "BAU.1.4.7",
+   "dense": 70,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.15:5",
+   "target": "CHU.6.3.2",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.16:2",
+   "target": "BAU.3.9.9",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.17:2",
+   "target": "CHU.6.8.2",
+   "dense": 84,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.18:3",
+   "target": "BAU.2.1.16",
+   "dense": 78,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.18:4",
+   "target": "CHU.8.1.1",
+   "dense": 37,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.19:1",
+   "target": "BAU.4.5.6",
+   "dense": 2,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,4.19:2",
+   "target": "BAU.4.5.8",
+   "dense": 1,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,4.19:3",
+   "target": "BAU.4.5.11",
+   "dense": 7,
+   "lexical": 5,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,4.19:4",
+   "target": "BAU.4.5.12",
+   "dense": 557,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 3
+  },
+  {
+   "source": "BBs_1,4.21:1",
+   "target": "CHU.8.12.3",
+   "dense": 2,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,4.22:1",
+   "target": "CHU.6.3.2",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.22:3",
+   "target": "BAU.2.4.6",
+   "dense": 284,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.22:4",
+   "target": "BAU.2.4.12",
+   "dense": 394,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,4.22:5",
+   "target": "BAU.2.4.13",
+   "dense": 48,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.22:6",
+   "target": "CHU.6.2.1",
+   "dense": 36,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.22:7",
+   "target": "CHU.7.25.2",
+   "dense": 8,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.22:9",
+   "target": "BAU.2.4.6",
+   "dense": 964,
+   "lexical": 109,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.22:10",
+   "target": "BAU.3.7.23",
+   "dense": 17,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.22:11",
+   "target": "BAU.3.8.11",
+   "dense": 8,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.22:12",
+   "target": "BG.7.19",
+   "dense": 6,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.22:13",
+   "target": "BG.13.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.22:14",
+   "target": "BG.13.27",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.22:15",
+   "target": "BAU.1.4.10",
+   "dense": 1280,
+   "lexical": 68,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.22:19",
+   "target": "IU.7",
+   "dense": 92,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.22:20",
+   "target": "BG.2.54",
+   "dense": 1,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.22:21",
+   "target": "TU.2.1",
+   "dense": 21,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.22:22",
+   "target": "TU.2.6",
+   "dense": 108,
+   "lexical": 4,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,4.23:2",
+   "target": "PU.6.3",
+   "dense": 53,
+   "lexical": null,
+   "chars": 33,
+   "fused": 33,
+   "final": null
+  },
+  {
+   "source": "BBs_1,4.23:3",
+   "target": "PU.6.4",
+   "dense": 15,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.23:4",
+   "target": "SU.6.19",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.23:5",
+   "target": "CHU.6.1.2",
+   "dense": 72,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.23:6",
+   "target": "CHU.6.1.4",
+   "dense": 28,
+   "lexical": 1,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_1,4.23:9",
+   "target": "BAU.4.5.6",
+   "dense": 1008,
+   "lexical": null,
+   "chars": 254,
+   "fused": 254,
+   "final": null
+  },
+  {
+   "source": "BBs_1,4.25:1",
+   "target": "CHU.1.9.1",
+   "dense": 349,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.26:1",
+   "target": "TU.2.7",
+   "dense": 99,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_1,4.26:2",
+   "target": "TU.2.6",
+   "dense": 19,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.1:1",
+   "target": "SU.5.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.1:2",
+   "target": "BG.7.6",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.1:6",
+   "target": "IU.7",
+   "dense": 51,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.3:1",
+   "target": "BAU.2.4.5",
+   "dense": 1563,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.3:2",
+   "target": "SU.2.8",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.3:5",
+   "target": "SU.6.13",
+   "dense": 2,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.3:6",
+   "target": "SU.3.8",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.3:7",
+   "target": "BAU.4.3.16",
+   "dense": 119,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.3:10",
+   "target": "BAU.3.9.23",
+   "dense": 1896,
+   "lexical": null,
+   "chars": null,
+   "fused": 191,
+   "final": null
+  },
+  {
+   "source": "BBs_2,1.4:3",
+   "target": "CHU.6.2.3",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.4:4",
+   "target": "BAU.6.1.7",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.4:5",
+   "target": "BAU.1.3.2",
+   "dense": 75,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.5:2",
+   "target": "CHU.5.1.7",
+   "dense": 15,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.5:3",
+   "target": "BAU.6.1.13",
+   "dense": 194,
+   "lexical": null,
+   "chars": null,
+   "fused": 77,
+   "final": null
+  },
+  {
+   "source": "BBs_2,1.6:1",
+   "target": "KU.2.9",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.6:3",
+   "target": "BG.2.25",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.6:4",
+   "target": "BG.10.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.7:1",
+   "target": "BAU.2.4.6",
+   "dense": 5,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.9:2",
+   "target": "BAU.2.4.6",
+   "dense": 838,
+   "lexical": 109,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.9:3",
+   "target": "CHU.7.25.2",
+   "dense": 19,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.9:5",
+   "target": "CHU.3.14.1",
+   "dense": 7,
+   "lexical": 13,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.9:7",
+   "target": "CHU.6.9.2",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.13:1",
+   "target": "TU.2.6",
+   "dense": 11,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.14:1",
+   "target": "CHU.6.1.1",
+   "dense": 1201,
+   "lexical": 155,
+   "chars": null,
+   "fused": 634,
+   "final": null
+  },
+  {
+   "source": "BBs_2,1.14:2",
+   "target": "CHU.6.4.1",
+   "dense": 102,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.14:3",
+   "target": "CHU.6.8.7",
+   "dense": 3,
+   "lexical": 6,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.14:4",
+   "target": "BAU.2.4.6",
+   "dense": 1121,
+   "lexical": 109,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.14:6",
+   "target": "CHU.7.25.2",
+   "dense": 19,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.14:8",
+   "target": "BAU.4.5.15",
+   "dense": 4,
+   "lexical": 8,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,1.14:12",
+   "target": "CHU.6.16.3",
+   "dense": 398,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.14:13",
+   "target": "BAU.4.4.25",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.14:14",
+   "target": "BAU.3.9.23",
+   "dense": 445,
+   "lexical": null,
+   "chars": null,
+   "fused": 22,
+   "final": null
+  },
+  {
+   "source": "BBs_2,1.14:15",
+   "target": "BAU.3.8.8",
+   "dense": 39,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.14:16",
+   "target": "BAU.4.2.4",
+   "dense": 79,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.14:17",
+   "target": "TU.2.1",
+   "dense": 92,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.14:19",
+   "target": "CHU.8.14.1",
+   "dense": 1,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.14:20",
+   "target": "CHU.6.3.2",
+   "dense": 7,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.14:22",
+   "target": "SU.6.12",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.14:23",
+   "target": "CHU.7.24.1",
+   "dense": 6,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.14:24",
+   "target": "BAU.4.5.15",
+   "dense": 12,
+   "lexical": 7,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,1.14:25",
+   "target": "BAU.4.4.22",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.14:26",
+   "target": "BG.18.61",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.16:1",
+   "target": "CHU.6.2.1",
+   "dense": 19,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.17:1",
+   "target": "CHU.3.19.1",
+   "dense": 582,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,1.18:1",
+   "target": "CHU.6.2.1",
+   "dense": 55,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.18:2",
+   "target": "CHU.6.1.3",
+   "dense": 208,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.20:1",
+   "target": "CHU.6.1.1",
+   "dense": 1656,
+   "lexical": null,
+   "chars": 444,
+   "fused": 444,
+   "final": null
+  },
+  {
+   "source": "BBs_2,1.21:1",
+   "target": "CHU.6.8.7",
+   "dense": 6,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.21:2",
+   "target": "TU.2.6",
+   "dense": 155,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.21:3",
+   "target": "CHU.6.3.2",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.22:1",
+   "target": "BAU.2.4.5",
+   "dense": 133,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.22:2",
+   "target": "CHU.8.7.1",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.22:3",
+   "target": "CHU.6.8.1",
+   "dense": 16,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.22:4",
+   "target": "BAU.4.3.35",
+   "dense": 83,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.26:1",
+   "target": "SU.6.19",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.26:3",
+   "target": "BAU.2.4.12",
+   "dense": 88,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.26:4",
+   "target": "BAU.3.9.26",
+   "dense": 1031,
+   "lexical": 9,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_2,1.26:5",
+   "target": "BAU.3.8.8",
+   "dense": 39,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.27:1",
+   "target": "CHU.6.3.2",
+   "dense": 399,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.27:2",
+   "target": "CHU.3.12.6",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.27:4",
+   "target": "BAU.4.2.4",
+   "dense": 123,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.28:1",
+   "target": "BAU.4.3.10",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.30:1",
+   "target": "CHU.3.14.4",
+   "dense": 4,
+   "lexical": 1,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,1.30:2",
+   "target": "CHU.8.7.1",
+   "dense": 20,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.30:4",
+   "target": "BAU.3.8.9",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.31:1",
+   "target": "BAU.3.8.8",
+   "dense": 27,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.31:2",
+   "target": "BAU.3.9.23",
+   "dense": 714,
+   "lexical": null,
+   "chars": null,
+   "fused": 15,
+   "final": null
+  },
+  {
+   "source": "BBs_2,1.31:3",
+   "target": "SU.3.19",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.32:1",
+   "target": "BAU.2.4.5",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.34:2",
+   "target": "BAU.3.2.13",
+   "dense": 114,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.34:3",
+   "target": "BG.4.11",
+   "dense": 169,
+   "lexical": 4,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.35:1",
+   "target": "CHU.6.2.1",
+   "dense": 35,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.36:1",
+   "target": "CHU.6.3.2",
+   "dense": 402,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,1.36:3",
+   "target": "BG.15.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,2.3:1",
+   "target": "BAU.3.7.4",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,2.3:2",
+   "target": "BAU.3.8.9",
+   "dense": 4,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,2.24:1",
+   "target": "TU.2.1",
+   "dense": 76,
+   "lexical": 7,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,2.42:1",
+   "target": "CHU.7.26.2",
+   "dense": 112,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.1:1",
+   "target": "CHU.6.2.1",
+   "dense": 112,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.1:2",
+   "target": "CHU.6.2.3",
+   "dense": 16,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.2:1",
+   "target": "TU.2.1",
+   "dense": 8,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.2:2",
+   "target": "CHU.6.2.3",
+   "dense": 4,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.2:3",
+   "target": "TU.2.1",
+   "dense": 161,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.2:4",
+   "target": "TU.2.1",
+   "dense": 151,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.4:1",
+   "target": "BAU.2.3.3",
+   "dense": 15,
+   "lexical": 21,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_2,3.5:1",
+   "target": "TU.2.1",
+   "dense": 299,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.5:2",
+   "target": "TU.3.2",
+   "dense": 10,
+   "lexical": 1,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,3.5:3",
+   "target": "CHU.6.2.1",
+   "dense": 394,
+   "lexical": 12,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.6:1",
+   "target": "CHU.6.1.1",
+   "dense": 1791,
+   "lexical": null,
+   "chars": 340,
+   "fused": 340,
+   "final": null
+  },
+  {
+   "source": "BBs_2,3.6:2",
+   "target": "BAU.4.5.6",
+   "dense": 1058,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.6:4",
+   "target": "CHU.6.2.1",
+   "dense": 247,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.6:5",
+   "target": "CHU.6.2.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.6:6",
+   "target": "CHU.6.8.7",
+   "dense": 56,
+   "lexical": 84,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.6:7",
+   "target": "BAU.2.4.6",
+   "dense": 1344,
+   "lexical": 110,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.6:9",
+   "target": "TU.2.1",
+   "dense": 214,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.6:10",
+   "target": "TU.2.1",
+   "dense": 7,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.6:11",
+   "target": "CHU.3.14.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.6:12",
+   "target": "CHU.6.1.1",
+   "dense": 863,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,3.7:1",
+   "target": "TU.2.1",
+   "dense": 111,
+   "lexical": 7,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.7:3",
+   "target": "BAU.3.8.8",
+   "dense": 196,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,3.7:4",
+   "target": "SU.4.19",
+   "dense": 1,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.7:5",
+   "target": "BAU.3.4.2",
+   "dense": 807,
+   "lexical": 9,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,3.8:1",
+   "target": "TU.2.1",
+   "dense": 75,
+   "lexical": 1,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,3.8:2",
+   "target": "BAU.1.5.22",
+   "dense": 187,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.9:1",
+   "target": "CHU.8.7.1",
+   "dense": 65,
+   "lexical": null,
+   "chars": null,
+   "fused": 136,
+   "final": null
+  },
+  {
+   "source": "BBs_2,3.9:2",
+   "target": "SU.6.9",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.10:1",
+   "target": "CHU.8.7.1",
+   "dense": 199,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": null
+  },
+  {
+   "source": "BBs_2,3.10:7",
+   "target": "BG.10.4",
+   "dense": 11,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.10:8",
+   "target": "BG.10.5",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.12:2",
+   "target": "BAU.1.2.2",
+   "dense": 5,
+   "lexical": 24,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.13:2",
+   "target": "BAU.3.7.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.13:4",
+   "target": "BAU.3.7.23",
+   "dense": 13,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.15:1",
+   "target": "KU.3.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.15:3",
+   "target": "CHU.6.5.4",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.16:1",
+   "target": "CHU.6.11.3",
+   "dense": 6,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.16:2",
+   "target": "BAU.4.3.8",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.17:1",
+   "target": "BAU.2.1.20",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.17:3",
+   "target": "CHU.6.11.3",
+   "dense": 41,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.17:4",
+   "target": "BAU.4.4.22",
+   "dense": 332,
+   "lexical": null,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_2,3.17:6",
+   "target": "KU.2.18",
+   "dense": 8,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,3.17:8",
+   "target": "CHU.6.3.2",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.17:9",
+   "target": "BAU.1.4.7",
+   "dense": 130,
+   "lexical": 14,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.17:10",
+   "target": "CHU.6.8.7",
+   "dense": 4,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.17:12",
+   "target": "BAU.2.5.19",
+   "dense": 511,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,3.17:13",
+   "target": "SU.6.11",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.17:14",
+   "target": "BAU.4.4.5",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.17:15",
+   "target": "BAU.4.5.13",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.17:16",
+   "target": "BAU.4.5.14",
+   "dense": 11,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.17:17",
+   "target": "BAU.4.3.15",
+   "dense": 139,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.18:3",
+   "target": "BAU.4.5.13",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.18:4",
+   "target": "BAU.4.3.11",
+   "dense": 1,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.18:5",
+   "target": "BAU.4.3.9",
+   "dense": 85,
+   "lexical": 11,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,3.18:6",
+   "target": "BAU.4.3.30",
+   "dense": 33,
+   "lexical": 34,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.18:7",
+   "target": "CHU.8.12.4",
+   "dense": 7,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.18:8",
+   "target": "BAU.4.3.23",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.19:3",
+   "target": "BAU.4.4.6",
+   "dense": 6,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.20:1",
+   "target": "BAU.4.4.2",
+   "dense": 1336,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.20:2",
+   "target": "BAU.4.4.1",
+   "dense": 52,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.20:3",
+   "target": "BAU.4.3.11",
+   "dense": 3,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.21:1",
+   "target": "BAU.4.4.12",
+   "dense": 630,
+   "lexical": 62,
+   "chars": null,
+   "fused": 297,
+   "final": null
+  },
+  {
+   "source": "BBs_2,3.21:3",
+   "target": "BAU.4.4.22",
+   "dense": 111,
+   "lexical": 12,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,3.22:2",
+   "target": "SU.5.8",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.22:3",
+   "target": "SU.5.8",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.24:1",
+   "target": "PU.3.6",
+   "dense": 1,
+   "lexical": 9,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.24:2",
+   "target": "CHU.8.3.3",
+   "dense": 2,
+   "lexical": 4,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.24:3",
+   "target": "BAU.4.3.7",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.27:1",
+   "target": "CHU.8.8.1",
+   "dense": 20,
+   "lexical": 5,
+   "chars": 6,
+   "fused": 6,
+   "final": 6
+  },
+  {
+   "source": "BBs_2,3.28:2",
+   "target": "BAU.2.1.17",
+   "dense": 260,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.29:1",
+   "target": "BAU.4.4.22",
+   "dense": 32,
+   "lexical": 4,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,3.29:2",
+   "target": "SU.5.9",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.29:3",
+   "target": "SU.6.8",
+   "dense": 84,
+   "lexical": null,
+   "chars": null,
+   "fused": 130,
+   "final": null
+  },
+  {
+   "source": "BBs_2,3.29:6",
+   "target": "PU.6.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.29:7",
+   "target": "PU.6.4",
+   "dense": 19,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.29:9",
+   "target": "CHU.3.14.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.30:1",
+   "target": "BAU.3.7.23",
+   "dense": 17,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.30:2",
+   "target": "CHU.6.8.7",
+   "dense": 1028,
+   "lexical": null,
+   "chars": null,
+   "fused": 36,
+   "final": null
+  },
+  {
+   "source": "BBs_2,3.30:3",
+   "target": "CHU.6.1.6",
+   "dense": 713,
+   "lexical": null,
+   "chars": null,
+   "fused": 61,
+   "final": null
+  },
+  {
+   "source": "BBs_2,3.30:4",
+   "target": "BAU.1.4.7",
+   "dense": 193,
+   "lexical": null,
+   "chars": 329,
+   "fused": 329,
+   "final": null
+  },
+  {
+   "source": "BBs_2,3.30:5",
+   "target": "BAU.4.3.4",
+   "dense": 193,
+   "lexical": 186,
+   "chars": 560,
+   "fused": 560,
+   "final": null
+  },
+  {
+   "source": "BBs_2,3.30:6",
+   "target": "BAU.4.3.7",
+   "dense": 103,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.30:7",
+   "target": "SU.3.8",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.30:8",
+   "target": "CHU.6.8.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.31:1",
+   "target": "CHU.6.9.3",
+   "dense": 302,
+   "lexical": 1,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,3.32:1",
+   "target": "BAU.1.5.3",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.32:2",
+   "target": "BAU.1.5.3",
+   "dense": 21,
+   "lexical": 6,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.32:3",
+   "target": "BAU.1.5.3",
+   "dense": 17,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.34:1",
+   "target": "BAU.4.3.12",
+   "dense": 48,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.34:2",
+   "target": "BAU.2.1.18",
+   "dense": 33,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.35:2",
+   "target": "BAU.2.1.18",
+   "dense": 574,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.36:2",
+   "target": "BAU.2.1.17",
+   "dense": 11,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.39:1",
+   "target": "BAU.2.4.5",
+   "dense": 412,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.40:1",
+   "target": "BAU.4.3.7",
+   "dense": 7,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.40:3",
+   "target": "BAU.4.3.23",
+   "dense": 100,
+   "lexical": null,
+   "chars": 4,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "BBs_2,3.40:4",
+   "target": "BAU.2.4.14",
+   "dense": 6,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.40:5",
+   "target": "BAU.2.4.14",
+   "dense": 197,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.40:6",
+   "target": "BAU.4.3.21",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.40:7",
+   "target": "BAU.4.3.32",
+   "dense": 29,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.40:8",
+   "target": "BAU.4.3.7",
+   "dense": 8,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.40:9",
+   "target": "BAU.4.3.13",
+   "dense": 10,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.40:10",
+   "target": "TU.2.4",
+   "dense": 154,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.43:1",
+   "target": "CHU.8.7.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.43:2",
+   "target": "SU.4.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.44:1",
+   "target": "CHU.3.12.6",
+   "dense": 1,
+   "lexical": 8,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.47:1",
+   "target": "SU.4.6",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.47:2",
+   "target": "KU.5.11",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.47:4",
+   "target": "BAU.3.7.23",
+   "dense": 9,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.47:6",
+   "target": "CHU.6.8.7",
+   "dense": 3,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,3.47:7",
+   "target": "BAU.1.4.10",
+   "dense": 73,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.1:1",
+   "target": "CHU.6.2.3",
+   "dense": 6,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.1:3",
+   "target": "TU.2.7",
+   "dense": 5,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.1:6",
+   "target": "PU.6.4",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.1:7",
+   "target": "BAU.2.1.20",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.3:2",
+   "target": "PU.6.4",
+   "dense": 128,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.4:1",
+   "target": "CHU.6.2.3",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.4:2",
+   "target": "CHU.6.5.4",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.4:3",
+   "target": "CHU.6.1.3",
+   "dense": 222,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.4:4",
+   "target": "CHU.6.8.7",
+   "dense": 9,
+   "lexical": 40,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.5:2",
+   "target": "BAU.3.2.1",
+   "dense": 19,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,4.5:4",
+   "target": "BAU.3.9.4",
+   "dense": 12,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.5:5",
+   "target": "BAU.2.4.11",
+   "dense": 5,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.6:1",
+   "target": "BAU.3.2.8",
+   "dense": 15,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.6:2",
+   "target": "BAU.3.9.4",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.6:3",
+   "target": "BAU.1.5.3",
+   "dense": 2,
+   "lexical": 28,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.6:4",
+   "target": "BAU.4.4.2",
+   "dense": 140,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.6:5",
+   "target": "BAU.4.4.1",
+   "dense": 5,
+   "lexical": 14,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.6:6",
+   "target": "BAU.4.4.2",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.6:7",
+   "target": "BAU.3.2.8",
+   "dense": 468,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.6:8",
+   "target": "PU.4.8",
+   "dense": 867,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.6:9",
+   "target": "BAU.3.9.4",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.8:2",
+   "target": "PU.6.4",
+   "dense": 34,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.8:4",
+   "target": "CHU.5.1.1",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.8:5",
+   "target": "BAU.6.1.13",
+   "dense": 57,
+   "lexical": 22,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.9:1",
+   "target": "CHU.3.18.4",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.11:1",
+   "target": "CHU.5.1.6",
+   "dense": 94,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.11:2",
+   "target": "BAU.4.3.12",
+   "dense": 33,
+   "lexical": 6,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_2,4.11:3",
+   "target": "BAU.1.3.19",
+   "dense": 7,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.12:1",
+   "target": "BAU.1.5.3",
+   "dense": 56,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.13:1",
+   "target": "BAU.1.3.22",
+   "dense": 48,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.14:3",
+   "target": "CHU.3.18.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.14:4",
+   "target": "BAU.1.3.12",
+   "dense": 1,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.16:1",
+   "target": "BAU.1.5.3",
+   "dense": 627,
+   "lexical": null,
+   "chars": 246,
+   "fused": 246,
+   "final": null
+  },
+  {
+   "source": "BBs_2,4.16:2",
+   "target": "BAU.4.4.2",
+   "dense": 144,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.17:1",
+   "target": "BAU.1.5.21",
+   "dense": 52,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.18:1",
+   "target": "BAU.1.3.2",
+   "dense": 78,
+   "lexical": 12,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.19:1",
+   "target": "BAU.1.5.21",
+   "dense": 125,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.19:2",
+   "target": "BAU.1.5.21",
+   "dense": 441,
+   "lexical": 90,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.19:3",
+   "target": "BAU.1.5.21",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.19:4",
+   "target": "BAU.1.5.21",
+   "dense": 125,
+   "lexical": 12,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.19:5",
+   "target": "BAU.1.5.21",
+   "dense": 119,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.20:1",
+   "target": "CHU.6.3.2",
+   "dense": 4,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.20:2",
+   "target": "CHU.8.14.1",
+   "dense": 6,
+   "lexical": 14,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.20:3",
+   "target": "CHU.6.4.1",
+   "dense": 3,
+   "lexical": 8,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.20:4",
+   "target": "CHU.6.3.4",
+   "dense": 386,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.20:6",
+   "target": "CHU.6.4.7",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_2,4.21:1",
+   "target": "CHU.6.5.1",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.1:2",
+   "target": "BAU.4.4.1",
+   "dense": 69,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.1:3",
+   "target": "CHU.5.3.3",
+   "dense": 779,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.1:4",
+   "target": "CHU.5.9.1",
+   "dense": 53,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.1:5",
+   "target": "BAU.4.4.3",
+   "dense": 12,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.3:1",
+   "target": "BAU.4.4.2",
+   "dense": 20,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.4:1",
+   "target": "BAU.3.2.13",
+   "dense": 12,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.4:2",
+   "target": "BAU.3.2.13",
+   "dense": 862,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.5:1",
+   "target": "CHU.5.3.3",
+   "dense": 1005,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.5:2",
+   "target": "CHU.5.4.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.5:3",
+   "target": "CHU.5.4.2",
+   "dense": 22,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.6:1",
+   "target": "CHU.5.10.6",
+   "dense": 1187,
+   "lexical": null,
+   "chars": 138,
+   "fused": 138,
+   "final": null
+  },
+  {
+   "source": "BBs_3,1.6:2",
+   "target": "CHU.5.10.4",
+   "dense": 1,
+   "lexical": 6,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.6:3",
+   "target": "CHU.5.4.2",
+   "dense": 18,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.6:4",
+   "target": "BAU.6.2.9",
+   "dense": 587,
+   "lexical": 4,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,1.6:5",
+   "target": "CHU.5.10.4",
+   "dense": 92,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.6:6",
+   "target": "BAU.6.2.16",
+   "dense": 61,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.7:1",
+   "target": "CHU.3.6.1",
+   "dense": 5,
+   "lexical": 4,
+   "chars": 4,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "BBs_3,1.7:2",
+   "target": "BAU.1.4.10",
+   "dense": 364,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.7:3",
+   "target": "PU.5.4",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.7:4",
+   "target": "BAU.4.3.33",
+   "dense": 28,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.8:1",
+   "target": "CHU.5.10.5",
+   "dense": 66,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.8:2",
+   "target": "BAU.6.2.16",
+   "dense": 53,
+   "lexical": 223,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_3,1.8:3",
+   "target": "BAU.4.4.6",
+   "dense": 4,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.8:4",
+   "target": "CHU.5.10.7",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.8:5",
+   "target": "CHU.5.10.7",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.9:1",
+   "target": "CHU.5.10.7",
+   "dense": 5,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.9:2",
+   "target": "BAU.4.4.5",
+   "dense": 4,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.13:1",
+   "target": "KU.2.6",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.17:1",
+   "target": "CHU.5.3.3",
+   "dense": 46,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.17:2",
+   "target": "CHU.5.10.8",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.17:3",
+   "target": "CHU.5.10.1",
+   "dense": 279,
+   "lexical": null,
+   "chars": null,
+   "fused": 12,
+   "final": null
+  },
+  {
+   "source": "BBs_3,1.17:4",
+   "target": "CHU.5.10.8",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.18:1",
+   "target": "CHU.5.10.8",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.18:2",
+   "target": "CHU.5.3.3",
+   "dense": 1213,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.20:1",
+   "target": "CHU.6.3.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.21:1",
+   "target": "CHU.6.3.1",
+   "dense": 29,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.22:1",
+   "target": "CHU.5.10.5",
+   "dense": 13,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.22:2",
+   "target": "CHU.5.10.5",
+   "dense": 193,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.23:1",
+   "target": "CHU.5.10.6",
+   "dense": 177,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.24:1",
+   "target": "CHU.5.10.6",
+   "dense": 804,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,1.26:1",
+   "target": "CHU.5.10.6",
+   "dense": 402,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.1:1",
+   "target": "BAU.4.3.9",
+   "dense": 729,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.1:2",
+   "target": "BAU.4.3.10",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.1:3",
+   "target": "BAU.4.3.9",
+   "dense": 63,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.2:1",
+   "target": "KU.5.8",
+   "dense": 144,
+   "lexical": null,
+   "chars": 275,
+   "fused": 275,
+   "final": null
+  },
+  {
+   "source": "BBs_3,2.2:2",
+   "target": "KU.1.23",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.2:3",
+   "target": "KU.1.24",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.2:4",
+   "target": "KU.2.24",
+   "dense": 861,
+   "lexical": null,
+   "chars": 118,
+   "fused": 118,
+   "final": null
+  },
+  {
+   "source": "BBs_3,2.2:5",
+   "target": "KU.5.8",
+   "dense": 963,
+   "lexical": null,
+   "chars": null,
+   "fused": 734,
+   "final": null
+  },
+  {
+   "source": "BBs_3,2.2:6",
+   "target": "BAU.4.3.14",
+   "dense": 70,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.3:1",
+   "target": "BAU.4.3.12",
+   "dense": 52,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.3:2",
+   "target": "BAU.2.1.18",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.3:3",
+   "target": "BAU.4.3.10",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.4:2",
+   "target": "BAU.4.3.9",
+   "dense": 406,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.4:3",
+   "target": "KU.5.8",
+   "dense": 28,
+   "lexical": null,
+   "chars": null,
+   "fused": 16,
+   "final": null
+  },
+  {
+   "source": "BBs_3,2.4:4",
+   "target": "CHU.6.9.4",
+   "dense": 955,
+   "lexical": null,
+   "chars": 14,
+   "fused": 14,
+   "final": 14
+  },
+  {
+   "source": "BBs_3,2.5:1",
+   "target": "SU.1.11",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.6:1",
+   "target": "CHU.6.3.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.6:2",
+   "target": "CHU.6.3.2",
+   "dense": 464,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.6:3",
+   "target": "CHU.6.9.4",
+   "dense": 99,
+   "lexical": 8,
+   "chars": 7,
+   "fused": 7,
+   "final": 7
+  },
+  {
+   "source": "BBs_3,2.7:1",
+   "target": "CHU.8.6.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:2",
+   "target": "BAU.2.1.19",
+   "dense": 45,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:4",
+   "target": "BAU.2.1.17",
+   "dense": 102,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:5",
+   "target": "CHU.6.8.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:6",
+   "target": "BAU.4.3.21",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:7",
+   "target": "CHU.8.6.3",
+   "dense": 4,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:8",
+   "target": "BAU.2.1.19",
+   "dense": 382,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:9",
+   "target": "CHU.6.8.1",
+   "dense": 36,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:10",
+   "target": "CHU.6.8.2",
+   "dense": 87,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:11",
+   "target": "CHU.6.9.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:14",
+   "target": "CHU.8.6.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:15",
+   "target": "CHU.8.6.3",
+   "dense": 18,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:16",
+   "target": "CHU.8.6.3",
+   "dense": 86,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:17",
+   "target": "BAU.4.4.7",
+   "dense": 55,
+   "lexical": 14,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:18",
+   "target": "CHU.8.4.2",
+   "dense": 19,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:19",
+   "target": "BAU.2.1.17",
+   "dense": 7,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:20",
+   "target": "BAU.2.1.19",
+   "dense": 189,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:22",
+   "target": "BAU.2.1.19",
+   "dense": 102,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:23",
+   "target": "CHU.6.8.1",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.7:23",
+   "target": "BAU.2.4.14",
+   "dense": 420,
+   "lexical": null,
+   "chars": 362,
+   "fused": 362,
+   "final": null
+  },
+  {
+   "source": "BBs_3,2.7:24",
+   "target": "BAU.4.3.31",
+   "dense": 5,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.8:1",
+   "target": "BAU.2.1.16",
+   "dense": 27,
+   "lexical": 7,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.8:2",
+   "target": "BAU.2.1.20",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.8:3",
+   "target": "CHU.6.10.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.9:1",
+   "target": "BAU.4.3.16",
+   "dense": 3,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,2.9:2",
+   "target": "CHU.8.3.2",
+   "dense": 1,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.9:3",
+   "target": "CHU.6.9.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.10:1",
+   "target": "CHU.6.8.1",
+   "dense": 7,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.10:2",
+   "target": "BAU.4.3.22",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.10:3",
+   "target": "CHU.8.4.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.11:1",
+   "target": "CHU.3.14.2",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.11:2",
+   "target": "BAU.3.8.8",
+   "dense": 51,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.12:1",
+   "target": "BAU.2.5.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.13:1",
+   "target": "KU.4.11",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.13:2",
+   "target": "SU.1.12",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.14:1",
+   "target": "BAU.3.8.8",
+   "dense": 377,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.14:2",
+   "target": "CHU.8.14.1",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.14:4",
+   "target": "BAU.2.5.19",
+   "dense": 314,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.16:1",
+   "target": "BAU.4.5.13",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.17:1",
+   "target": "BAU.2.3.6",
+   "dense": 208,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.21:1",
+   "target": "BAU.2.5.18",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.21:2",
+   "target": "CHU.6.3.2",
+   "dense": 76,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.21:5",
+   "target": "BAU.2.5.19",
+   "dense": 62,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.21:6",
+   "target": "BAU.2.5.19",
+   "dense": 197,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.21:7",
+   "target": "CHU.3.14.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.21:8",
+   "target": "CHU.3.14.1",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.21:11",
+   "target": "CHU.6.8.7",
+   "dense": 28,
+   "lexical": 93,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.22:1",
+   "target": "BAU.2.3.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.22:2",
+   "target": "BAU.2.3.6",
+   "dense": 58,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.22:3",
+   "target": "BAU.2.1.1",
+   "dense": 79,
+   "lexical": 127,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.22:5",
+   "target": "KU.6.13",
+   "dense": 1,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.22:9",
+   "target": "BAU.2.3.6",
+   "dense": 221,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.22:10",
+   "target": "BAU.2.3.6",
+   "dense": 57,
+   "lexical": 6,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_3,2.22:11",
+   "target": "BAU.2.3.6",
+   "dense": 331,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,2.22:12",
+   "target": "BAU.2.1.20",
+   "dense": 65,
+   "lexical": 5,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,2.23:2",
+   "target": "BAU.3.9.23",
+   "dense": 319,
+   "lexical": null,
+   "chars": null,
+   "fused": 31,
+   "final": null
+  },
+  {
+   "source": "BBs_3,2.23:5",
+   "target": "BG.2.25",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.24:1",
+   "target": "KU.4.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.26:2",
+   "target": "BAU.4.4.6",
+   "dense": 31,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.27:3",
+   "target": "CHU.6.8.7",
+   "dense": 18,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.27:4",
+   "target": "BAU.1.4.10",
+   "dense": 45,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.27:5",
+   "target": "BAU.3.4.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.27:6",
+   "target": "BAU.3.7.3",
+   "dense": 1,
+   "lexical": null,
+   "chars": 7,
+   "fused": 7,
+   "final": 7
+  },
+  {
+   "source": "BBs_3,2.30:1",
+   "target": "BAU.3.7.23",
+   "dense": 9,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.30:2",
+   "target": "BAU.2.3.6",
+   "dense": 135,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.30:3",
+   "target": "BAU.2.5.19",
+   "dense": 478,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.31:1",
+   "target": "CHU.8.4.1",
+   "dense": 8,
+   "lexical": 96,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.31:2",
+   "target": "CHU.8.4.2",
+   "dense": 34,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.31:3",
+   "target": "CHU.6.8.1",
+   "dense": 40,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.31:5",
+   "target": "BAU.4.3.21",
+   "dense": 19,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.31:6",
+   "target": "CHU.1.6.6",
+   "dense": 56,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.31:7",
+   "target": "CHU.1.7.5",
+   "dense": 232,
+   "lexical": 4,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.31:8",
+   "target": "CHU.1.7.5",
+   "dense": 23,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.31:9",
+   "target": "CHU.1.6.8",
+   "dense": 370,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.31:10",
+   "target": "CHU.1.7.6",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.32:1",
+   "target": "CHU.6.2.1",
+   "dense": 697,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.35:1",
+   "target": "CHU.6.8.1",
+   "dense": 422,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.35:2",
+   "target": "CHU.6.8.1",
+   "dense": 14,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.35:3",
+   "target": "CHU.3.12.8",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.35:4",
+   "target": "CHU.3.12.9",
+   "dense": 3,
+   "lexical": 7,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.36:1",
+   "target": "CHU.7.25.1",
+   "dense": 6,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.36:2",
+   "target": "CHU.7.25.1",
+   "dense": 77,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.36:3",
+   "target": "CHU.7.25.2",
+   "dense": 47,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.36:4",
+   "target": "BAU.2.4.6",
+   "dense": 3,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.36:5",
+   "target": "CHU.7.25.2",
+   "dense": 73,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.36:6",
+   "target": "BAU.4.4.1",
+   "dense": 1301,
+   "lexical": null,
+   "chars": null,
+   "fused": 16,
+   "final": null
+  },
+  {
+   "source": "BBs_3,2.36:7",
+   "target": "SU.3.9",
+   "dense": 1,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.36:8",
+   "target": "BAU.2.5.19",
+   "dense": 450,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.37:1",
+   "target": "CHU.8.1.3",
+   "dense": 1,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.37:2",
+   "target": "CHU.3.14.3",
+   "dense": 6,
+   "lexical": null,
+   "chars": 4,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "BBs_3,2.37:3",
+   "target": "BG.2.24",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,2.39:1",
+   "target": "BAU.4.4.24",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.1:2",
+   "target": "BAU.6.1.1",
+   "dense": 256,
+   "lexical": 6,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.2:1",
+   "target": "BAU.6.2.14",
+   "dense": 8,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.2:2",
+   "target": "CHU.5.10.10",
+   "dense": 67,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.2:3",
+   "target": "BAU.6.1.6",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.2:4",
+   "target": "CHU.5.9.2",
+   "dense": 20,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.2:5",
+   "target": "BAU.6.2.14",
+   "dense": 49,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.4:1",
+   "target": "KU.2.15",
+   "dense": 1288,
+   "lexical": null,
+   "chars": null,
+   "fused": 379,
+   "final": null
+  },
+  {
+   "source": "BBs_3,3.4:2",
+   "target": "KU.6.2",
+   "dense": 68,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.4:4",
+   "target": "CHU.5.18.1",
+   "dense": 4,
+   "lexical": 11,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.6:1",
+   "target": "BAU.1.3.1",
+   "dense": 284,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.6:2",
+   "target": "BAU.1.3.2",
+   "dense": 28,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.6:3",
+   "target": "BAU.1.3.7",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.6:5",
+   "target": "CHU.1.2.7",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.6:6",
+   "target": "BAU.1.3.2",
+   "dense": 21,
+   "lexical": null,
+   "chars": 4,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "BBs_3,3.6:7",
+   "target": "CHU.1.2.7",
+   "dense": 34,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.6:8",
+   "target": "BAU.1.3.23",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.7:1",
+   "target": "CHU.1.1.1",
+   "dense": 4,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.7:2",
+   "target": "CHU.1.1.10",
+   "dense": 480,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.7:3",
+   "target": "CHU.1.2.2",
+   "dense": 43,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.7:4",
+   "target": "BAU.1.3.2",
+   "dense": 4,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,3.7:5",
+   "target": "BAU.1.3.24",
+   "dense": 198,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.7:6",
+   "target": "CHU.1.9.1",
+   "dense": 356,
+   "lexical": 11,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.7:7",
+   "target": "CHU.1.9.2",
+   "dense": 1,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.9:1",
+   "target": "CHU.1.1.1",
+   "dense": 5,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.9:2",
+   "target": "CHU.6.8.7",
+   "dense": 58,
+   "lexical": null,
+   "chars": 6,
+   "fused": 6,
+   "final": 6
+  },
+  {
+   "source": "BBs_3,3.9:3",
+   "target": "CHU.1.1.7",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.10:1",
+   "target": "BAU.6.1.14",
+   "dense": 1,
+   "lexical": 34,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,3.11:1",
+   "target": "TU.2.5",
+   "dense": 6,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.12:1",
+   "target": "CHU.6.2.1",
+   "dense": 284,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.14:1",
+   "target": "KU.3.10",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.14:2",
+   "target": "KU.3.11",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.14:3",
+   "target": "KU.3.15",
+   "dense": 39,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.15:1",
+   "target": "KU.3.12",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.15:2",
+   "target": "KU.3.13",
+   "dense": 9,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.15:4",
+   "target": "KU.3.9",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.16:4",
+   "target": "BAU.1.4.1",
+   "dense": 1080,
+   "lexical": null,
+   "chars": 4,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "BBs_3,3.16:5",
+   "target": "BAU.1.4.1",
+   "dense": 1,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.16:7",
+   "target": "BAU.1.4.1",
+   "dense": 37,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.16:8",
+   "target": "BAU.1.4.1",
+   "dense": 68,
+   "lexical": 5,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,3.17:1",
+   "target": "CHU.6.2.3",
+   "dense": 8,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.17:8",
+   "target": "BAU.4.3.7",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.17:9",
+   "target": "BAU.4.4.25",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.17:10",
+   "target": "CHU.6.2.1",
+   "dense": 208,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.17:11",
+   "target": "CHU.6.8.7",
+   "dense": 18,
+   "lexical": 14,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.17:12",
+   "target": "CHU.6.2.1",
+   "dense": 1436,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.17:13",
+   "target": "BAU.4.3.7",
+   "dense": 17,
+   "lexical": 18,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.17:14",
+   "target": "CHU.6.1.1",
+   "dense": 1743,
+   "lexical": null,
+   "chars": 342,
+   "fused": 342,
+   "final": null
+  },
+  {
+   "source": "BBs_3,3.17:15",
+   "target": "CHU.6.8.7",
+   "dense": 31,
+   "lexical": null,
+   "chars": 10,
+   "fused": 10,
+   "final": 10
+  },
+  {
+   "source": "BBs_3,3.18:1",
+   "target": "CHU.5.2.2",
+   "dense": 6,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.18:2",
+   "target": "BAU.6.1.14",
+   "dense": 132,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.18:3",
+   "target": "BAU.6.1.14",
+   "dense": 159,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.18:4",
+   "target": "BAU.6.1.14",
+   "dense": 1436,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.19:1",
+   "target": "BAU.5.6.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.20:1",
+   "target": "BAU.5.5.1",
+   "dense": 230,
+   "lexical": 6,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_3,3.21:1",
+   "target": "BAU.5.5.3",
+   "dense": 1,
+   "lexical": 188,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,3.22:1",
+   "target": "CHU.1.7.5",
+   "dense": 11,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.22:2",
+   "target": "CHU.1.7.5",
+   "dense": 14,
+   "lexical": 38,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.23:1",
+   "target": "CHU.3.14.3",
+   "dense": 1,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.23:2",
+   "target": "CHU.8.1.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.23:3",
+   "target": "CHU.4.15.1",
+   "dense": 331,
+   "lexical": 95,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.23:4",
+   "target": "CHU.3.14.3",
+   "dense": 191,
+   "lexical": 119,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.23:5",
+   "target": "CHU.4.15.4",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.23:6",
+   "target": "CHU.8.1.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.24:4",
+   "target": "CHU.3.16.7",
+   "dense": 12,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.25:2",
+   "target": "CHU.3.15.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.26:1",
+   "target": "CHU.8.13.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.26:4",
+   "target": "CHU.2.10.5",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.26:5",
+   "target": "CHU.8.13.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.27:3",
+   "target": "CHU.8.13.1",
+   "dense": 28,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.31:1",
+   "target": "CHU.5.10.1",
+   "dense": 1,
+   "lexical": 4,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.31:2",
+   "target": "CHU.5.10.1",
+   "dense": 4,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.31:3",
+   "target": "BAU.6.2.15",
+   "dense": 7,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.31:4",
+   "target": "BAU.6.2.16",
+   "dense": 308,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.31:5",
+   "target": "BG.8.23",
+   "dense": 620,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,3.32:1",
+   "target": "CHU.3.11.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.32:2",
+   "target": "CHU.6.14.2",
+   "dense": 108,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.32:4",
+   "target": "CHU.7.26.2",
+   "dense": 423,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.32:5",
+   "target": "BG.4.37",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.32:6",
+   "target": "CHU.6.14.2",
+   "dense": 462,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.32:7",
+   "target": "BAU.1.4.10",
+   "dense": 17,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.32:8",
+   "target": "BAU.3.4.1",
+   "dense": 88,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.32:9",
+   "target": "BAU.1.4.10",
+   "dense": 47,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.33:1",
+   "target": "BAU.3.8.8",
+   "dense": 2,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.34:2",
+   "target": "KU.3.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.34:3",
+   "target": "SU.4.7",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.34:4",
+   "target": "KU.2.14",
+   "dense": 38,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.34:5",
+   "target": "KU.3.2",
+   "dense": 5,
+   "lexical": 26,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.35:1",
+   "target": "SU.6.11",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.36:1",
+   "target": "CHU.6.8.7",
+   "dense": 5,
+   "lexical": 15,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,3.36:2",
+   "target": "CHU.6.5.4",
+   "dense": 25,
+   "lexical": 16,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.36:3",
+   "target": "BAU.3.5.1",
+   "dense": 132,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.38:1",
+   "target": "BAU.5.4.1",
+   "dense": 4,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.38:2",
+   "target": "BAU.5.5.2",
+   "dense": 4,
+   "lexical": 4,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.38:4",
+   "target": "BAU.5.5.3",
+   "dense": 1798,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.38:5",
+   "target": "BAU.5.5.2",
+   "dense": 108,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.38:6",
+   "target": "CHU.1.6.6",
+   "dense": 36,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.38:7",
+   "target": "CHU.4.15.1",
+   "dense": 5,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.38:8",
+   "target": "CHU.1.6.1",
+   "dense": 655,
+   "lexical": 43,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,3.38:9",
+   "target": "CHU.1.6.8",
+   "dense": 34,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.38:10",
+   "target": "CHU.1.7.9",
+   "dense": 663,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.39:1",
+   "target": "CHU.8.1.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.39:2",
+   "target": "CHU.8.1.5",
+   "dense": 24,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,3.39:3",
+   "target": "BAU.4.4.22",
+   "dense": 5,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.39:4",
+   "target": "CHU.8.1.5",
+   "dense": 430,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.39:6",
+   "target": "CHU.8.1.6",
+   "dense": 42,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.39:7",
+   "target": "BAU.4.3.14",
+   "dense": 419,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.39:8",
+   "target": "BAU.4.3.15",
+   "dense": 88,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.39:9",
+   "target": "BAU.3.9.26",
+   "dense": 817,
+   "lexical": 9,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_3,3.40:1",
+   "target": "CHU.5.19.1",
+   "dense": 1,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.40:2",
+   "target": "CHU.5.24.2",
+   "dense": 2,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.40:3",
+   "target": "CHU.5.24.5",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.41:1",
+   "target": "CHU.5.19.1",
+   "dense": 2,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.41:2",
+   "target": "CHU.5.18.2",
+   "dense": 2,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.42:1",
+   "target": "CHU.1.1.1",
+   "dense": 143,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.42:2",
+   "target": "CHU.1.1.7",
+   "dense": 174,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.42:4",
+   "target": "CHU.1.10.9",
+   "dense": 5,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.42:5",
+   "target": "CHU.1.10.10",
+   "dense": 129,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.42:6",
+   "target": "CHU.1.10.11",
+   "dense": 160,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.42:7",
+   "target": "CHU.1.1.10",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.42:8",
+   "target": "CHU.2.2.3",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:1",
+   "target": "BAU.1.5.21",
+   "dense": 311,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:2",
+   "target": "CHU.4.3.1",
+   "dense": 14,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:3",
+   "target": "CHU.4.3.2",
+   "dense": 6,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:5",
+   "target": "BAU.1.5.13",
+   "dense": 6,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:6",
+   "target": "BAU.1.5.23",
+   "dense": 630,
+   "lexical": 11,
+   "chars": 6,
+   "fused": 6,
+   "final": 6
+  },
+  {
+   "source": "BBs_3,3.43:7",
+   "target": "BAU.1.5.23",
+   "dense": 328,
+   "lexical": 11,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:8",
+   "target": "BAU.1.5.23",
+   "dense": 741,
+   "lexical": 14,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:9",
+   "target": "CHU.4.3.6",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:10",
+   "target": "BAU.1.5.22",
+   "dense": 142,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:11",
+   "target": "BAU.1.5.23",
+   "dense": 343,
+   "lexical": 13,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:12",
+   "target": "BAU.1.5.21",
+   "dense": 188,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:13",
+   "target": "BAU.1.5.21",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:14",
+   "target": "BAU.1.5.23",
+   "dense": 62,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:15",
+   "target": "BAU.1.5.23",
+   "dense": 149,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:16",
+   "target": "BAU.1.5.22",
+   "dense": 366,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:17",
+   "target": "CHU.4.3.4",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.43:18",
+   "target": "CHU.4.3.8",
+   "dense": 38,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.51:1",
+   "target": "BAU.3.2.10",
+   "dense": 393,
+   "lexical": 1,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,3.51:2",
+   "target": "CHU.5.4.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.55:1",
+   "target": "CHU.1.1.1",
+   "dense": 1157,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.55:2",
+   "target": "CHU.2.1.1",
+   "dense": 252,
+   "lexical": null,
+   "chars": null,
+   "fused": 126,
+   "final": null
+  },
+  {
+   "source": "BBs_3,3.55:3",
+   "target": "CHU.1.1.1",
+   "dense": 46,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.57:1",
+   "target": "CHU.5.11.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.57:2",
+   "target": "CHU.5.12.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.57:3",
+   "target": "CHU.5.18.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.57:4",
+   "target": "CHU.5.12.1",
+   "dense": 1107,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.57:5",
+   "target": "CHU.5.12.2",
+   "dense": 391,
+   "lexical": 3,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,3.57:6",
+   "target": "CHU.5.12.2",
+   "dense": 612,
+   "lexical": 6,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.57:7",
+   "target": "CHU.5.18.1",
+   "dense": 35,
+   "lexical": 12,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,3.57:8",
+   "target": "CHU.5.12.2",
+   "dense": 1192,
+   "lexical": 1,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_3,3.58:1",
+   "target": "CHU.3.14.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.58:2",
+   "target": "CHU.4.10.5",
+   "dense": 5,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.58:3",
+   "target": "CHU.8.1.5",
+   "dense": 17,
+   "lexical": 3,
+   "chars": 4,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "BBs_3,3.58:4",
+   "target": "CHU.4.3.3",
+   "dense": 431,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.58:5",
+   "target": "CHU.5.1.1",
+   "dense": 7,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.58:6",
+   "target": "CHU.7.15.1",
+   "dense": 19,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.58:7",
+   "target": "CHU.3.14.1",
+   "dense": 69,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.59:1",
+   "target": "CHU.3.14.2",
+   "dense": 4,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.59:3",
+   "target": "CHU.8.1.5",
+   "dense": 22,
+   "lexical": 3,
+   "chars": 4,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "BBs_3,3.59:4",
+   "target": "CHU.3.14.4",
+   "dense": 71,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.59:5",
+   "target": "BAU.4.1.2",
+   "dense": 1049,
+   "lexical": 16,
+   "chars": 4,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "BBs_3,3.60:1",
+   "target": "CHU.3.15.2",
+   "dense": 11,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.60:2",
+   "target": "CHU.7.1.5",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.63:1",
+   "target": "CHU.1.5.5",
+   "dense": 16,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.64:1",
+   "target": "CHU.1.1.9",
+   "dense": 5,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,3.66:1",
+   "target": "CHU.4.17.10",
+   "dense": 7,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.1:1",
+   "target": "CHU.7.1.3",
+   "dense": 81,
+   "lexical": 4,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.1:5",
+   "target": "CHU.8.7.1",
+   "dense": 17,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,4.1:6",
+   "target": "CHU.8.7.1",
+   "dense": 4,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,4.1:7",
+   "target": "BAU.4.5.6",
+   "dense": 14,
+   "lexical": 1,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,4.1:8",
+   "target": "BAU.4.5.15",
+   "dense": 833,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.3:1",
+   "target": "BAU.3.1.1",
+   "dense": 5,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.3:2",
+   "target": "CHU.5.11.5",
+   "dense": 8,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.4:1",
+   "target": "CHU.1.1.10",
+   "dense": 11,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.5:1",
+   "target": "BAU.4.4.2",
+   "dense": 159,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.6:1",
+   "target": "CHU.8.15.1",
+   "dense": 6,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.7:1",
+   "target": "IU.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.8:6",
+   "target": "KU.6.2",
+   "dense": 21,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.8:7",
+   "target": "BAU.3.8.9",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.8:8",
+   "target": "CHU.6.2.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.8:9",
+   "target": "BAU.2.4.5",
+   "dense": 33,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.8:10",
+   "target": "BAU.3.4.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.8:11",
+   "target": "CHU.8.7.4",
+   "dense": 14,
+   "lexical": 3,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,4.8:12",
+   "target": "CHU.8.9.3",
+   "dense": 21,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.8:13",
+   "target": "BAU.2.4.10",
+   "dense": 5,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.8:14",
+   "target": "BAU.3.5.1",
+   "dense": 1558,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.8:15",
+   "target": "CHU.8.12.3",
+   "dense": 3,
+   "lexical": 113,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,4.8:16",
+   "target": "CHU.6.8.7",
+   "dense": 249,
+   "lexical": null,
+   "chars": 5,
+   "fused": 5,
+   "final": 5
+  },
+  {
+   "source": "BBs_3,4.8:17",
+   "target": "BAU.3.8.11",
+   "dense": 5,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.9:1",
+   "target": "BAU.3.5.1",
+   "dense": 513,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.9:2",
+   "target": "BAU.4.5.15",
+   "dense": 265,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.9:3",
+   "target": "CHU.5.11.5",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.10:1",
+   "target": "CHU.1.1.10",
+   "dense": 5,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.10:2",
+   "target": "CHU.1.1.1",
+   "dense": 29,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.11:1",
+   "target": "BAU.4.4.2",
+   "dense": 387,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.11:2",
+   "target": "BAU.4.4.6",
+   "dense": 797,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.11:3",
+   "target": "BAU.4.4.6",
+   "dense": 7,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.12:1",
+   "target": "CHU.8.15.1",
+   "dense": 83,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.13:1",
+   "target": "IU.2",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.14:1",
+   "target": "IU.2",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.14:2",
+   "target": "IU.2",
+   "dense": 31,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.15:1",
+   "target": "BAU.4.4.22",
+   "dense": 113,
+   "lexical": 27,
+   "chars": 210,
+   "fused": 210,
+   "final": null
+  },
+  {
+   "source": "BBs_3,4.16:1",
+   "target": "BAU.2.4.14",
+   "dense": 547,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.17:1",
+   "target": "CHU.2.23.1",
+   "dense": 5,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.17:2",
+   "target": "CHU.5.10.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.17:4",
+   "target": "BAU.4.4.22",
+   "dense": 237,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.18:2",
+   "target": "CHU.2.23.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.18:4",
+   "target": "CHU.5.10.1",
+   "dense": 1,
+   "lexical": 7,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.18:7",
+   "target": "BAU.4.4.22",
+   "dense": 1204,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.19:2",
+   "target": "BAU.4.4.22",
+   "dense": 198,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.19:5",
+   "target": "CHU.2.23.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.19:6",
+   "target": "CHU.5.10.1",
+   "dense": 46,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.20:2",
+   "target": "BG.5.17",
+   "dense": 1,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.21:1",
+   "target": "CHU.1.1.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.21:2",
+   "target": "CHU.1.6.1",
+   "dense": 5,
+   "lexical": 15,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.22:1",
+   "target": "CHU.1.1.1",
+   "dense": 80,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.22:2",
+   "target": "CHU.2.2.1",
+   "dense": 96,
+   "lexical": 2,
+   "chars": 6,
+   "fused": 6,
+   "final": 6
+  },
+  {
+   "source": "BBs_3,4.22:3",
+   "target": "CHU.1.1.7",
+   "dense": 305,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.22:4",
+   "target": "CHU.1.7.9",
+   "dense": 17,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.22:5",
+   "target": "CHU.2.2.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.23:1",
+   "target": "BAU.4.5.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.23:3",
+   "target": "CHU.4.1.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.24:1",
+   "target": "BAU.4.5.6",
+   "dense": 13,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,4.24:2",
+   "target": "CHU.4.3.1",
+   "dense": 128,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.26:1",
+   "target": "BAU.4.4.22",
+   "dense": 22,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.26:2",
+   "target": "KU.2.15",
+   "dense": 402,
+   "lexical": null,
+   "chars": 5,
+   "fused": 5,
+   "final": 5
+  },
+  {
+   "source": "BBs_3,4.27:1",
+   "target": "BAU.4.4.23",
+   "dense": 22,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.28:1",
+   "target": "CHU.5.2.1",
+   "dense": 39,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.28:2",
+   "target": "BAU.6.1.14",
+   "dense": 19,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.28:3",
+   "target": "CHU.2.13.2",
+   "dense": 410,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.28:4",
+   "target": "CHU.5.2.1",
+   "dense": 42,
+   "lexical": 6,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.28:5",
+   "target": "CHU.1.10.1",
+   "dense": 3,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.28:6",
+   "target": "CHU.1.10.4",
+   "dense": 214,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.28:7",
+   "target": "CHU.1.10.4",
+   "dense": 9,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.31:1",
+   "target": "CHU.5.2.1",
+   "dense": 6,
+   "lexical": 4,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.32:2",
+   "target": "BAU.4.4.22",
+   "dense": 44,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.33:1",
+   "target": "BAU.4.4.22",
+   "dense": 23,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.33:4",
+   "target": "BAU.4.4.22",
+   "dense": 275,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.34:1",
+   "target": "BAU.4.4.22",
+   "dense": 176,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.35:1",
+   "target": "CHU.8.5.3",
+   "dense": 36,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.39:1",
+   "target": "BAU.4.4.1",
+   "dense": 730,
+   "lexical": null,
+   "chars": null,
+   "fused": 327,
+   "final": null
+  },
+  {
+   "source": "BBs_3,4.40:1",
+   "target": "CHU.2.23.1",
+   "dense": 82,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.44:1",
+   "target": "CHU.2.3.2",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.44:2",
+   "target": "BAU.1.3.28",
+   "dense": 109,
+   "lexical": 24,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.45:1",
+   "target": "CHU.1.2.13",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.47:1",
+   "target": "BAU.3.5.1",
+   "dense": 363,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.47:2",
+   "target": "BG.10.37",
+   "dense": 2,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.47:3",
+   "target": "CHU.8.15.1",
+   "dense": 399,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.49:1",
+   "target": "CHU.2.23.1",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.50:1",
+   "target": "BAU.3.5.1",
+   "dense": 452,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.51:2",
+   "target": "KU.2.7",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.51:3",
+   "target": "BG.6.36",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.51:4",
+   "target": "BG.6.40",
+   "dense": 104,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.51:5",
+   "target": "BG.6.43",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.51:6",
+   "target": "BG.6.45",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.52:1",
+   "target": "BAU.3.8.8",
+   "dense": 14,
+   "lexical": null,
+   "chars": 4,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "BBs_3,4.52:2",
+   "target": "BAU.3.9.23",
+   "dense": 507,
+   "lexical": null,
+   "chars": null,
+   "fused": 22,
+   "final": null
+  },
+  {
+   "source": "BBs_3,4.52:3",
+   "target": "CHU.7.24.1",
+   "dense": 6,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.52:5",
+   "target": "BAU.2.4.6",
+   "dense": 941,
+   "lexical": 109,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.52:6",
+   "target": "BAU.4.4.25",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_3,4.52:7",
+   "target": "BAU.4.5.15",
+   "dense": 5,
+   "lexical": 8,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_3,4.52:8",
+   "target": "CHU.3.14.2",
+   "dense": 4,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.1:1",
+   "target": "BAU.4.4.21",
+   "dense": 355,
+   "lexical": 58,
+   "chars": 8,
+   "fused": 8,
+   "final": 8
+  },
+  {
+   "source": "BBs_4,1.1:2",
+   "target": "BAU.4.5.6",
+   "dense": 225,
+   "lexical": null,
+   "chars": null,
+   "fused": 145,
+   "final": null
+  },
+  {
+   "source": "BBs_4,1.1:3",
+   "target": "CHU.8.7.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.1:4",
+   "target": "CHU.4.1.4",
+   "dense": 12,
+   "lexical": 178,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.1:5",
+   "target": "CHU.5.2.2",
+   "dense": 456,
+   "lexical": null,
+   "chars": null,
+   "fused": 267,
+   "final": null
+  },
+  {
+   "source": "BBs_4,1.1:6",
+   "target": "CHU.3.18.1",
+   "dense": 1,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.1:7",
+   "target": "CHU.3.18.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.2:1",
+   "target": "CHU.1.5.1",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.2:2",
+   "target": "CHU.1.5.2",
+   "dense": 418,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.2:3",
+   "target": "CHU.6.8.7",
+   "dense": 2,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.2:4",
+   "target": "CHU.6.8.7",
+   "dense": 4,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.2:5",
+   "target": "CHU.6.8.7",
+   "dense": 104,
+   "lexical": 5,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_4,1.2:6",
+   "target": "BAU.4.5.6",
+   "dense": 1642,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,1.2:8",
+   "target": "BAU.3.8.11",
+   "dense": 160,
+   "lexical": null,
+   "chars": 395,
+   "fused": 395,
+   "final": null
+  },
+  {
+   "source": "BBs_4,1.2:9",
+   "target": "BAU.3.8.11",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.2:10",
+   "target": "BAU.3.8.11",
+   "dense": 97,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.2:11",
+   "target": "BAU.3.8.8",
+   "dense": 101,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.2:12",
+   "target": "BAU.4.3.23",
+   "dense": 263,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.2:13",
+   "target": "BAU.4.4.22",
+   "dense": 413,
+   "lexical": 34,
+   "chars": 184,
+   "fused": 184,
+   "final": null
+  },
+  {
+   "source": "BBs_4,1.2:14",
+   "target": "BG.3.17",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.3:1",
+   "target": "BAU.3.4.1",
+   "dense": 5,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.3:2",
+   "target": "BAU.3.7.3",
+   "dense": 1,
+   "lexical": null,
+   "chars": 7,
+   "fused": 7,
+   "final": 7
+  },
+  {
+   "source": "BBs_4,1.3:3",
+   "target": "CHU.6.8.7",
+   "dense": 1,
+   "lexical": 14,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.3:4",
+   "target": "CHU.3.18.1",
+   "dense": 24,
+   "lexical": 13,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.3:5",
+   "target": "CHU.3.19.1",
+   "dense": 19,
+   "lexical": 99,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.3:6",
+   "target": "BAU.1.4.10",
+   "dense": 914,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.3:7",
+   "target": "BAU.4.5.7",
+   "dense": 1579,
+   "lexical": null,
+   "chars": null,
+   "fused": 179,
+   "final": null
+  },
+  {
+   "source": "BBs_4,1.3:8",
+   "target": "BAU.2.4.14",
+   "dense": 324,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.3:9",
+   "target": "BAU.4.3.22",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.3:10",
+   "target": "BAU.4.3.22",
+   "dense": 134,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.4:1",
+   "target": "CHU.3.18.1",
+   "dense": 1,
+   "lexical": 43,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.4:2",
+   "target": "CHU.3.19.1",
+   "dense": 29,
+   "lexical": 56,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.4:3",
+   "target": "CHU.7.1.5",
+   "dense": 7,
+   "lexical": 10,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.5:1",
+   "target": "CHU.3.19.4",
+   "dense": 107,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.5:2",
+   "target": "CHU.7.2.2",
+   "dense": 3,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.5:3",
+   "target": "CHU.7.4.3",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:1",
+   "target": "CHU.1.3.1",
+   "dense": 38,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:2",
+   "target": "CHU.2.2.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,1.6:3",
+   "target": "CHU.2.8.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,1.6:4",
+   "target": "CHU.1.6.1",
+   "dense": 48,
+   "lexical": 15,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:5",
+   "target": "CHU.1.6.1",
+   "dense": 8,
+   "lexical": 15,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:6",
+   "target": "CHU.1.6.1",
+   "dense": 179,
+   "lexical": 31,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_4,1.6:7",
+   "target": "CHU.2.2.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,1.6:8",
+   "target": "CHU.2.11.1",
+   "dense": 10,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:9",
+   "target": "CHU.3.19.1",
+   "dense": 34,
+   "lexical": 99,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:10",
+   "target": "CHU.2.2.1",
+   "dense": 9,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:11",
+   "target": "CHU.1.1.10",
+   "dense": 12,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:12",
+   "target": "CHU.2.2.3",
+   "dense": 4,
+   "lexical": 7,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:13",
+   "target": "CHU.1.1.1",
+   "dense": 3,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:14",
+   "target": "CHU.1.1.10",
+   "dense": 776,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:15",
+   "target": "CHU.1.6.1",
+   "dense": 121,
+   "lexical": 15,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_4,1.6:16",
+   "target": "CHU.1.6.1",
+   "dense": 314,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:17",
+   "target": "CHU.1.7.7",
+   "dense": 2,
+   "lexical": 3,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,1.6:18",
+   "target": "CHU.2.2.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,1.6:19",
+   "target": "CHU.2.11.1",
+   "dense": 4,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:20",
+   "target": "CHU.2.9.1",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:21",
+   "target": "CHU.2.8.1",
+   "dense": 747,
+   "lexical": null,
+   "chars": null,
+   "fused": 166,
+   "final": null
+  },
+  {
+   "source": "BBs_4,1.6:22",
+   "target": "CHU.2.7.2",
+   "dense": 47,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:23",
+   "target": "CHU.2.8.1",
+   "dense": 1,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.6:24",
+   "target": "CHU.2.2.1",
+   "dense": 31,
+   "lexical": 3,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,1.9:1",
+   "target": "CHU.7.6.1",
+   "dense": 28,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.10:1",
+   "target": "BG.6.11",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.11:1",
+   "target": "SU.2.10",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.12:1",
+   "target": "BG.8.6",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.12:2",
+   "target": "BG.8.10",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.13:1",
+   "target": "CHU.4.14.3",
+   "dense": 17,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.13:2",
+   "target": "CHU.5.24.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.14:1",
+   "target": "BAU.4.4.22",
+   "dense": 367,
+   "lexical": 17,
+   "chars": 25,
+   "fused": 25,
+   "final": 25
+  },
+  {
+   "source": "BBs_4,1.14:3",
+   "target": "CHU.8.4.1",
+   "dense": 134,
+   "lexical": 26,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.15:1",
+   "target": "BAU.4.4.22",
+   "dense": 454,
+   "lexical": 17,
+   "chars": 25,
+   "fused": 25,
+   "final": 25
+  },
+  {
+   "source": "BBs_4,1.15:2",
+   "target": "CHU.6.14.2",
+   "dense": 71,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.16:1",
+   "target": "BAU.4.4.22",
+   "dense": 31,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.18:1",
+   "target": "CHU.4.17.10",
+   "dense": 10,
+   "lexical": 20,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.18:2",
+   "target": "CHU.1.1.10",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.18:3",
+   "target": "BG.2.39",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.18:4",
+   "target": "BG.2.49",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.18:5",
+   "target": "CHU.1.1.10",
+   "dense": 7,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,1.19:1",
+   "target": "CHU.6.14.2",
+   "dense": 5,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.1:1",
+   "target": "CHU.6.8.6",
+   "dense": 3,
+   "lexical": 3,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,2.2:1",
+   "target": "PU.3.9",
+   "dense": 73,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.3:1",
+   "target": "CHU.6.8.6",
+   "dense": 385,
+   "lexical": 6,
+   "chars": 5,
+   "fused": 5,
+   "final": 5
+  },
+  {
+   "source": "BBs_4,2.3:2",
+   "target": "CHU.6.8.6",
+   "dense": 148,
+   "lexical": 34,
+   "chars": 29,
+   "fused": 29,
+   "final": 29
+  },
+  {
+   "source": "BBs_4,2.3:3",
+   "target": "CHU.6.5.4",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.4:1",
+   "target": "BAU.4.4.2",
+   "dense": 120,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.4:2",
+   "target": "BAU.4.4.2",
+   "dense": 170,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.6:1",
+   "target": "CHU.5.3.3",
+   "dense": 1235,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.6:3",
+   "target": "BAU.3.2.13",
+   "dense": 218,
+   "lexical": 10,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.6:4",
+   "target": "BAU.3.2.13",
+   "dense": 11,
+   "lexical": 19,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.7:1",
+   "target": "CHU.6.8.3",
+   "dense": 2,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,2.7:2",
+   "target": "BAU.4.4.6",
+   "dense": 1155,
+   "lexical": 9,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.8:1",
+   "target": "CHU.6.8.6",
+   "dense": 500,
+   "lexical": 3,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_4,2.8:2",
+   "target": "KU.5.7",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.12:1",
+   "target": "BAU.4.4.6",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.13:1",
+   "target": "BAU.3.2.11",
+   "dense": 14,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.13:3",
+   "target": "BAU.3.2.11",
+   "dense": 48,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.13:4",
+   "target": "BAU.4.4.2",
+   "dense": 82,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.13:5",
+   "target": "BAU.4.4.6",
+   "dense": 81,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.13:6",
+   "target": "BAU.4.4.6",
+   "dense": 17,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,2.15:1",
+   "target": "PU.6.5",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.16:1",
+   "target": "PU.6.5",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.17:1",
+   "target": "BAU.4.4.2",
+   "dense": 137,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.17:2",
+   "target": "CHU.8.6.6",
+   "dense": 2,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,2.18:1",
+   "target": "CHU.8.1.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.18:2",
+   "target": "CHU.8.6.1",
+   "dense": 36,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.18:3",
+   "target": "CHU.8.6.5",
+   "dense": 5,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.18:4",
+   "target": "CHU.8.6.6",
+   "dense": 89,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,2.19:1",
+   "target": "CHU.8.6.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.19:2",
+   "target": "CHU.8.6.5",
+   "dense": 582,
+   "lexical": 16,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.20:1",
+   "target": "CHU.4.15.5",
+   "dense": 31,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,2.20:3",
+   "target": "BG.8.23",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.21:1",
+   "target": "BG.8.24",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,2.21:2",
+   "target": "BG.8.23",
+   "dense": 14,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.1:1",
+   "target": "CHU.8.6.5",
+   "dense": 52,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.1:2",
+   "target": "BAU.6.2.15",
+   "dense": 4,
+   "lexical": 3,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_4,3.1:4",
+   "target": "BAU.5.10.1",
+   "dense": 9,
+   "lexical": 116,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.1:6",
+   "target": "CHU.8.6.5",
+   "dense": 127,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.1:7",
+   "target": "CHU.8.6.5",
+   "dense": 899,
+   "lexical": 16,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.1:8",
+   "target": "BAU.6.2.15",
+   "dense": 23,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.1:9",
+   "target": "BAU.6.2.15",
+   "dense": 182,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.1:12",
+   "target": "CHU.8.4.3",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.2:2",
+   "target": "CHU.5.10.1",
+   "dense": 10,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.2:6",
+   "target": "BAU.6.2.15",
+   "dense": 213,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.3:1",
+   "target": "CHU.4.15.5",
+   "dense": 338,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,3.3:2",
+   "target": "CHU.7.11.1",
+   "dense": 29,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.4:2",
+   "target": "BAU.1.5.16",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.4:3",
+   "target": "CHU.4.15.5",
+   "dense": 215,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,3.5:1",
+   "target": "CHU.4.15.5",
+   "dense": 13,
+   "lexical": 5,
+   "chars": 7,
+   "fused": 7,
+   "final": 7
+  },
+  {
+   "source": "BBs_4,3.5:2",
+   "target": "BAU.6.2.15",
+   "dense": 30,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.7:1",
+   "target": "CHU.4.15.5",
+   "dense": 209,
+   "lexical": 5,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,3.8:1",
+   "target": "BAU.6.2.15",
+   "dense": 272,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.9:2",
+   "target": "CHU.8.6.6",
+   "dense": 450,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,3.13:1",
+   "target": "CHU.7.24.1",
+   "dense": 93,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.13:2",
+   "target": "KU.2.14",
+   "dense": 71,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:1",
+   "target": "CHU.8.14.1",
+   "dense": 78,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:2",
+   "target": "CHU.8.14.1",
+   "dense": 4,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:3",
+   "target": "CHU.8.14.1",
+   "dense": 26,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:4",
+   "target": "SU.4.19",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:5",
+   "target": "CHU.8.5.3",
+   "dense": 369,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:6",
+   "target": "CHU.8.6.6",
+   "dense": 8,
+   "lexical": 4,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,3.14:7",
+   "target": "CHU.8.14.1",
+   "dense": 57,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:8",
+   "target": "BAU.3.4.1",
+   "dense": 5,
+   "lexical": 7,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:9",
+   "target": "BAU.3.4.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:10",
+   "target": "CHU.7.25.2",
+   "dense": 9,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:12",
+   "target": "SU.6.19",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:13",
+   "target": "BAU.3.8.8",
+   "dense": 15,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:15",
+   "target": "BAU.4.4.25",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:16",
+   "target": "BAU.3.9.23",
+   "dense": 577,
+   "lexical": null,
+   "chars": null,
+   "fused": 22,
+   "final": null
+  },
+  {
+   "source": "BBs_4,3.14:17",
+   "target": "IU.7",
+   "dense": 65,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:18",
+   "target": "BAU.4.2.4",
+   "dense": 91,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:20",
+   "target": "CHU.6.8.3",
+   "dense": 4,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:22",
+   "target": "BAU.4.4.6",
+   "dense": 17,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:24",
+   "target": "CHU.6.8.7",
+   "dense": 26,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,3.14:25",
+   "target": "SU.3.8",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:26",
+   "target": "BAU.2.4.14",
+   "dense": 3,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:27",
+   "target": "BAU.2.4.14",
+   "dense": 136,
+   "lexical": 6,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:28",
+   "target": "CHU.4.10.5",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:29",
+   "target": "CHU.8.1.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:30",
+   "target": "BAU.4.4.6",
+   "dense": 52,
+   "lexical": 6,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:32",
+   "target": "BAU.4.4.7",
+   "dense": 42,
+   "lexical": 32,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:33",
+   "target": "PU.5.2",
+   "dense": 22,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:34",
+   "target": "CHU.3.14.2",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.14:35",
+   "target": "CHU.8.2.1",
+   "dense": 88,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.15:2",
+   "target": "CHU.4.15.5",
+   "dense": 241,
+   "lexical": 14,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,3.16:1",
+   "target": "CHU.7.1.5",
+   "dense": 2,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.16:2",
+   "target": "CHU.7.2.1",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.16:3",
+   "target": "CHU.7.2.2",
+   "dense": 5,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,3.16:4",
+   "target": "CHU.7.3.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.2:1",
+   "target": "CHU.8.9.3",
+   "dense": 36,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.2:2",
+   "target": "CHU.8.12.1",
+   "dense": 21,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.2:3",
+   "target": "CHU.8.12.3",
+   "dense": 5,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.2:4",
+   "target": "CHU.8.7.1",
+   "dense": 123,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,4.3:1",
+   "target": "CHU.8.12.3",
+   "dense": 450,
+   "lexical": 140,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.3:2",
+   "target": "CHU.8.7.1",
+   "dense": 2,
+   "lexical": 5,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.3:3",
+   "target": "BAU.4.4.16",
+   "dense": 4,
+   "lexical": 13,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.4:1",
+   "target": "CHU.8.12.3",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,4.4:2",
+   "target": "CHU.6.8.7",
+   "dense": 1,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.4:3",
+   "target": "BAU.1.4.10",
+   "dense": 48,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.4:4",
+   "target": "CHU.7.24.1",
+   "dense": 7,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.4:5",
+   "target": "BAU.4.3.23",
+   "dense": 16,
+   "lexical": 29,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.4:6",
+   "target": "KU.4.15",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.4:7",
+   "target": "CHU.7.24.1",
+   "dense": 77,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.4:8",
+   "target": "CHU.7.25.2",
+   "dense": 74,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.5:1",
+   "target": "CHU.8.3.4",
+   "dense": 7,
+   "lexical": 18,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,4.5:2",
+   "target": "CHU.8.7.1",
+   "dense": 517,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,4.5:3",
+   "target": "CHU.8.7.1",
+   "dense": 13,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.5:4",
+   "target": "CHU.8.12.3",
+   "dense": 253,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.5:5",
+   "target": "CHU.7.25.2",
+   "dense": 168,
+   "lexical": 4,
+   "chars": 4,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "BBs_4,4.6:1",
+   "target": "BAU.4.5.13",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.8:1",
+   "target": "CHU.8.2.1",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.8:2",
+   "target": "CHU.8.2.1",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.9:1",
+   "target": "CHU.8.1.6",
+   "dense": 12,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.10:1",
+   "target": "CHU.8.2.1",
+   "dense": 2,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.10:2",
+   "target": "CHU.8.12.5",
+   "dense": 326,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.10:3",
+   "target": "CHU.8.13.1",
+   "dense": 244,
+   "lexical": 15,
+   "chars": 16,
+   "fused": 16,
+   "final": 16
+  },
+  {
+   "source": "BBs_4,4.15:2",
+   "target": "CHU.7.26.2",
+   "dense": 26,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.15:3",
+   "target": "BAU.4.5.15",
+   "dense": 336,
+   "lexical": 7,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,4.15:4",
+   "target": "BAU.4.3.30",
+   "dense": 55,
+   "lexical": 40,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.15:5",
+   "target": "BAU.4.3.32",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.16:1",
+   "target": "CHU.6.8.1",
+   "dense": 28,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.16:2",
+   "target": "BAU.4.4.6",
+   "dense": 30,
+   "lexical": 3,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.16:3",
+   "target": "BAU.2.4.14",
+   "dense": 76,
+   "lexical": 3,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_4,4.16:4",
+   "target": "BAU.2.4.14",
+   "dense": 449,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,4.17:3",
+   "target": "CHU.7.25.2",
+   "dense": 76,
+   "lexical": 4,
+   "chars": 4,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "BBs_4,4.19:1",
+   "target": "CHU.3.12.6",
+   "dense": 1,
+   "lexical": 2,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.20:1",
+   "target": "BG.15.6",
+   "dense": 1,
+   "lexical": 1,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.21:1",
+   "target": "BAU.1.5.23",
+   "dense": 6,
+   "lexical": 1,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "BBs_4,4.22:1",
+   "target": "BAU.6.2.15",
+   "dense": 222,
+   "lexical": null,
+   "chars": 3,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "BBs_4,4.22:2",
+   "target": "CHU.8.15.1",
+   "dense": 305,
+   "lexical": null,
+   "chars": 1,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "BBs_4,4.22:3",
+   "target": "CHU.8.15.1",
+   "dense": 754,
+   "lexical": null,
+   "chars": 2,
+   "fused": 2,
+   "final": 2
+  }
+ ],
+ "method": {
+  "embed": "bge-m3",
+  "lang": "sa>sa",
+  "rerank": "none",
+  "pool": 30,
+  "neighbours": 1
+ }
+}

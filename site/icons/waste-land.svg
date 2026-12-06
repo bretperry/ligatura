@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="370 320 240 240" width="240" height="240" role="img"><title>The Waste Land</title><style>.ink{stroke:#2b2a26;fill:none}.inkf{fill:#2b2a26}.gold{stroke:#b07d22;fill:none}.goldf{fill:#b07d22}.ring{stroke:#2b2a26;fill:none;stroke-width:1;opacity:.35}@media (prefers-color-scheme:dark){.ink,.ring{stroke:#ece6d8}.inkf{fill:#ece6d8}.gold{stroke:#d9a845}.goldf{fill:#d9a845}}</style>
+<circle class="ring" cx="490" cy="440" r="120"/>
+<circle class="ink" stroke-width="1.5" cx="490" cy="368" r="9"/>
+<path class="ink" stroke-width=".75" opacity=".5" d="M380 430 L600 430"/>
+<path class="inkf" opacity=".22" d="M459 430 L471 430 L452 520 L428 520 Z M509 430 L521 430 L552 520 L528 520 Z"/>
+<ellipse class="inkf" opacity=".22" cx="440" cy="527" rx="11" ry="7"/><ellipse class="inkf" opacity=".22" cx="540" cy="527" rx="11" ry="7"/>
+<path class="goldf" opacity=".75" d="M485 430 L495 430 L502 520 L478 520 Z"/>
+<ellipse class="goldf" opacity=".75" cx="490" cy="527" rx="11" ry="7"/>
+<circle class="inkf" cx="465" cy="393" r="7"/><rect class="inkf" x="459" y="402" width="12" height="28" rx="6"/>
+<circle class="inkf" cx="515" cy="393" r="7"/><rect class="inkf" x="509" y="402" width="12" height="28" rx="6"/>
+</svg>

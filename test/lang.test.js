@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { getLang, foldLatin, foldGreek, foldSanskrit, devanagariToIast, splitText, lexicalScorer, charScorer, sharedWords, resolve, foldCoptic } from '../dist/index.js'
+import { getLang, foldLatin, foldGreek, foldSanskrit, devanagariToIast, splitText, lexicalScorer, charScorer, sharedWords, resolve, foldCoptic, foldPersian, foldOldEnglish } from '../dist/index.js'
 import { fuseWeighted, ranks } from '../dist/util.js'
 
 const la = getLang('la')
@@ -425,4 +425,36 @@ test('Coptic uses bge-m3, scores 3-grams, and finds a quotation across spellings
   // Quoted with strokes and a Greek-block ϲ.
   const s = lexicalScorer(docs, cop).scores('ⲡϫⲟⲉⲓϲ ⲡⲉ ⲡⲁϣⲱⲙⲉ')
   assert.equal(s.indexOf(Math.max(...s)), 1)
+})
+
+// Pali, Persian, Old English.
+const pi = getLang('pi')
+const fa = getLang('fa')
+const ang = getLang('ang')
+
+test('Pali reads roman and Devanagari alike, drops particles, splits at stops', () => {
+  assert.deepEqual(pi.words('धम्मपदं'), pi.words('dhammapadaṃ'))
+  assert.deepEqual(pi.words('evaṃ me sutaṃ ekaṃ samayaṃ bhagavā'), ['sutam', 'ekam', 'samayam', 'bhagava'])
+  assert.equal(pi.stem('dhammena'), pi.stem('dhammassa'))
+  assert.deepEqual(splitText('Evaṃ me sutaṃ. Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati; jetavane.', 'sentence', 1, pi), ['Evaṃ me sutaṃ.', 'Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati;', 'jetavane.'])
+  assert.equal(pi.charGrams, 5)
+  assert.equal(resolve({ lang: 'pi' }).embed, 'bge-m3')
+})
+
+test('Persian folds Arabic letter forms, ZWNJ and digits; stems peel plural and possessive endings', () => {
+  assert.equal(foldPersian('كتاب'), foldPersian('کتاب'))
+  assert.equal(foldPersian('علي'), 'علی')
+  assert.equal(foldPersian('کتاب\u200cها'), 'کتاب ها')
+  assert.deepEqual(fa.words('کتاب\u200cها و ۱۲ در خانه'), ['کتاب', 'خانه'])
+  assert.deepEqual(fa.words('میگوید'), [])
+  assert.equal(fa.stem('کتابها'), fa.stem('کتاب'))
+  assert.deepEqual(splitText('او رفت. آیا آمد؟ نه.', 'sentence', 1, fa), ['او رفت.', 'آیا آمد؟', 'نه.'])
+})
+
+test('Old English folds þ ð æ ƿ ȝ ġ and y/i; drops function words; stems endings', () => {
+  assert.equal(foldOldEnglish('Þæt ƿæs ġōd cyning'), 'thaet waes god cining')
+  assert.equal(foldOldEnglish('ðæt'), foldOldEnglish('þæt'))
+  assert.deepEqual(ang.words('Se cyning wæs god'), ['cining', 'god'])
+  assert.deepEqual(ang.words('cyninges').map(ang.stem), ang.words('cyning').map(ang.stem))
+  assert.equal(ang.charGrams, 4)
 })

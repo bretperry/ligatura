@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="70 320 240 240" width="240" height="240" role="img"><title>Pali suttas</title><style>.ink{stroke:#2b2a26;fill:none}.inkf{fill:#2b2a26}.gold{stroke:#b07d22;fill:none}.goldf{fill:#b07d22}.ring{stroke:#2b2a26;fill:none;stroke-width:1;opacity:.35}@media (prefers-color-scheme:dark){.ink,.ring{stroke:#ece6d8}.inkf{fill:#ece6d8}.gold{stroke:#d9a845}.goldf{fill:#d9a845}}</style>
+<circle class="ring" cx="190" cy="440" r="120"/>
+<ellipse class="gold" stroke-width="2.5" cx="190" cy="447" rx="72" ry="78"/>
+<ellipse class="goldf" cx="152" cy="388" rx="9" ry="6"/><ellipse class="goldf" cx="176" cy="380" rx="9" ry="6"/><ellipse class="goldf" cx="204" cy="380" rx="9" ry="6"/><ellipse class="goldf" cx="228" cy="388" rx="9" ry="6"/>
+<path class="ink" stroke-width="2" stroke-linecap="round" d="M160 442 L148 420 M160 442 L160 415 M160 442 L172 420 M160 442 L160 450"/>
+<path class="inkf" d="M213 410 C208 420 209 432 215 434 C219 432 219 420 213 410 Z M227 410 C221 420 221 432 225 434 C231 432 232 420 227 410 Z"/>
+<ellipse class="inkf" cx="165" cy="494" rx="10" ry="8"/>
+<circle class="inkf" cx="152" cy="480" r="4"/><circle class="inkf" cx="161" cy="474" r="4"/><circle class="inkf" cx="170" cy="474" r="4"/><circle class="inkf" cx="179" cy="480" r="4"/>
+<ellipse class="inkf" cx="220" cy="492" rx="8" ry="15"/>
+<circle class="inkf" cx="213" cy="471" r="3.5"/><circle class="inkf" cx="220" cy="468" r="3"/><circle class="inkf" cx="226" cy="469" r="2.5"/><circle class="inkf" cx="231" cy="472" r="2"/><circle class="inkf" cx="234" cy="476" r="1.8"/>
+</svg>

@@ -15,7 +15,6 @@ Usage
   ligatura eval <fixture-dir> [options]
 
 Inputs are JSONL ({"ref", "text"} per line) or plain text, split into sentences.
-Every link is a suggestion for a person to confirm.
 
 Options
   --lang <code>       language of both texts: ${Object.keys(LANGS).join(', ')} (default en)
@@ -46,7 +45,7 @@ Options
   --json              eval: print JSON
   --quiet             no progress on stderr
 
-Defaults run locally and need no account. Models download on first use and are cached.
+Models download on first use and are cached.
 API keys for remote servers: LIGATURA_EMBED_API_KEY and LIGATURA_RERANK_API_KEY, or
 LIGATURA_API_KEY when only one server needs a key. Keys go only over https, or to localhost.
 LIGATURA_NO_CACHE=1 turns off the vector cache.`

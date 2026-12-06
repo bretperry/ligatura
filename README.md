@@ -20,7 +20,7 @@ evidence.
    Sanskrit and Hebrew also score shared character n-grams, which catch inflected forms the stems miss.
    Overlap needs one language on both sides, so it is left out when the two texts differ.
 3. **Fuse** the rankings (reciprocal rank fusion). A language profile can weight each list;
-   Sanskrit and Coptic give the embedder and word overlap no vote (see Results).
+   Sanskrit and Coptic give the embedder and word overlap no vote, and Arabic and Pali give the embedder none (see Results).
 4. **Rerank (opt-in):** with `--rerank`, a reranker model reads the top 30 for each unit and
    scores each pair. Its order is fused with the retrieval order (reciprocal rank fusion, one vote
    each; `--rerank-fuse <w>` sets its vote, `--rerank-fuse replace` uses its order alone).
@@ -61,6 +61,12 @@ Or run it with `npx ligatura`. Needs Node 20 or later.
 | `syc` | Classical Syriac | all points (East and West vowels, seyame, linea occultans) and SAM; ܘ ܕ split off, ܒ ܠ from longer words; Syriac stops end sentences | emphatic -ܐ, plural and pronoun endings, 3+ letters |
 | `hbo` | Biblical Hebrew | niqqud, cantillation, final letters (ם as מ); maqaf read as a space; ו, ה, ב, כ, ל, מ, ש split off; sof pasuq ׃ ends sentences | pronoun suffixes and plural endings; character 3-grams |
 | `cop` | Coptic (Sahidic) | case, supralinear strokes and other marks; Greek-block letters (α ϲ) written as Coptic-block ones; Bohairic ϧ as ϩ; `.` `·` `;` `⳹` `⳾` end sentences | conjugation bases, articles and pronoun suffixes peeled off bound groups; character 3-grams |
+| `pi` | Pali (roman or Devanagari) | as Sanskrit: Devanagari to IAST, diacritics dropped; daṇḍas and `. ; ? !` end sentences | noun and verb endings; character 5-grams |
+| `fa` | Persian | Arabic ي ك as ی ک, ة ھ as ه, alef forms, vowel marks, tatweel and digits dropped; ZWNJ read as a space; `. ! ? ؟ ؛` end sentences | plural, comparative, possessive and verb endings; joined می- / نمی- |
+| `ang` | Old English | case; þ ð as th; æ as ae; ƿ as w; ȝ ġ as g; ċ as c; y as i; ⁊ and & as "and" | noun, adjective and verb endings; character 4-grams |
+
+Pali, Persian and Old English are new and **unmeasured**: no fixture has been run through `eval` yet,
+so their stems and fusion weights come from grammar, not from results.
 
 `--lang` sets both texts. For two languages, set `--source-lang` and `--target-lang`:
 
@@ -114,7 +120,7 @@ One JSON object per suggested link:
 
 With a reranker, links come in fused order, so a lower-ranked link can carry a higher `score`.
 
-`--top` (default 3) and `--min-score` decide how many links reach review. Set `--min-score` per
+`--top` (default 3) and `--min-score` decide how many links are written. Set `--min-score` per
 backend, since the scales differ.
 
 ## Models and servers
@@ -234,7 +240,7 @@ runtime moves q8 vectors about 0.02 in cosine:
   to Latin and 4 to Greek. It was chosen on one half of the links and held on the other.
 - **Latin** gives character overlap 4 votes in the fusion (2026-11-13). With equal votes the
   embedding buried 39 links that character overlap had in its top 10; now 31. R@1 went from 256
-  to 272 and R@10 from 463 to 470, with the same number of rows to review. Chosen on half the
+  to 272 and R@10 from 463 to 470, with the same number of rows. Chosen on half the
   links and held on the other (`lab/fusion-keep-top.md`). Keeping each list's top hits in the top
   10 was tried too and lost R@10.
 - **Arabic** fuses on word overlap alone, for the same reason: equal votes gave 399 of 526 in the top 10

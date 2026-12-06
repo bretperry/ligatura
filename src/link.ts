@@ -202,7 +202,7 @@ export interface Link {
   date: string
 }
 
-// The links a person reviews: the top n of each pool, at or above a score if one is set.
+// The links written: the top n of each pool, at or above a score if one is set.
 export function toLinks(r: UnitResult, target: Unit[], opts: LinkOptions & { top: number; minScore?: number }): Link[] {
   checkInt('top', opts.top, 0)
   if (opts.minScore !== undefined && !Number.isFinite(opts.minScore)) throw new Error(`min-score must be a number, got ${opts.minScore}`)

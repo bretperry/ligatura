@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="70 40 240 240" width="240" height="240" role="img"><title>Confessions</title><style>.ink{stroke:#2b2a26;fill:none}.inkf{fill:#2b2a26}.gold{stroke:#b07d22;fill:none}.goldf{fill:#b07d22}.ring{stroke:#2b2a26;fill:none;stroke-width:1;opacity:.35}@media (prefers-color-scheme:dark){.ink,.ring{stroke:#ece6d8}.inkf{fill:#ece6d8}.gold{stroke:#d9a845}.goldf{fill:#d9a845}}</style>
+<circle class="ring" cx="190" cy="160" r="120"/>
+<path class="ink" stroke-width="3" stroke-linecap="round" d="M138 75 L242 75 M138 245 L242 245"/>
+<path class="ink" stroke-width="2" d="M148 75 C148 125 182 145 186 160 C182 175 148 195 148 245 M232 75 C232 125 198 145 194 160 C198 175 232 195 232 245"/>
+<path class="inkf" opacity=".85" d="M160 122 C172 136 184 148 190 157 C196 148 208 136 220 122 Z"/>
+<path class="gold" stroke-width="1.5" stroke-dasharray="1 3" stroke-linecap="round" d="M190 163 L181 180"/>
+<path class="gold" stroke-width="4.5" stroke-linecap="round" d="M178 187 C178 172 204 170 204 187 C204 199 190 201 190 216"/>
+<circle class="goldf" cx="190" cy="233" r="4.5"/>
+</svg>

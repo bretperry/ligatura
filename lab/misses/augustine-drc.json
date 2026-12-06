@@ -1,0 +1,6448 @@
+{
+ "gold": 718,
+ "scored": 712,
+ "missingTargets": [
+  "MAT.17.27",
+  "LUK.3.45",
+  "MAT.18.36",
+  "SIR.19.30",
+  "PSA.110.28",
+  "PSA.62.28"
+ ],
+ "missingSources": [],
+ "dense": {
+  "1": 103,
+  "3": 141,
+  "5": 164,
+  "10": 203
+ },
+ "fused": {
+  "1": 103,
+  "3": 141,
+  "5": 164,
+  "10": 203
+ },
+ "final": {
+  "1": 103,
+  "3": 141,
+  "5": 164,
+  "10": 203
+ },
+ "rows": [
+  {
+   "source": "1.1.8",
+   "target": "ROM.10.14",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "1.1.9",
+   "target": "PSA.21.27",
+   "dense": 10,
+   "lexical": null,
+   "chars": null,
+   "fused": 10,
+   "final": 10
+  },
+  {
+   "source": "1.1.9",
+   "target": "MAT.7.7",
+   "dense": 665,
+   "lexical": null,
+   "chars": null,
+   "fused": 665,
+   "final": null
+  },
+  {
+   "source": "1.2.9",
+   "target": "PSA.138.8",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "1.2.11",
+   "target": "ROM.11.36",
+   "dense": 403,
+   "lexical": null,
+   "chars": null,
+   "fused": 403,
+   "final": null
+  },
+  {
+   "source": "1.2.14",
+   "target": "JER.23.24",
+   "dense": 9,
+   "lexical": null,
+   "chars": null,
+   "fused": 9,
+   "final": 9
+  },
+  {
+   "source": "1.3.6",
+   "target": "ACT.2.18",
+   "dense": 6410,
+   "lexical": null,
+   "chars": null,
+   "fused": 6410,
+   "final": null
+  },
+  {
+   "source": "1.4.2",
+   "target": "PSA.17.32",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "1.4.3",
+   "target": "JOB.9.5",
+   "dense": 4657,
+   "lexical": null,
+   "chars": null,
+   "fused": 4657,
+   "final": null
+  },
+  {
+   "source": "1.4.3",
+   "target": "MAT.25.27",
+   "dense": 11307,
+   "lexical": null,
+   "chars": null,
+   "fused": 11307,
+   "final": null
+  },
+  {
+   "source": "1.5.12",
+   "target": "EXO.33.20",
+   "dense": 1879,
+   "lexical": null,
+   "chars": null,
+   "fused": 1879,
+   "final": null
+  },
+  {
+   "source": "1.6.3",
+   "target": "PSA.18.13",
+   "dense": 4,
+   "lexical": null,
+   "chars": null,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "1.6.4",
+   "target": "PSA.115.1",
+   "dense": 6,
+   "lexical": null,
+   "chars": null,
+   "fused": 6,
+   "final": 6
+  },
+  {
+   "source": "1.6.6",
+   "target": "PSA.31.5",
+   "dense": 56,
+   "lexical": null,
+   "chars": null,
+   "fused": 56,
+   "final": null
+  },
+  {
+   "source": "1.6.6",
+   "target": "JOB.9.2",
+   "dense": 3649,
+   "lexical": null,
+   "chars": null,
+   "fused": 3649,
+   "final": null
+  },
+  {
+   "source": "1.6.7",
+   "target": "PSA.26.12",
+   "dense": 3,
+   "lexical": null,
+   "chars": null,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "1.6.8",
+   "target": "PSA.129.3",
+   "dense": 10,
+   "lexical": null,
+   "chars": null,
+   "fused": 10,
+   "final": 10
+  },
+  {
+   "source": "1.7.1",
+   "target": "GEN.18.27",
+   "dense": 5321,
+   "lexical": null,
+   "chars": null,
+   "fused": 5321,
+   "final": null
+  },
+  {
+   "source": "1.7.3",
+   "target": "JER.12.15",
+   "dense": 8653,
+   "lexical": null,
+   "chars": null,
+   "fused": 8653,
+   "final": null
+  },
+  {
+   "source": "1.7.10",
+   "target": "2SA.23.5",
+   "dense": 34,
+   "lexical": null,
+   "chars": null,
+   "fused": 34,
+   "final": null
+  },
+  {
+   "source": "1.10.4",
+   "target": "PSA.99.3",
+   "dense": 645,
+   "lexical": null,
+   "chars": null,
+   "fused": 645,
+   "final": null
+  },
+  {
+   "source": "1.10.5",
+   "target": "MAL.3.6",
+   "dense": 1928,
+   "lexical": null,
+   "chars": null,
+   "fused": 1928,
+   "final": null
+  },
+  {
+   "source": "1.10.6",
+   "target": "PSA.101.28",
+   "dense": 172,
+   "lexical": null,
+   "chars": null,
+   "fused": 172,
+   "final": null
+  },
+  {
+   "source": "1.10.7",
+   "target": "PSA.101.28",
+   "dense": 41,
+   "lexical": null,
+   "chars": null,
+   "fused": 41,
+   "final": null
+  },
+  {
+   "source": "1.10.10",
+   "target": "EXO.16.15",
+   "dense": 380,
+   "lexical": null,
+   "chars": null,
+   "fused": 380,
+   "final": null
+  },
+  {
+   "source": "1.11.6",
+   "target": "JOB.14.4",
+   "dense": 3020,
+   "lexical": null,
+   "chars": null,
+   "fused": 3020,
+   "final": null
+  },
+  {
+   "source": "1.11.13",
+   "target": "JHN.5.2",
+   "dense": 4116,
+   "lexical": null,
+   "chars": null,
+   "fused": 4116,
+   "final": null
+  },
+  {
+   "source": "1.12.1",
+   "target": "PSA.91.2",
+   "dense": 73,
+   "lexical": null,
+   "chars": null,
+   "fused": 73,
+   "final": null
+  },
+  {
+   "source": "1.12.4",
+   "target": "PSA.50.7",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "1.14.6",
+   "target": "PSA.21.3",
+   "dense": 83,
+   "lexical": null,
+   "chars": null,
+   "fused": 83,
+   "final": null
+  },
+  {
+   "source": "1.19.5",
+   "target": "MAT.10.30",
+   "dense": 5254,
+   "lexical": null,
+   "chars": null,
+   "fused": 5254,
+   "final": null
+  },
+  {
+   "source": "1.20.4",
+   "target": "PSA.77.39",
+   "dense": 141,
+   "lexical": null,
+   "chars": null,
+   "fused": 141,
+   "final": null
+  },
+  {
+   "source": "1.28.4",
+   "target": "PSA.26.8",
+   "dense": 6,
+   "lexical": null,
+   "chars": null,
+   "fused": 6,
+   "final": 6
+  },
+  {
+   "source": "1.28.10",
+   "target": "LUK.15.11",
+   "dense": 14640,
+   "lexical": null,
+   "chars": null,
+   "fused": 14640,
+   "final": null
+  },
+  {
+   "source": "1.29.4",
+   "target": "ISA.33.5",
+   "dense": 200,
+   "lexical": null,
+   "chars": null,
+   "fused": 200,
+   "final": null
+  },
+  {
+   "source": "1.30.3",
+   "target": "PSA.30.23",
+   "dense": 659,
+   "lexical": null,
+   "chars": null,
+   "fused": 659,
+   "final": null
+  },
+  {
+   "source": "1.30.12",
+   "target": "MAT.19.14",
+   "dense": 9240,
+   "lexical": null,
+   "chars": null,
+   "fused": 9240,
+   "final": null
+  },
+  {
+   "source": "2.3.3",
+   "target": "1CO.7.28",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "2.3.3",
+   "target": "1CO.7.1",
+   "dense": 7,
+   "lexical": null,
+   "chars": null,
+   "fused": 7,
+   "final": 7
+  },
+  {
+   "source": "2.3.3",
+   "target": "1CO.7.32",
+   "dense": 4,
+   "lexical": null,
+   "chars": null,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "2.3.4",
+   "target": "MAT.19.12",
+   "dense": 5131,
+   "lexical": null,
+   "chars": null,
+   "fused": 5131,
+   "final": null
+  },
+  {
+   "source": "2.4.2",
+   "target": "PSA.93.20",
+   "dense": 1705,
+   "lexical": null,
+   "chars": null,
+   "fused": 1705,
+   "final": null
+  },
+  {
+   "source": "2.4.3",
+   "target": "DEU.32.39",
+   "dense": 377,
+   "lexical": null,
+   "chars": null,
+   "fused": 377,
+   "final": null
+  },
+  {
+   "source": "2.5.5",
+   "target": "PSA.129.1",
+   "dense": 12,
+   "lexical": null,
+   "chars": null,
+   "fused": 12,
+   "final": 12
+  },
+  {
+   "source": "2.6.4",
+   "target": "JER.2.27",
+   "dense": 9544,
+   "lexical": null,
+   "chars": null,
+   "fused": 9544,
+   "final": null
+  },
+  {
+   "source": "2.7.7",
+   "target": "PSA.115.6",
+   "dense": 19,
+   "lexical": null,
+   "chars": null,
+   "fused": 19,
+   "final": 19
+  },
+  {
+   "source": "2.8.3",
+   "target": "JER.51.6",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "2.8.6",
+   "target": "PSA.72.7",
+   "dense": 233,
+   "lexical": null,
+   "chars": null,
+   "fused": 233,
+   "final": null
+  },
+  {
+   "source": "2.10.5",
+   "target": "PSA.63.11",
+   "dense": 37,
+   "lexical": null,
+   "chars": null,
+   "fused": 37,
+   "final": null
+  },
+  {
+   "source": "2.13.15",
+   "target": "ROM.8.9",
+   "dense": 9867,
+   "lexical": null,
+   "chars": null,
+   "fused": 9867,
+   "final": null
+  },
+  {
+   "source": "2.15.1",
+   "target": "PSA.115.4",
+   "dense": 161,
+   "lexical": null,
+   "chars": null,
+   "fused": 161,
+   "final": null
+  },
+  {
+   "source": "2.16.1",
+   "target": "ROM.6.21",
+   "dense": 468,
+   "lexical": null,
+   "chars": null,
+   "fused": 468,
+   "final": null
+  },
+  {
+   "source": "2.17.4",
+   "target": "PSA.18.13",
+   "dense": 57,
+   "lexical": null,
+   "chars": null,
+   "fused": 57,
+   "final": null
+  },
+  {
+   "source": "2.18.5",
+   "target": "MAT.25.21",
+   "dense": 155,
+   "lexical": null,
+   "chars": null,
+   "fused": 155,
+   "final": null
+  },
+  {
+   "source": "3.3.10",
+   "target": "DAN.3.52",
+   "dense": 101,
+   "lexical": null,
+   "chars": null,
+   "fused": 101,
+   "final": null
+  },
+  {
+   "source": "3.3.19",
+   "target": "2CO.2.16",
+   "dense": 90,
+   "lexical": null,
+   "chars": null,
+   "fused": 90,
+   "final": null
+  },
+  {
+   "source": "3.8.5",
+   "target": "COL.2.8",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "3.10.3",
+   "target": "1JN.2.4",
+   "dense": 2617,
+   "lexical": null,
+   "chars": null,
+   "fused": 2617,
+   "final": null
+  },
+  {
+   "source": "3.10.7",
+   "target": "JAS.1.17",
+   "dense": 3241,
+   "lexical": null,
+   "chars": null,
+   "fused": 3241,
+   "final": null
+  },
+  {
+   "source": "3.11.3",
+   "target": "LUK.15.16",
+   "dense": 6679,
+   "lexical": null,
+   "chars": null,
+   "fused": 6679,
+   "final": null
+  },
+  {
+   "source": "3.11.7",
+   "target": "PRO.9.18",
+   "dense": 255,
+   "lexical": null,
+   "chars": null,
+   "fused": 255,
+   "final": null
+  },
+  {
+   "source": "3.11.11",
+   "target": "PRO.9.13",
+   "dense": 5494,
+   "lexical": null,
+   "chars": null,
+   "fused": 5494,
+   "final": null
+  },
+  {
+   "source": "3.12.5",
+   "target": "GEN.1.27",
+   "dense": 416,
+   "lexical": null,
+   "chars": null,
+   "fused": 416,
+   "final": null
+  },
+  {
+   "source": "3.13.1",
+   "target": "1CO.4.3",
+   "dense": 2063,
+   "lexical": null,
+   "chars": null,
+   "fused": 2063,
+   "final": null
+  },
+  {
+   "source": "3.15.1",
+   "target": "MAT.22.37",
+   "dense": 32,
+   "lexical": null,
+   "chars": null,
+   "fused": 32,
+   "final": null
+  },
+  {
+   "source": "3.16.1",
+   "target": "1JN.2.16",
+   "dense": 850,
+   "lexical": null,
+   "chars": null,
+   "fused": 850,
+   "final": null
+  },
+  {
+   "source": "3.16.1",
+   "target": "PSA.143.9",
+   "dense": 2734,
+   "lexical": null,
+   "chars": null,
+   "fused": 2734,
+   "final": null
+  },
+  {
+   "source": "3.16.3",
+   "target": "PSA.26.12",
+   "dense": 690,
+   "lexical": null,
+   "chars": null,
+   "fused": 690,
+   "final": null
+  },
+  {
+   "source": "3.16.3",
+   "target": "ACT.9.5",
+   "dense": 4440,
+   "lexical": null,
+   "chars": null,
+   "fused": 4440,
+   "final": null
+  },
+  {
+   "source": "3.16.5",
+   "target": "PSA.101.21",
+   "dense": 8580,
+   "lexical": null,
+   "chars": null,
+   "fused": 8580,
+   "final": null
+  },
+  {
+   "source": "3.16.5",
+   "target": "PSA.74.5",
+   "dense": 3507,
+   "lexical": null,
+   "chars": null,
+   "fused": 3507,
+   "final": null
+  },
+  {
+   "source": "3.19.1",
+   "target": "PSA.143.7",
+   "dense": 5,
+   "lexical": null,
+   "chars": null,
+   "fused": 5,
+   "final": 5
+  },
+  {
+   "source": "3.19.1",
+   "target": "PSA.85.13",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "3.20.2",
+   "target": "PSA.87.3",
+   "dense": 288,
+   "lexical": null,
+   "chars": null,
+   "fused": 288,
+   "final": null
+  },
+  {
+   "source": "4.1.5",
+   "target": "PSA.49.14",
+   "dense": 351,
+   "lexical": null,
+   "chars": null,
+   "fused": 351,
+   "final": null
+  },
+  {
+   "source": "4.1.7",
+   "target": "JHN.6.27",
+   "dense": 495,
+   "lexical": null,
+   "chars": null,
+   "fused": 495,
+   "final": null
+  },
+  {
+   "source": "4.1.9",
+   "target": "PSA.73.21",
+   "dense": 121,
+   "lexical": null,
+   "chars": null,
+   "fused": 121,
+   "final": null
+  },
+  {
+   "source": "4.2.3",
+   "target": "ISA.42.3",
+   "dense": 11904,
+   "lexical": null,
+   "chars": null,
+   "fused": 11904,
+   "final": null
+  },
+  {
+   "source": "4.2.3",
+   "target": "MAT.12.20",
+   "dense": 13116,
+   "lexical": null,
+   "chars": null,
+   "fused": 13116,
+   "final": null
+  },
+  {
+   "source": "4.2.3",
+   "target": "PSA.4.3",
+   "dense": 1952,
+   "lexical": null,
+   "chars": null,
+   "fused": 1952,
+   "final": null
+  },
+  {
+   "source": "4.3.7",
+   "target": "HOS.12.1",
+   "dense": 1255,
+   "lexical": null,
+   "chars": null,
+   "fused": 1255,
+   "final": null
+  },
+  {
+   "source": "4.4.2",
+   "target": "PSA.40.5",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "4.4.2",
+   "target": "JHN.5.14",
+   "dense": 1396,
+   "lexical": null,
+   "chars": null,
+   "fused": 1396,
+   "final": null
+  },
+  {
+   "source": "4.4.6",
+   "target": "MAT.16.27",
+   "dense": 6616,
+   "lexical": null,
+   "chars": null,
+   "fused": 6616,
+   "final": null
+  },
+  {
+   "source": "4.4.6",
+   "target": "ROM.2.6",
+   "dense": 2514,
+   "lexical": null,
+   "chars": null,
+   "fused": 2514,
+   "final": null
+  },
+  {
+   "source": "4.4.6",
+   "target": "PSA.50.19",
+   "dense": 325,
+   "lexical": null,
+   "chars": null,
+   "fused": 325,
+   "final": null
+  },
+  {
+   "source": "4.5.2",
+   "target": "1PE.5.5",
+   "dense": 31,
+   "lexical": null,
+   "chars": null,
+   "fused": 31,
+   "final": null
+  },
+  {
+   "source": "4.5.2",
+   "target": "JAS.4.6",
+   "dense": 6,
+   "lexical": null,
+   "chars": null,
+   "fused": 6,
+   "final": 6
+  },
+  {
+   "source": "4.7.3",
+   "target": "ROM.5.5",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "4.7.7",
+   "target": "PSA.93.1",
+   "dense": 1200,
+   "lexical": null,
+   "chars": null,
+   "fused": 1200,
+   "final": null
+  },
+  {
+   "source": "4.8.1",
+   "target": "PSA.105.2",
+   "dense": 10,
+   "lexical": null,
+   "chars": null,
+   "fused": 10,
+   "final": 10
+  },
+  {
+   "source": "4.8.2",
+   "target": "PSA.35.7",
+   "dense": 134,
+   "lexical": null,
+   "chars": null,
+   "fused": 134,
+   "final": null
+  },
+  {
+   "source": "4.9.5",
+   "target": "PSA.41.6",
+   "dense": 458,
+   "lexical": null,
+   "chars": null,
+   "fused": 458,
+   "final": null
+  },
+  {
+   "source": "4.11.11",
+   "target": "PSA.24.15",
+   "dense": 244,
+   "lexical": null,
+   "chars": null,
+   "fused": 244,
+   "final": null
+  },
+  {
+   "source": "4.13.3",
+   "target": "JOB.16.14",
+   "dense": 292,
+   "lexical": null,
+   "chars": null,
+   "fused": 292,
+   "final": null
+  },
+  {
+   "source": "4.14.5",
+   "target": "GEN.2.24",
+   "dense": 4318,
+   "lexical": null,
+   "chars": null,
+   "fused": 4318,
+   "final": null
+  },
+  {
+   "source": "4.14.5",
+   "target": "JER.23.24",
+   "dense": 83,
+   "lexical": null,
+   "chars": null,
+   "fused": 83,
+   "final": null
+  },
+  {
+   "source": "4.14.8",
+   "target": "PSA.118.142",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "4.14.8",
+   "target": "JHN.14.6",
+   "dense": 2453,
+   "lexical": null,
+   "chars": null,
+   "fused": 2453,
+   "final": null
+  },
+  {
+   "source": "4.15.1",
+   "target": "PSA.79.20",
+   "dense": 3,
+   "lexical": null,
+   "chars": null,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "4.16.7",
+   "target": "PSA.102.3",
+   "dense": 669,
+   "lexical": null,
+   "chars": null,
+   "fused": 669,
+   "final": null
+  },
+  {
+   "source": "4.16.7",
+   "target": "1PE.1.23",
+   "dense": 163,
+   "lexical": null,
+   "chars": null,
+   "fused": 163,
+   "final": null
+  },
+  {
+   "source": "4.18.8",
+   "target": "ISA.46.8",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "4.19.1",
+   "target": "PSA.18.6",
+   "dense": 82,
+   "lexical": null,
+   "chars": null,
+   "fused": 82,
+   "final": null
+  },
+  {
+   "source": "4.19.6",
+   "target": "JHN.1.10",
+   "dense": 239,
+   "lexical": null,
+   "chars": null,
+   "fused": 239,
+   "final": null
+  },
+  {
+   "source": "4.19.6",
+   "target": "1TI.1.15",
+   "dense": 4,
+   "lexical": null,
+   "chars": null,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "4.19.6",
+   "target": "PSA.40.5",
+   "dense": 743,
+   "lexical": null,
+   "chars": null,
+   "fused": 743,
+   "final": null
+  },
+  {
+   "source": "4.19.7",
+   "target": "PSA.4.3",
+   "dense": 65,
+   "lexical": null,
+   "chars": null,
+   "fused": 65,
+   "final": null
+  },
+  {
+   "source": "4.19.9",
+   "target": "PSA.72.9",
+   "dense": 293,
+   "lexical": null,
+   "chars": null,
+   "fused": 293,
+   "final": null
+  },
+  {
+   "source": "4.19.12",
+   "target": "PSA.83.7",
+   "dense": 2550,
+   "lexical": null,
+   "chars": null,
+   "fused": 2550,
+   "final": null
+  },
+  {
+   "source": "4.22.8",
+   "target": "MAT.10.30",
+   "dense": 95,
+   "lexical": null,
+   "chars": null,
+   "fused": 95,
+   "final": null
+  },
+  {
+   "source": "4.23.1",
+   "target": "EPH.4.14",
+   "dense": 1606,
+   "lexical": null,
+   "chars": null,
+   "fused": 1606,
+   "final": null
+  },
+  {
+   "source": "4.24.1",
+   "target": "PSA.135.4",
+   "dense": 24523,
+   "lexical": null,
+   "chars": null,
+   "fused": 24523,
+   "final": null
+  },
+  {
+   "source": "4.25.2",
+   "target": "PSA.17.29",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "4.25.4",
+   "target": "JHN.1.16",
+   "dense": 2654,
+   "lexical": null,
+   "chars": null,
+   "fused": 2654,
+   "final": null
+  },
+  {
+   "source": "4.25.4",
+   "target": "JAS.1.17",
+   "dense": 26,
+   "lexical": null,
+   "chars": null,
+   "fused": 26,
+   "final": 26
+  },
+  {
+   "source": "4.26.1",
+   "target": "1PE.5.5",
+   "dense": 2212,
+   "lexical": null,
+   "chars": null,
+   "fused": 2212,
+   "final": null
+  },
+  {
+   "source": "4.26.1",
+   "target": "JAS.4.6",
+   "dense": 53,
+   "lexical": null,
+   "chars": null,
+   "fused": 53,
+   "final": null
+  },
+  {
+   "source": "4.26.4",
+   "target": "PSA.77.39",
+   "dense": 2434,
+   "lexical": null,
+   "chars": null,
+   "fused": 2434,
+   "final": null
+  },
+  {
+   "source": "4.27.1",
+   "target": "JHN.3.29",
+   "dense": 2542,
+   "lexical": null,
+   "chars": null,
+   "fused": 2542,
+   "final": null
+  },
+  {
+   "source": "4.27.2",
+   "target": "PSA.50.10",
+   "dense": 56,
+   "lexical": null,
+   "chars": null,
+   "fused": 56,
+   "final": null
+  },
+  {
+   "source": "4.29.3",
+   "target": "GEN.3.18",
+   "dense": 60,
+   "lexical": null,
+   "chars": null,
+   "fused": 60,
+   "final": null
+  },
+  {
+   "source": "4.30.5",
+   "target": "PSA.58.10",
+   "dense": 2979,
+   "lexical": null,
+   "chars": null,
+   "fused": 2979,
+   "final": null
+  },
+  {
+   "source": "4.30.5",
+   "target": "LUK.15.12",
+   "dense": 4331,
+   "lexical": null,
+   "chars": null,
+   "fused": 4331,
+   "final": null
+  },
+  {
+   "source": "4.31.6",
+   "target": "PSA.62.8",
+   "dense": 149,
+   "lexical": null,
+   "chars": null,
+   "fused": 149,
+   "final": null
+  },
+  {
+   "source": "4.31.7",
+   "target": "ISA.46.3",
+   "dense": 46,
+   "lexical": null,
+   "chars": null,
+   "fused": 46,
+   "final": null
+  },
+  {
+   "source": "5.1.1",
+   "target": "PSA.34.10",
+   "dense": 549,
+   "lexical": null,
+   "chars": null,
+   "fused": 549,
+   "final": null
+  },
+  {
+   "source": "5.1.3",
+   "target": "PSA.18.7",
+   "dense": 2104,
+   "lexical": null,
+   "chars": null,
+   "fused": 2104,
+   "final": null
+  },
+  {
+   "source": "5.2.3",
+   "target": "PSA.138.7",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "5.2.4",
+   "target": "GEN.16.14",
+   "dense": 10429,
+   "lexical": null,
+   "chars": null,
+   "fused": 10429,
+   "final": null
+  },
+  {
+   "source": "5.2.4",
+   "target": "WIS.11.25",
+   "dense": 2999,
+   "lexical": null,
+   "chars": null,
+   "fused": 2999,
+   "final": null
+  },
+  {
+   "source": "5.3.4",
+   "target": "WIS.13.9",
+   "dense": 19,
+   "lexical": null,
+   "chars": null,
+   "fused": 19,
+   "final": 19
+  },
+  {
+   "source": "5.3.4",
+   "target": "PSA.137.6",
+   "dense": 4910,
+   "lexical": null,
+   "chars": null,
+   "fused": 4910,
+   "final": null
+  },
+  {
+   "source": "5.3.5",
+   "target": "PSA.33.19",
+   "dense": 1366,
+   "lexical": null,
+   "chars": null,
+   "fused": 1366,
+   "final": null
+  },
+  {
+   "source": "5.4.4",
+   "target": "PSA.8.8",
+   "dense": 3928,
+   "lexical": null,
+   "chars": null,
+   "fused": 3928,
+   "final": null
+  },
+  {
+   "source": "5.4.4",
+   "target": "DEU.4.24",
+   "dense": 336,
+   "lexical": null,
+   "chars": null,
+   "fused": 336,
+   "final": null
+  },
+  {
+   "source": "5.5.1",
+   "target": "JHN.1.3",
+   "dense": 20226,
+   "lexical": null,
+   "chars": null,
+   "fused": 20226,
+   "final": null
+  },
+  {
+   "source": "5.5.1",
+   "target": "PSA.146.5",
+   "dense": 4225,
+   "lexical": null,
+   "chars": null,
+   "fused": 4225,
+   "final": null
+  },
+  {
+   "source": "5.5.2",
+   "target": "1CO.1.30",
+   "dense": 8,
+   "lexical": null,
+   "chars": null,
+   "fused": 8,
+   "final": 8
+  },
+  {
+   "source": "5.5.4",
+   "target": "ISA.14.13",
+   "dense": 1377,
+   "lexical": null,
+   "chars": null,
+   "fused": 1377,
+   "final": null
+  },
+  {
+   "source": "5.5.4",
+   "target": "REV.12.4",
+   "dense": 12347,
+   "lexical": null,
+   "chars": null,
+   "fused": 12347,
+   "final": null
+  },
+  {
+   "source": "5.5.4",
+   "target": "ROM.1.21",
+   "dense": 4,
+   "lexical": null,
+   "chars": null,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "5.5.5",
+   "target": "ROM.1.21",
+   "dense": 31,
+   "lexical": null,
+   "chars": null,
+   "fused": 31,
+   "final": null
+  },
+  {
+   "source": "5.5.5",
+   "target": "ROM.1.23",
+   "dense": 308,
+   "lexical": null,
+   "chars": null,
+   "fused": 308,
+   "final": null
+  },
+  {
+   "source": "5.5.5",
+   "target": "ROM.1.25",
+   "dense": 4,
+   "lexical": null,
+   "chars": null,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "5.7.3",
+   "target": "ROM.1.21",
+   "dense": 555,
+   "lexical": null,
+   "chars": null,
+   "fused": 555,
+   "final": null
+  },
+  {
+   "source": "5.7.4",
+   "target": "2CO.6.10",
+   "dense": 202,
+   "lexical": null,
+   "chars": null,
+   "fused": 202,
+   "final": null
+  },
+  {
+   "source": "5.7.4",
+   "target": "WIS.11.21",
+   "dense": 1726,
+   "lexical": null,
+   "chars": null,
+   "fused": 1726,
+   "final": null
+  },
+  {
+   "source": "5.8.2",
+   "target": "JOB.28.28",
+   "dense": 11,
+   "lexical": null,
+   "chars": null,
+   "fused": 11,
+   "final": 11
+  },
+  {
+   "source": "5.9.3",
+   "target": "EPH.4.13",
+   "dense": 11,
+   "lexical": null,
+   "chars": null,
+   "fused": 11,
+   "final": 11
+  },
+  {
+   "source": "5.11.6",
+   "target": "PSA.49.21",
+   "dense": 14,
+   "lexical": null,
+   "chars": null,
+   "fused": 14,
+   "final": 14
+  },
+  {
+   "source": "5.13.4",
+   "target": "JOL.2.26",
+   "dense": 756,
+   "lexical": null,
+   "chars": null,
+   "fused": 756,
+   "final": null
+  },
+  {
+   "source": "5.13.6",
+   "target": "PSA.36.23",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "5.14.8",
+   "target": "PSA.141.6",
+   "dense": 21,
+   "lexical": null,
+   "chars": null,
+   "fused": 21,
+   "final": 21
+  },
+  {
+   "source": "5.16.1",
+   "target": "1CO.15.22",
+   "dense": 578,
+   "lexical": null,
+   "chars": null,
+   "fused": 578,
+   "final": null
+  },
+  {
+   "source": "5.16.2",
+   "target": "EPH.2.14",
+   "dense": 4916,
+   "lexical": null,
+   "chars": null,
+   "fused": 4916,
+   "final": null
+  },
+  {
+   "source": "5.16.5",
+   "target": "PSA.58.9",
+   "dense": 14785,
+   "lexical": null,
+   "chars": null,
+   "fused": 14785,
+   "final": null
+  },
+  {
+   "source": "5.16.12",
+   "target": "GAL.4.19",
+   "dense": 2471,
+   "lexical": null,
+   "chars": null,
+   "fused": 2471,
+   "final": null
+  },
+  {
+   "source": "5.17.3",
+   "target": "PSA.50.19",
+   "dense": 75,
+   "lexical": null,
+   "chars": null,
+   "fused": 75,
+   "final": null
+  },
+  {
+   "source": "5.17.8",
+   "target": "PSA.117.1",
+   "dense": 105,
+   "lexical": null,
+   "chars": null,
+   "fused": 105,
+   "final": null
+  },
+  {
+   "source": "5.18.3",
+   "target": "PSA.40.5",
+   "dense": 229,
+   "lexical": null,
+   "chars": null,
+   "fused": 229,
+   "final": null
+  },
+  {
+   "source": "5.18.5",
+   "target": "PSA.140.3",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "5.22.4",
+   "target": "PSA.138.22",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "5.23.2",
+   "target": "PSA.4.8",
+   "dense": 2779,
+   "lexical": null,
+   "chars": null,
+   "fused": 2779,
+   "final": null
+  },
+  {
+   "source": "5.23.8",
+   "target": "PSA.118.155",
+   "dense": 6,
+   "lexical": null,
+   "chars": null,
+   "fused": 6,
+   "final": 6
+  },
+  {
+   "source": "6.1.3",
+   "target": "ISA.50.10",
+   "dense": 338,
+   "lexical": null,
+   "chars": null,
+   "fused": 338,
+   "final": null
+  },
+  {
+   "source": "6.1.3",
+   "target": "PSA.34.6",
+   "dense": 95,
+   "lexical": null,
+   "chars": null,
+   "fused": 95,
+   "final": null
+  },
+  {
+   "source": "6.1.7",
+   "target": "LUK.7.14",
+   "dense": 2250,
+   "lexical": null,
+   "chars": null,
+   "fused": 2250,
+   "final": null
+  },
+  {
+   "source": "6.1.11",
+   "target": "JHN.4.14",
+   "dense": 341,
+   "lexical": null,
+   "chars": null,
+   "fused": 341,
+   "final": null
+  },
+  {
+   "source": "6.1.12",
+   "target": "GAL.4.14",
+   "dense": 77,
+   "lexical": null,
+   "chars": null,
+   "fused": 77,
+   "final": null
+  },
+  {
+   "source": "6.2.6",
+   "target": "ROM.12.11",
+   "dense": 3052,
+   "lexical": null,
+   "chars": null,
+   "fused": 3052,
+   "final": null
+  },
+  {
+   "source": "6.4.3",
+   "target": "2TI.2.15",
+   "dense": 2401,
+   "lexical": null,
+   "chars": null,
+   "fused": 2401,
+   "final": null
+  },
+  {
+   "source": "6.6.1",
+   "target": "2CO.3.6",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "6.9.13",
+   "target": "PSA.41.11",
+   "dense": 1130,
+   "lexical": null,
+   "chars": null,
+   "fused": 1130,
+   "final": null
+  },
+  {
+   "source": "6.12.7",
+   "target": "PRO.9.8",
+   "dense": 434,
+   "lexical": null,
+   "chars": null,
+   "fused": 434,
+   "final": null
+  },
+  {
+   "source": "6.12.8",
+   "target": "ISA.6.6",
+   "dense": 264,
+   "lexical": null,
+   "chars": null,
+   "fused": 264,
+   "final": null
+  },
+  {
+   "source": "6.12.13",
+   "target": "PRO.6.26",
+   "dense": 396,
+   "lexical": null,
+   "chars": null,
+   "fused": 396,
+   "final": null
+  },
+  {
+   "source": "6.16.9",
+   "target": "LUK.16.10",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "6.17.2",
+   "target": "PSA.144.15",
+   "dense": 169,
+   "lexical": null,
+   "chars": null,
+   "fused": 169,
+   "final": null
+  },
+  {
+   "source": "6.24.4",
+   "target": "MAT.7.13",
+   "dense": 521,
+   "lexical": null,
+   "chars": null,
+   "fused": 521,
+   "final": null
+  },
+  {
+   "source": "6.24.4",
+   "target": "PSA.32.11",
+   "dense": 23,
+   "lexical": null,
+   "chars": null,
+   "fused": 23,
+   "final": 23
+  },
+  {
+   "source": "6.24.5",
+   "target": "PSA.144.15",
+   "dense": 296,
+   "lexical": null,
+   "chars": null,
+   "fused": 296,
+   "final": null
+  },
+  {
+   "source": "7.5.13",
+   "target": "PSA.6.6",
+   "dense": 112,
+   "lexical": null,
+   "chars": null,
+   "fused": 112,
+   "final": null
+  },
+  {
+   "source": "7.11.10",
+   "target": "PSA.37.9",
+   "dense": 3,
+   "lexical": null,
+   "chars": null,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "7.11.15",
+   "target": "JOB.15.26",
+   "dense": 707,
+   "lexical": null,
+   "chars": null,
+   "fused": 707,
+   "final": null
+  },
+  {
+   "source": "7.11.18",
+   "target": "PSA.88.11",
+   "dense": 1105,
+   "lexical": null,
+   "chars": null,
+   "fused": 1105,
+   "final": null
+  },
+  {
+   "source": "7.13.1",
+   "target": "1PE.5.5",
+   "dense": 200,
+   "lexical": null,
+   "chars": null,
+   "fused": 200,
+   "final": null
+  },
+  {
+   "source": "7.13.1",
+   "target": "JAS.4.6",
+   "dense": 969,
+   "lexical": null,
+   "chars": null,
+   "fused": 969,
+   "final": null
+  },
+  {
+   "source": "7.13.1",
+   "target": "JHN.1.1",
+   "dense": 14,
+   "lexical": null,
+   "chars": null,
+   "fused": 14,
+   "final": 14
+  },
+  {
+   "source": "7.13.3",
+   "target": "JHN.1.9",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "7.14.1",
+   "target": "JHN.1.13",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "7.14.2",
+   "target": "JHN.1.14",
+   "dense": 12,
+   "lexical": null,
+   "chars": null,
+   "fused": 12,
+   "final": 12
+  },
+  {
+   "source": "7.14.4",
+   "target": "PHP.2.6",
+   "dense": 231,
+   "lexical": null,
+   "chars": null,
+   "fused": 231,
+   "final": null
+  },
+  {
+   "source": "7.14.5",
+   "target": "JHN.1.16",
+   "dense": 2506,
+   "lexical": null,
+   "chars": null,
+   "fused": 2506,
+   "final": null
+  },
+  {
+   "source": "7.14.6",
+   "target": "ROM.5.6",
+   "dense": 721,
+   "lexical": null,
+   "chars": null,
+   "fused": 721,
+   "final": null
+  },
+  {
+   "source": "7.14.6",
+   "target": "ROM.8.32",
+   "dense": 4,
+   "lexical": null,
+   "chars": null,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "7.14.7",
+   "target": "MAT.11.25",
+   "dense": 23,
+   "lexical": null,
+   "chars": null,
+   "fused": 23,
+   "final": 23
+  },
+  {
+   "source": "7.14.7",
+   "target": "PSA.24.9",
+   "dense": 8,
+   "lexical": null,
+   "chars": null,
+   "fused": 8,
+   "final": 8
+  },
+  {
+   "source": "7.14.8",
+   "target": "MAT.11.29",
+   "dense": 129,
+   "lexical": null,
+   "chars": null,
+   "fused": 129,
+   "final": null
+  },
+  {
+   "source": "7.14.8",
+   "target": "ROM.1.21",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "7.15.1",
+   "target": "ROM.1.23",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "7.15.1",
+   "target": "GEN.25.33",
+   "dense": 2583,
+   "lexical": null,
+   "chars": null,
+   "fused": 2583,
+   "final": null
+  },
+  {
+   "source": "7.15.1",
+   "target": "ACT.7.39",
+   "dense": 206,
+   "lexical": null,
+   "chars": null,
+   "fused": 206,
+   "final": null
+  },
+  {
+   "source": "7.15.1",
+   "target": "EXO.32.1",
+   "dense": 10412,
+   "lexical": null,
+   "chars": null,
+   "fused": 10412,
+   "final": null
+  },
+  {
+   "source": "7.15.1",
+   "target": "PSA.105.19",
+   "dense": 194,
+   "lexical": null,
+   "chars": null,
+   "fused": 194,
+   "final": null
+  },
+  {
+   "source": "7.15.3",
+   "target": "ROM.9.13",
+   "dense": 8487,
+   "lexical": null,
+   "chars": null,
+   "fused": 8487,
+   "final": null
+  },
+  {
+   "source": "7.15.5",
+   "target": "EXO.3.22",
+   "dense": 2699,
+   "lexical": null,
+   "chars": null,
+   "fused": 2699,
+   "final": null
+  },
+  {
+   "source": "7.15.5",
+   "target": "ACT.17.28",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "7.15.6",
+   "target": "ROM.1.25",
+   "dense": 38,
+   "lexical": null,
+   "chars": null,
+   "fused": 38,
+   "final": null
+  },
+  {
+   "source": "7.16.12",
+   "target": "PSA.38.12",
+   "dense": 34,
+   "lexical": null,
+   "chars": null,
+   "fused": 34,
+   "final": null
+  },
+  {
+   "source": "7.16.15",
+   "target": "EXO.3.14",
+   "dense": 388,
+   "lexical": null,
+   "chars": null,
+   "fused": 388,
+   "final": null
+  },
+  {
+   "source": "7.16.16",
+   "target": "ROM.1.20",
+   "dense": 2459,
+   "lexical": null,
+   "chars": null,
+   "fused": 2459,
+   "final": null
+  },
+  {
+   "source": "7.17.3",
+   "target": "PSA.72.28",
+   "dense": 306,
+   "lexical": null,
+   "chars": null,
+   "fused": 306,
+   "final": null
+  },
+  {
+   "source": "7.17.4",
+   "target": "WIS.7.27",
+   "dense": 124,
+   "lexical": null,
+   "chars": null,
+   "fused": 124,
+   "final": null
+  },
+  {
+   "source": "7.17.5",
+   "target": "PSA.15.2",
+   "dense": 5,
+   "lexical": null,
+   "chars": null,
+   "fused": 5,
+   "final": 5
+  },
+  {
+   "source": "7.18.11",
+   "target": "SIR.40.21",
+   "dense": 5881,
+   "lexical": null,
+   "chars": null,
+   "fused": 5881,
+   "final": null
+  },
+  {
+   "source": "7.19.4",
+   "target": "PSA.148.1",
+   "dense": 1589,
+   "lexical": null,
+   "chars": null,
+   "fused": 1589,
+   "final": null
+  },
+  {
+   "source": "7.20.5",
+   "target": "PSA.118.37",
+   "dense": 27,
+   "lexical": null,
+   "chars": null,
+   "fused": 27,
+   "final": 27
+  },
+  {
+   "source": "7.22.3",
+   "target": "SIR.11.10",
+   "dense": 1223,
+   "lexical": null,
+   "chars": null,
+   "fused": 1223,
+   "final": null
+  },
+  {
+   "source": "7.23.3",
+   "target": "WIS.9.15",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "7.23.4",
+   "target": "ROM.1.20",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "7.24.1",
+   "target": "1TI.2.5",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "7.24.1",
+   "target": "ROM.9.5",
+   "dense": 267,
+   "lexical": null,
+   "chars": null,
+   "fused": 267,
+   "final": null
+  },
+  {
+   "source": "7.24.1",
+   "target": "JHN.14.6",
+   "dense": 29,
+   "lexical": null,
+   "chars": null,
+   "fused": 29,
+   "final": 29
+  },
+  {
+   "source": "7.24.1",
+   "target": "JHN.1.14",
+   "dense": 141,
+   "lexical": null,
+   "chars": null,
+   "fused": 141,
+   "final": null
+  },
+  {
+   "source": "7.25.2",
+   "target": "JHN.1.14",
+   "dense": 1875,
+   "lexical": null,
+   "chars": null,
+   "fused": 1875,
+   "final": null
+  },
+  {
+   "source": "7.25.13",
+   "target": "1CO.11.19",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "7.26.3",
+   "target": "1CO.8.1",
+   "dense": 740,
+   "lexical": null,
+   "chars": null,
+   "fused": 740,
+   "final": null
+  },
+  {
+   "source": "7.26.4",
+   "target": "1CO.3.11",
+   "dense": 9,
+   "lexical": null,
+   "chars": null,
+   "fused": 9,
+   "final": 9
+  },
+  {
+   "source": "7.27.2",
+   "target": "PSA.2.11",
+   "dense": 1059,
+   "lexical": null,
+   "chars": null,
+   "fused": 1059,
+   "final": null
+  },
+  {
+   "source": "7.27.3",
+   "target": "1CO.4.7",
+   "dense": 183,
+   "lexical": null,
+   "chars": null,
+   "fused": 183,
+   "final": null
+  },
+  {
+   "source": "7.27.3",
+   "target": "ROM.7.22",
+   "dense": 66,
+   "lexical": null,
+   "chars": null,
+   "fused": 66,
+   "final": null
+  },
+  {
+   "source": "7.27.4",
+   "target": "DAN.3.27",
+   "dense": 19,
+   "lexical": null,
+   "chars": null,
+   "fused": 19,
+   "final": 19
+  },
+  {
+   "source": "7.27.4",
+   "target": "JHN.8.44",
+   "dense": 118,
+   "lexical": null,
+   "chars": null,
+   "fused": 118,
+   "final": null
+  },
+  {
+   "source": "7.27.6",
+   "target": "ROM.7.24",
+   "dense": 17,
+   "lexical": null,
+   "chars": null,
+   "fused": 17,
+   "final": 17
+  },
+  {
+   "source": "7.27.6",
+   "target": "PRO.8.22",
+   "dense": 2035,
+   "lexical": null,
+   "chars": null,
+   "fused": 2035,
+   "final": null
+  },
+  {
+   "source": "7.27.6",
+   "target": "JHN.14.30",
+   "dense": 911,
+   "lexical": null,
+   "chars": null,
+   "fused": 911,
+   "final": null
+  },
+  {
+   "source": "7.27.6",
+   "target": "COL.2.14",
+   "dense": 543,
+   "lexical": null,
+   "chars": null,
+   "fused": 543,
+   "final": null
+  },
+  {
+   "source": "7.27.8",
+   "target": "PSA.50.19",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "7.27.8",
+   "target": "REV.21.2",
+   "dense": 8188,
+   "lexical": null,
+   "chars": null,
+   "fused": 8188,
+   "final": null
+  },
+  {
+   "source": "7.27.8",
+   "target": "2CO.5.5",
+   "dense": 745,
+   "lexical": null,
+   "chars": null,
+   "fused": 745,
+   "final": null
+  },
+  {
+   "source": "7.27.10",
+   "target": "PSA.61.2",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "7.27.14",
+   "target": "MAT.11.28",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "7.27.17",
+   "target": "DEU.32.49",
+   "dense": 27081,
+   "lexical": null,
+   "chars": null,
+   "fused": 27081,
+   "final": null
+  },
+  {
+   "source": "7.27.17",
+   "target": "PSA.90.13",
+   "dense": 2659,
+   "lexical": null,
+   "chars": null,
+   "fused": 2659,
+   "final": null
+  },
+  {
+   "source": "7.27.18",
+   "target": "1CO.15.9",
+   "dense": 1071,
+   "lexical": null,
+   "chars": null,
+   "fused": 1071,
+   "final": null
+  },
+  {
+   "source": "8.1.3",
+   "target": "PSA.34.10",
+   "dense": 9,
+   "lexical": null,
+   "chars": null,
+   "fused": 9,
+   "final": 9
+  },
+  {
+   "source": "8.1.4",
+   "target": "PSA.115.8",
+   "dense": 12,
+   "lexical": null,
+   "chars": null,
+   "fused": 12,
+   "final": 12
+  },
+  {
+   "source": "8.1.7",
+   "target": "JOB.1.10",
+   "dense": 2968,
+   "lexical": null,
+   "chars": null,
+   "fused": 2968,
+   "final": null
+  },
+  {
+   "source": "8.1.8",
+   "target": "1CO.13.12",
+   "dense": 493,
+   "lexical": null,
+   "chars": null,
+   "fused": 493,
+   "final": null
+  },
+  {
+   "source": "8.2.3",
+   "target": "PSA.25.8",
+   "dense": 261,
+   "lexical": null,
+   "chars": null,
+   "fused": 261,
+   "final": null
+  },
+  {
+   "source": "8.2.5",
+   "target": "MAT.19.12",
+   "dense": 77,
+   "lexical": null,
+   "chars": null,
+   "fused": 77,
+   "final": null
+  },
+  {
+   "source": "8.2.6",
+   "target": "WIS.13.1",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "8.2.9",
+   "target": "PSA.17.36",
+   "dense": 4,
+   "lexical": null,
+   "chars": null,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "8.2.10",
+   "target": "JOB.28.28",
+   "dense": 1510,
+   "lexical": null,
+   "chars": null,
+   "fused": 1510,
+   "final": null
+  },
+  {
+   "source": "8.2.10",
+   "target": "PRO.3.7",
+   "dense": 112,
+   "lexical": null,
+   "chars": null,
+   "fused": 112,
+   "final": null
+  },
+  {
+   "source": "8.2.11",
+   "target": "MAT.13.46",
+   "dense": 9,
+   "lexical": null,
+   "chars": null,
+   "fused": 9,
+   "final": 9
+  },
+  {
+   "source": "8.3.3",
+   "target": "COL.2.8",
+   "dense": 193,
+   "lexical": null,
+   "chars": null,
+   "fused": 193,
+   "final": null
+  },
+  {
+   "source": "8.3.4",
+   "target": "MAT.11.25",
+   "dense": 593,
+   "lexical": null,
+   "chars": null,
+   "fused": 593,
+   "final": null
+  },
+  {
+   "source": "8.4.1",
+   "target": "PSA.143.5",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "8.4.6",
+   "target": "PSA.28.5",
+   "dense": 65,
+   "lexical": null,
+   "chars": null,
+   "fused": 65,
+   "final": null
+  },
+  {
+   "source": "8.4.7",
+   "target": "LUK.9.26",
+   "dense": 108,
+   "lexical": null,
+   "chars": null,
+   "fused": 108,
+   "final": null
+  },
+  {
+   "source": "8.4.11",
+   "target": "PSA.111.10",
+   "dense": 935,
+   "lexical": null,
+   "chars": null,
+   "fused": 935,
+   "final": null
+  },
+  {
+   "source": "8.4.11",
+   "target": "PSA.39.5",
+   "dense": 952,
+   "lexical": null,
+   "chars": null,
+   "fused": 952,
+   "final": null
+  },
+  {
+   "source": "8.8.1",
+   "target": "LUK.15.32",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "8.9.2",
+   "target": "JHN.1.9",
+   "dense": 11041,
+   "lexical": null,
+   "chars": null,
+   "fused": 11041,
+   "final": null
+  },
+  {
+   "source": "8.9.7",
+   "target": "1CO.1.27",
+   "dense": 13,
+   "lexical": null,
+   "chars": null,
+   "fused": 13,
+   "final": 13
+  },
+  {
+   "source": "8.9.8",
+   "target": "ACT.13.7",
+   "dense": 22,
+   "lexical": null,
+   "chars": null,
+   "fused": 22,
+   "final": 22
+  },
+  {
+   "source": "8.9.11",
+   "target": "MAT.12.29",
+   "dense": 7658,
+   "lexical": null,
+   "chars": null,
+   "fused": 7658,
+   "final": null
+  },
+  {
+   "source": "8.9.11",
+   "target": "2TI.2.21",
+   "dense": 479,
+   "lexical": null,
+   "chars": null,
+   "fused": 479,
+   "final": null
+  },
+  {
+   "source": "8.10.2",
+   "target": "WIS.10.21",
+   "dense": 4800,
+   "lexical": null,
+   "chars": null,
+   "fused": 4800,
+   "final": null
+  },
+  {
+   "source": "8.11.1",
+   "target": "GAL.5.17",
+   "dense": 20,
+   "lexical": null,
+   "chars": null,
+   "fused": 20,
+   "final": 20
+  },
+  {
+   "source": "8.12.3",
+   "target": "EPH.5.14",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "8.12.6",
+   "target": "ROM.7.22",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "8.13.1",
+   "target": "PSA.18.15",
+   "dense": 8,
+   "lexical": null,
+   "chars": null,
+   "fused": 8,
+   "final": 8
+  },
+  {
+   "source": "8.15.4",
+   "target": "MAT.5.3",
+   "dense": 25838,
+   "lexical": null,
+   "chars": null,
+   "fused": 25838,
+   "final": null
+  },
+  {
+   "source": "8.15.16",
+   "target": "LUK.14.26",
+   "dense": 7333,
+   "lexical": null,
+   "chars": null,
+   "fused": 7333,
+   "final": null
+  },
+  {
+   "source": "8.16.3",
+   "target": "PSA.35.3",
+   "dense": 49,
+   "lexical": null,
+   "chars": null,
+   "fused": 49,
+   "final": null
+  },
+  {
+   "source": "8.22.1",
+   "target": "PSA.67.3",
+   "dense": 8,
+   "lexical": null,
+   "chars": null,
+   "fused": 8,
+   "final": 8
+  },
+  {
+   "source": "8.22.1",
+   "target": "TIT.1.10",
+   "dense": 204,
+   "lexical": null,
+   "chars": null,
+   "fused": 204,
+   "final": null
+  },
+  {
+   "source": "8.22.3",
+   "target": "EPH.5.8",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "8.22.4",
+   "target": "JHN.1.9",
+   "dense": 1094,
+   "lexical": null,
+   "chars": null,
+   "fused": 1094,
+   "final": null
+  },
+  {
+   "source": "8.22.5",
+   "target": "PSA.33.6",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "8.22.10",
+   "target": "ROM.7.17",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "8.27.3",
+   "target": "PSA.112.9",
+   "dense": 6078,
+   "lexical": null,
+   "chars": null,
+   "fused": 6078,
+   "final": null
+  },
+  {
+   "source": "8.27.12",
+   "target": "PSA.118.85",
+   "dense": 110,
+   "lexical": null,
+   "chars": null,
+   "fused": 110,
+   "final": null
+  },
+  {
+   "source": "8.28.5",
+   "target": "PSA.50.19",
+   "dense": 306,
+   "lexical": null,
+   "chars": null,
+   "fused": 306,
+   "final": null
+  },
+  {
+   "source": "8.28.7",
+   "target": "PSA.6.4",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "8.28.8",
+   "target": "PSA.78.5",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "8.29.5",
+   "target": "MAT.19.21",
+   "dense": 3,
+   "lexical": null,
+   "chars": null,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "8.29.8",
+   "target": "ROM.13.13",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "8.30.9",
+   "target": "EPH.3.20",
+   "dense": 60,
+   "lexical": null,
+   "chars": null,
+   "fused": 60,
+   "final": null
+  },
+  {
+   "source": "8.30.11",
+   "target": "PSA.29.12",
+   "dense": 10,
+   "lexical": null,
+   "chars": null,
+   "fused": 10,
+   "final": 10
+  },
+  {
+   "source": "9.1.1",
+   "target": "PSA.115.7",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "9.1.3",
+   "target": "PSA.34.10",
+   "dense": 925,
+   "lexical": null,
+   "chars": null,
+   "fused": 925,
+   "final": null
+  },
+  {
+   "source": "9.1.10",
+   "target": "MAT.11.30",
+   "dense": 1498,
+   "lexical": null,
+   "chars": null,
+   "fused": 1498,
+   "final": null
+  },
+  {
+   "source": "9.1.10",
+   "target": "PSA.18.15",
+   "dense": 40,
+   "lexical": null,
+   "chars": null,
+   "fused": 40,
+   "final": null
+  },
+  {
+   "source": "9.2.4",
+   "target": "PSA.83.6",
+   "dense": 8988,
+   "lexical": null,
+   "chars": null,
+   "fused": 8988,
+   "final": null
+  },
+  {
+   "source": "9.2.4",
+   "target": "PSA.119.4",
+   "dense": 970,
+   "lexical": null,
+   "chars": null,
+   "fused": 970,
+   "final": null
+  },
+  {
+   "source": "9.3.3",
+   "target": "ROM.14.16",
+   "dense": 54,
+   "lexical": null,
+   "chars": null,
+   "fused": 54,
+   "final": null
+  },
+  {
+   "source": "9.4.2",
+   "target": "PSA.45.11",
+   "dense": 780,
+   "lexical": null,
+   "chars": null,
+   "fused": 780,
+   "final": null
+  },
+  {
+   "source": "9.5.4",
+   "target": "LUK.14.14",
+   "dense": 7,
+   "lexical": null,
+   "chars": null,
+   "fused": 7,
+   "final": 7
+  },
+  {
+   "source": "9.5.4",
+   "target": "PSA.124.3",
+   "dense": 13,
+   "lexical": null,
+   "chars": null,
+   "fused": 13,
+   "final": 13
+  },
+  {
+   "source": "9.5.6",
+   "target": "PSA.67.16",
+   "dense": 57,
+   "lexical": null,
+   "chars": null,
+   "fused": 57,
+   "final": null
+  },
+  {
+   "source": "9.6.4",
+   "target": "LUK.16.22",
+   "dense": 919,
+   "lexical": null,
+   "chars": null,
+   "fused": 919,
+   "final": null
+  },
+  {
+   "source": "9.6.11",
+   "target": "PSA.26.8",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "9.7.6",
+   "target": "ISA.40.4",
+   "dense": 3348,
+   "lexical": null,
+   "chars": null,
+   "fused": 3348,
+   "final": null
+  },
+  {
+   "source": "9.7.7",
+   "target": "PSA.28.5",
+   "dense": 32,
+   "lexical": null,
+   "chars": null,
+   "fused": 32,
+   "final": null
+  },
+  {
+   "source": "9.8.3",
+   "target": "PSA.18.7",
+   "dense": 9,
+   "lexical": null,
+   "chars": null,
+   "fused": 9,
+   "final": 9
+  },
+  {
+   "source": "9.9.3",
+   "target": "PSA.4.3",
+   "dense": 87,
+   "lexical": null,
+   "chars": null,
+   "fused": 87,
+   "final": null
+  },
+  {
+   "source": "9.9.6",
+   "target": "PSA.4.4",
+   "dense": 326,
+   "lexical": null,
+   "chars": null,
+   "fused": 326,
+   "final": null
+  },
+  {
+   "source": "9.9.6",
+   "target": "EPH.1.20",
+   "dense": 17,
+   "lexical": null,
+   "chars": null,
+   "fused": 17,
+   "final": 17
+  },
+  {
+   "source": "9.9.6",
+   "target": "LUK.24.49",
+   "dense": 5058,
+   "lexical": null,
+   "chars": null,
+   "fused": 5058,
+   "final": null
+  },
+  {
+   "source": "9.9.6",
+   "target": "JHN.14.16",
+   "dense": 320,
+   "lexical": null,
+   "chars": null,
+   "fused": 320,
+   "final": null
+  },
+  {
+   "source": "9.9.6",
+   "target": "ACT.2.1",
+   "dense": 13419,
+   "lexical": null,
+   "chars": null,
+   "fused": 13419,
+   "final": null
+  },
+  {
+   "source": "9.9.8",
+   "target": "JHN.7.39",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "9.9.16",
+   "target": "ROM.8.34",
+   "dense": 61,
+   "lexical": null,
+   "chars": null,
+   "fused": 61,
+   "final": null
+  },
+  {
+   "source": "9.10.4",
+   "target": "ROM.2.5",
+   "dense": 107,
+   "lexical": null,
+   "chars": null,
+   "fused": 107,
+   "final": null
+  },
+  {
+   "source": "9.10.11",
+   "target": "JHN.1.9",
+   "dense": 24,
+   "lexical": null,
+   "chars": null,
+   "fused": 24,
+   "final": 24
+  },
+  {
+   "source": "9.10.11",
+   "target": "EPH.5.8",
+   "dense": 23,
+   "lexical": null,
+   "chars": null,
+   "fused": 23,
+   "final": 23
+  },
+  {
+   "source": "9.10.14",
+   "target": "PSA.4.7",
+   "dense": 800,
+   "lexical": null,
+   "chars": null,
+   "fused": 800,
+   "final": null
+  },
+  {
+   "source": "9.10.15",
+   "target": "PSA.4.8",
+   "dense": 313,
+   "lexical": null,
+   "chars": null,
+   "fused": 313,
+   "final": null
+  },
+  {
+   "source": "9.11.4",
+   "target": "1CO.15.54",
+   "dense": 4,
+   "lexical": null,
+   "chars": null,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "9.16.3",
+   "target": "PSA.115.6",
+   "dense": 8,
+   "lexical": null,
+   "chars": null,
+   "fused": 8,
+   "final": 8
+  },
+  {
+   "source": "9.16.8",
+   "target": "SNG.1.3",
+   "dense": 582,
+   "lexical": null,
+   "chars": null,
+   "fused": 582,
+   "final": null
+  },
+  {
+   "source": "9.18.4",
+   "target": "SIR.20.1",
+   "dense": 1578,
+   "lexical": null,
+   "chars": null,
+   "fused": 1578,
+   "final": null
+  },
+  {
+   "source": "9.22.4",
+   "target": "1TI.5.9",
+   "dense": 5,
+   "lexical": null,
+   "chars": null,
+   "fused": 5,
+   "final": 5
+  },
+  {
+   "source": "9.22.5",
+   "target": "GAL.4.19",
+   "dense": 95,
+   "lexical": null,
+   "chars": null,
+   "fused": 95,
+   "final": null
+  },
+  {
+   "source": "9.23.1",
+   "target": "PHP.3.13",
+   "dense": 518,
+   "lexical": null,
+   "chars": null,
+   "fused": 518,
+   "final": null
+  },
+  {
+   "source": "9.23.1",
+   "target": "1CO.2.9",
+   "dense": 558,
+   "lexical": null,
+   "chars": null,
+   "fused": 558,
+   "final": null
+  },
+  {
+   "source": "9.23.2",
+   "target": "PSA.35.10",
+   "dense": 9,
+   "lexical": null,
+   "chars": null,
+   "fused": 9,
+   "final": 9
+  },
+  {
+   "source": "9.24.2",
+   "target": "PSA.79.2",
+   "dense": 4419,
+   "lexical": null,
+   "chars": null,
+   "fused": 4419,
+   "final": null
+  },
+  {
+   "source": "9.24.3",
+   "target": "ROM.8.23",
+   "dense": 29,
+   "lexical": null,
+   "chars": null,
+   "fused": 29,
+   "final": 29
+  },
+  {
+   "source": "9.24.4",
+   "target": "WIS.7.27",
+   "dense": 835,
+   "lexical": null,
+   "chars": null,
+   "fused": 835,
+   "final": null
+  },
+  {
+   "source": "9.25.2",
+   "target": "PSA.99.3",
+   "dense": 241,
+   "lexical": null,
+   "chars": null,
+   "fused": 241,
+   "final": null
+  },
+  {
+   "source": "9.25.2",
+   "target": "PSA.76.18",
+   "dense": 1230,
+   "lexical": null,
+   "chars": null,
+   "fused": 1230,
+   "final": null
+  },
+  {
+   "source": "9.25.2",
+   "target": "1CO.13.12",
+   "dense": 3250,
+   "lexical": null,
+   "chars": null,
+   "fused": 3250,
+   "final": null
+  },
+  {
+   "source": "9.25.2",
+   "target": "MAT.25.21",
+   "dense": 1588,
+   "lexical": null,
+   "chars": null,
+   "fused": 1588,
+   "final": null
+  },
+  {
+   "source": "9.25.4",
+   "target": "1CO.15.51",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "9.31.2",
+   "target": "PSA.100.1",
+   "dense": 5,
+   "lexical": null,
+   "chars": null,
+   "fused": 5,
+   "final": 5
+  },
+  {
+   "source": "9.32.4",
+   "target": "PSA.67.6",
+   "dense": 1161,
+   "lexical": null,
+   "chars": null,
+   "fused": 1161,
+   "final": null
+  },
+  {
+   "source": "9.34.1",
+   "target": "1CO.15.22",
+   "dense": 2618,
+   "lexical": null,
+   "chars": null,
+   "fused": 2618,
+   "final": null
+  },
+  {
+   "source": "9.34.2",
+   "target": "MAT.12.36",
+   "dense": 1142,
+   "lexical": null,
+   "chars": null,
+   "fused": 1142,
+   "final": null
+  },
+  {
+   "source": "9.34.8",
+   "target": "2CO.10.17",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "9.35.1",
+   "target": "ROM.8.34",
+   "dense": 875,
+   "lexical": null,
+   "chars": null,
+   "fused": 875,
+   "final": null
+  },
+  {
+   "source": "9.35.3",
+   "target": "PSA.142.2",
+   "dense": 49,
+   "lexical": null,
+   "chars": null,
+   "fused": 49,
+   "final": null
+  },
+  {
+   "source": "9.35.4",
+   "target": "JAS.2.13",
+   "dense": 249,
+   "lexical": null,
+   "chars": null,
+   "fused": 249,
+   "final": null
+  },
+  {
+   "source": "9.35.4",
+   "target": "MAT.5.7",
+   "dense": 134,
+   "lexical": null,
+   "chars": null,
+   "fused": 134,
+   "final": null
+  },
+  {
+   "source": "9.35.4",
+   "target": "EXO.33.19",
+   "dense": 53,
+   "lexical": null,
+   "chars": null,
+   "fused": 53,
+   "final": null
+  },
+  {
+   "source": "9.35.4",
+   "target": "ROM.9.15",
+   "dense": 401,
+   "lexical": null,
+   "chars": null,
+   "fused": 401,
+   "final": null
+  },
+  {
+   "source": "9.36.1",
+   "target": "PSA.118.108",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "9.36.2",
+   "target": "COL.2.14",
+   "dense": 31,
+   "lexical": null,
+   "chars": null,
+   "fused": 31,
+   "final": null
+  },
+  {
+   "source": "9.36.2",
+   "target": "JHN.14.30",
+   "dense": 1445,
+   "lexical": null,
+   "chars": null,
+   "fused": 1445,
+   "final": null
+  },
+  {
+   "source": "9.36.7",
+   "target": "PSA.90.13",
+   "dense": 3614,
+   "lexical": null,
+   "chars": null,
+   "fused": 3614,
+   "final": null
+  },
+  {
+   "source": "9.37.1",
+   "target": "LUK.8.15",
+   "dense": 4059,
+   "lexical": null,
+   "chars": null,
+   "fused": 4059,
+   "final": null
+  },
+  {
+   "source": "10.1.1",
+   "target": "1CO.13.12",
+   "dense": 295,
+   "lexical": null,
+   "chars": null,
+   "fused": 295,
+   "final": null
+  },
+  {
+   "source": "10.1.2",
+   "target": "EPH.5.27",
+   "dense": 455,
+   "lexical": null,
+   "chars": null,
+   "fused": 455,
+   "final": null
+  },
+  {
+   "source": "10.1.3",
+   "target": "PSA.115.1",
+   "dense": 1643,
+   "lexical": null,
+   "chars": null,
+   "fused": 1643,
+   "final": null
+  },
+  {
+   "source": "10.1.5",
+   "target": "PSA.50.8",
+   "dense": 4,
+   "lexical": null,
+   "chars": null,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "10.1.5",
+   "target": "JHN.3.21",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "10.2.1",
+   "target": "HEB.4.13",
+   "dense": 531,
+   "lexical": null,
+   "chars": null,
+   "fused": 531,
+   "final": null
+  },
+  {
+   "source": "10.2.1",
+   "target": "SIR.43.18",
+   "dense": 25012,
+   "lexical": null,
+   "chars": null,
+   "fused": 25012,
+   "final": null
+  },
+  {
+   "source": "10.2.6",
+   "target": "PSA.5.13",
+   "dense": 826,
+   "lexical": null,
+   "chars": null,
+   "fused": 826,
+   "final": null
+  },
+  {
+   "source": "10.2.6",
+   "target": "ROM.4.5",
+   "dense": 1109,
+   "lexical": null,
+   "chars": null,
+   "fused": 1109,
+   "final": null
+  },
+  {
+   "source": "10.3.1",
+   "target": "PSA.102.3",
+   "dense": 191,
+   "lexical": null,
+   "chars": null,
+   "fused": 191,
+   "final": null
+  },
+  {
+   "source": "10.3.4",
+   "target": "1CO.2.11",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "10.4.2",
+   "target": "PSA.31.1",
+   "dense": 3086,
+   "lexical": null,
+   "chars": null,
+   "fused": 3086,
+   "final": null
+  },
+  {
+   "source": "10.5.4",
+   "target": "2CO.1.11",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "10.5.6",
+   "target": "PSA.143.8",
+   "dense": 2013,
+   "lexical": null,
+   "chars": null,
+   "fused": 2013,
+   "final": null
+  },
+  {
+   "source": "10.5.9",
+   "target": "REV.8.3",
+   "dense": 1263,
+   "lexical": null,
+   "chars": null,
+   "fused": 1263,
+   "final": null
+  },
+  {
+   "source": "10.5.10",
+   "target": "PSA.50.3",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "10.6.1",
+   "target": "PSA.2.11",
+   "dense": 5761,
+   "lexical": null,
+   "chars": null,
+   "fused": 5761,
+   "final": null
+  },
+  {
+   "source": "10.6.6",
+   "target": "1CO.4.3",
+   "dense": 117,
+   "lexical": null,
+   "chars": null,
+   "fused": 117,
+   "final": null
+  },
+  {
+   "source": "10.7.1",
+   "target": "1CO.4.3",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "10.7.3",
+   "target": "2CO.5.6",
+   "dense": 1527,
+   "lexical": null,
+   "chars": null,
+   "fused": 1527,
+   "final": null
+  },
+  {
+   "source": "10.7.4",
+   "target": "1CO.10.13",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "10.7.6",
+   "target": "ISA.58.10",
+   "dense": 143,
+   "lexical": null,
+   "chars": null,
+   "fused": 143,
+   "final": null
+  },
+  {
+   "source": "10.8.3",
+   "target": "ROM.1.20",
+   "dense": 191,
+   "lexical": null,
+   "chars": null,
+   "fused": 191,
+   "final": null
+  },
+  {
+   "source": "10.9.12",
+   "target": "PSA.99.3",
+   "dense": 292,
+   "lexical": null,
+   "chars": null,
+   "fused": 292,
+   "final": null
+  },
+  {
+   "source": "10.10.4",
+   "target": "ROM.1.20",
+   "dense": 3,
+   "lexical": null,
+   "chars": null,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "10.11.5",
+   "target": "PSA.31.9",
+   "dense": 12,
+   "lexical": null,
+   "chars": null,
+   "fused": 12,
+   "final": 12
+  },
+  {
+   "source": "10.25.1",
+   "target": "GEN.3.17",
+   "dense": 4959,
+   "lexical": null,
+   "chars": null,
+   "fused": 4959,
+   "final": null
+  },
+  {
+   "source": "10.27.1",
+   "target": "LUK.15.8",
+   "dense": 6,
+   "lexical": null,
+   "chars": null,
+   "fused": 6,
+   "final": 6
+  },
+  {
+   "source": "10.29.14",
+   "target": "1CO.15.22",
+   "dense": 328,
+   "lexical": null,
+   "chars": null,
+   "fused": 328,
+   "final": null
+  },
+  {
+   "source": "10.32.2",
+   "target": "ISA.48.22",
+   "dense": 4339,
+   "lexical": null,
+   "chars": null,
+   "fused": 4339,
+   "final": null
+  },
+  {
+   "source": "10.33.3",
+   "target": "GAL.5.17",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "10.33.6",
+   "target": "JHN.14.6",
+   "dense": 1464,
+   "lexical": null,
+   "chars": null,
+   "fused": 1464,
+   "final": null
+  },
+  {
+   "source": "10.33.6",
+   "target": "PSA.26.1",
+   "dense": 319,
+   "lexical": null,
+   "chars": null,
+   "fused": 319,
+   "final": null
+  },
+  {
+   "source": "10.33.14",
+   "target": "JHN.12.35",
+   "dense": 13,
+   "lexical": null,
+   "chars": null,
+   "fused": 13,
+   "final": 13
+  },
+  {
+   "source": "10.34.1",
+   "target": "JHN.8.40",
+   "dense": 2053,
+   "lexical": null,
+   "chars": null,
+   "fused": 2053,
+   "final": null
+  },
+  {
+   "source": "10.34.3",
+   "target": "JHN.5.35",
+   "dense": 217,
+   "lexical": null,
+   "chars": null,
+   "fused": 217,
+   "final": null
+  },
+  {
+   "source": "10.39.10",
+   "target": "JOB.7.1",
+   "dense": 8,
+   "lexical": null,
+   "chars": null,
+   "fused": 8,
+   "final": 8
+  },
+  {
+   "source": "10.40.4",
+   "target": "WIS.8.21",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "10.41.1",
+   "target": "1JN.2.16",
+   "dense": 66,
+   "lexical": null,
+   "chars": null,
+   "fused": 66,
+   "final": null
+  },
+  {
+   "source": "10.42.3",
+   "target": "EPH.3.20",
+   "dense": 4,
+   "lexical": null,
+   "chars": null,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "10.42.4",
+   "target": "PSA.2.11",
+   "dense": 2012,
+   "lexical": null,
+   "chars": null,
+   "fused": 2012,
+   "final": null
+  },
+  {
+   "source": "10.42.4",
+   "target": "1CO.15.54",
+   "dense": 9248,
+   "lexical": null,
+   "chars": null,
+   "fused": 9248,
+   "final": null
+  },
+  {
+   "source": "10.43.1",
+   "target": "MAT.6.34",
+   "dense": 162,
+   "lexical": null,
+   "chars": null,
+   "fused": 162,
+   "final": null
+  },
+  {
+   "source": "10.43.2",
+   "target": "1CO.6.13",
+   "dense": 115,
+   "lexical": null,
+   "chars": null,
+   "fused": 115,
+   "final": null
+  },
+  {
+   "source": "10.45.2",
+   "target": "LUK.21.34",
+   "dense": 1263,
+   "lexical": null,
+   "chars": null,
+   "fused": 1263,
+   "final": null
+  },
+  {
+   "source": "10.45.5",
+   "target": "WIS.8.21",
+   "dense": 1614,
+   "lexical": null,
+   "chars": null,
+   "fused": 1614,
+   "final": null
+  },
+  {
+   "source": "10.45.12",
+   "target": "1CO.8.8",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "10.45.15",
+   "target": "PHP.4.11",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "10.45.18",
+   "target": "PSA.102.14",
+   "dense": 26,
+   "lexical": null,
+   "chars": null,
+   "fused": 26,
+   "final": 26
+  },
+  {
+   "source": "10.45.18",
+   "target": "GEN.3.19",
+   "dense": 2903,
+   "lexical": null,
+   "chars": null,
+   "fused": 2903,
+   "final": null
+  },
+  {
+   "source": "10.45.18",
+   "target": "LUK.15.24",
+   "dense": 3557,
+   "lexical": null,
+   "chars": null,
+   "fused": 3557,
+   "final": null
+  },
+  {
+   "source": "10.45.23",
+   "target": "1CO.1.30",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "10.45.25",
+   "target": "SIR.24.6",
+   "dense": 1667,
+   "lexical": null,
+   "chars": null,
+   "fused": 1667,
+   "final": null
+  },
+  {
+   "source": "10.46.1",
+   "target": "ROM.14.20",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "10.46.1",
+   "target": "1TI.4.4",
+   "dense": 627,
+   "lexical": null,
+   "chars": null,
+   "fused": 627,
+   "final": null
+  },
+  {
+   "source": "10.46.1",
+   "target": "1CO.8.8",
+   "dense": 107,
+   "lexical": null,
+   "chars": null,
+   "fused": 107,
+   "final": null
+  },
+  {
+   "source": "10.46.1",
+   "target": "COL.2.16",
+   "dense": 3115,
+   "lexical": null,
+   "chars": null,
+   "fused": 3115,
+   "final": null
+  },
+  {
+   "source": "10.46.1",
+   "target": "ROM.14.3",
+   "dense": 9,
+   "lexical": null,
+   "chars": null,
+   "fused": 9,
+   "final": 9
+  },
+  {
+   "source": "10.46.4",
+   "target": "GEN.9.2",
+   "dense": 28,
+   "lexical": null,
+   "chars": null,
+   "fused": 28,
+   "final": 28
+  },
+  {
+   "source": "10.46.5",
+   "target": "1KI.17.6",
+   "dense": 127,
+   "lexical": null,
+   "chars": null,
+   "fused": 127,
+   "final": null
+  },
+  {
+   "source": "10.46.6",
+   "target": "MAT.3.4",
+   "dense": 10,
+   "lexical": null,
+   "chars": null,
+   "fused": 10,
+   "final": 10
+  },
+  {
+   "source": "10.46.7",
+   "target": "GEN.25.34",
+   "dense": 267,
+   "lexical": null,
+   "chars": null,
+   "fused": 267,
+   "final": null
+  },
+  {
+   "source": "10.46.7",
+   "target": "2SA.23.15",
+   "dense": 564,
+   "lexical": null,
+   "chars": null,
+   "fused": 564,
+   "final": null
+  },
+  {
+   "source": "10.46.7",
+   "target": "MAT.4.3",
+   "dense": 1131,
+   "lexical": null,
+   "chars": null,
+   "fused": 1131,
+   "final": null
+  },
+  {
+   "source": "10.47.6",
+   "target": "ROM.8.34",
+   "dense": 10354,
+   "lexical": null,
+   "chars": null,
+   "fused": 10354,
+   "final": null
+  },
+  {
+   "source": "10.47.6",
+   "target": "JHN.16.33",
+   "dense": 2183,
+   "lexical": null,
+   "chars": null,
+   "fused": 2183,
+   "final": null
+  },
+  {
+   "source": "10.47.6",
+   "target": "1CO.12.22",
+   "dense": 3834,
+   "lexical": null,
+   "chars": null,
+   "fused": 3834,
+   "final": null
+  },
+  {
+   "source": "10.47.6",
+   "target": "PSA.138.16",
+   "dense": 3,
+   "lexical": null,
+   "chars": null,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "10.48.5",
+   "target": "JOB.7.1",
+   "dense": 1277,
+   "lexical": null,
+   "chars": null,
+   "fused": 1277,
+   "final": null
+  },
+  {
+   "source": "10.50.7",
+   "target": "PSA.6.3",
+   "dense": 20,
+   "lexical": null,
+   "chars": null,
+   "fused": 20,
+   "final": 20
+  },
+  {
+   "source": "10.50.7",
+   "target": "PSA.76.11",
+   "dense": 4701,
+   "lexical": null,
+   "chars": null,
+   "fused": 4701,
+   "final": null
+  },
+  {
+   "source": "10.51.1",
+   "target": "2CO.5.2",
+   "dense": 1058,
+   "lexical": null,
+   "chars": null,
+   "fused": 1058,
+   "final": null
+  },
+  {
+   "source": "10.51.3",
+   "target": "GEN.1.31",
+   "dense": 6565,
+   "lexical": null,
+   "chars": null,
+   "fused": 6565,
+   "final": null
+  },
+  {
+   "source": "10.52.7",
+   "target": "PSA.24.15",
+   "dense": 491,
+   "lexical": null,
+   "chars": null,
+   "fused": 491,
+   "final": null
+  },
+  {
+   "source": "10.52.9",
+   "target": "PSA.120.4",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "10.53.4",
+   "target": "PSA.58.10",
+   "dense": 3079,
+   "lexical": null,
+   "chars": null,
+   "fused": 3079,
+   "final": null
+  },
+  {
+   "source": "10.53.5",
+   "target": "PSA.25.3",
+   "dense": 8,
+   "lexical": null,
+   "chars": null,
+   "fused": 8,
+   "final": 8
+  },
+  {
+   "source": "10.54.3",
+   "target": "1JN.2.16",
+   "dense": 31,
+   "lexical": null,
+   "chars": null,
+   "fused": 31,
+   "final": null
+  },
+  {
+   "source": "10.58.1",
+   "target": "PSA.102.3",
+   "dense": 586,
+   "lexical": null,
+   "chars": null,
+   "fused": 586,
+   "final": null
+  },
+  {
+   "source": "10.58.2",
+   "target": "MAT.11.30",
+   "dense": 680,
+   "lexical": null,
+   "chars": null,
+   "fused": 680,
+   "final": null
+  },
+  {
+   "source": "10.59.4",
+   "target": "1PE.5.5",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "10.59.4",
+   "target": "JAS.4.6",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "10.59.4",
+   "target": "PSA.17.8",
+   "dense": 3572,
+   "lexical": null,
+   "chars": null,
+   "fused": 3572,
+   "final": null
+  },
+  {
+   "source": "10.59.5",
+   "target": "ISA.14.13",
+   "dense": 4526,
+   "lexical": null,
+   "chars": null,
+   "fused": 4526,
+   "final": null
+  },
+  {
+   "source": "10.59.6",
+   "target": "LUK.12.32",
+   "dense": 1499,
+   "lexical": null,
+   "chars": null,
+   "fused": 1499,
+   "final": null
+  },
+  {
+   "source": "10.59.10",
+   "target": "PSA.9.24",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "10.60.2",
+   "target": "PRO.27.21",
+   "dense": 1207,
+   "lexical": null,
+   "chars": null,
+   "fused": 1207,
+   "final": null
+  },
+  {
+   "source": "10.60.5",
+   "target": "PSA.18.13",
+   "dense": 824,
+   "lexical": null,
+   "chars": null,
+   "fused": 824,
+   "final": null
+  },
+  {
+   "source": "10.62.8",
+   "target": "GAL.6.3",
+   "dense": 888,
+   "lexical": null,
+   "chars": null,
+   "fused": 888,
+   "final": null
+  },
+  {
+   "source": "10.62.9",
+   "target": "PSA.140.5",
+   "dense": 53,
+   "lexical": null,
+   "chars": null,
+   "fused": 53,
+   "final": null
+  },
+  {
+   "source": "10.62.10",
+   "target": "PSA.108.22",
+   "dense": 5,
+   "lexical": null,
+   "chars": null,
+   "fused": 5,
+   "final": 5
+  },
+  {
+   "source": "10.66.4",
+   "target": "PSA.30.23",
+   "dense": 210,
+   "lexical": null,
+   "chars": null,
+   "fused": 210,
+   "final": null
+  },
+  {
+   "source": "10.67.6",
+   "target": "EPH.2.2",
+   "dense": 994,
+   "lexical": null,
+   "chars": null,
+   "fused": 994,
+   "final": null
+  },
+  {
+   "source": "10.67.7",
+   "target": "2CO.11.14",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "10.67.10",
+   "target": "1TI.2.5",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "10.67.12",
+   "target": "ROM.6.23",
+   "dense": 78,
+   "lexical": null,
+   "chars": null,
+   "fused": 78,
+   "final": null
+  },
+  {
+   "source": "10.69.1",
+   "target": "ROM.8.32",
+   "dense": 5,
+   "lexical": null,
+   "chars": null,
+   "fused": 5,
+   "final": 5
+  },
+  {
+   "source": "10.69.2",
+   "target": "PHP.2.6",
+   "dense": 2284,
+   "lexical": null,
+   "chars": null,
+   "fused": 2284,
+   "final": null
+  },
+  {
+   "source": "10.69.2",
+   "target": "PSA.87.6",
+   "dense": 466,
+   "lexical": null,
+   "chars": null,
+   "fused": 466,
+   "final": null
+  },
+  {
+   "source": "10.69.2",
+   "target": "JHN.10.18",
+   "dense": 1319,
+   "lexical": null,
+   "chars": null,
+   "fused": 1319,
+   "final": null
+  },
+  {
+   "source": "10.69.3",
+   "target": "ROM.8.34",
+   "dense": 1194,
+   "lexical": null,
+   "chars": null,
+   "fused": 1194,
+   "final": null
+  },
+  {
+   "source": "10.69.5",
+   "target": "JHN.1.14",
+   "dense": 832,
+   "lexical": null,
+   "chars": null,
+   "fused": 832,
+   "final": null
+  },
+  {
+   "source": "10.70.2",
+   "target": "2CO.5.15",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "10.70.3",
+   "target": "PSA.118.18",
+   "dense": 63,
+   "lexical": null,
+   "chars": null,
+   "fused": 63,
+   "final": null
+  },
+  {
+   "source": "10.70.5",
+   "target": "COL.2.3",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "10.70.6",
+   "target": "PSA.21.27",
+   "dense": 72,
+   "lexical": null,
+   "chars": null,
+   "fused": 72,
+   "final": null
+  },
+  {
+   "source": "11.1.4",
+   "target": "PSA.95.4",
+   "dense": 7,
+   "lexical": null,
+   "chars": null,
+   "fused": 7,
+   "final": 7
+  },
+  {
+   "source": "11.1.7",
+   "target": "MAT.6.8",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "11.1.8",
+   "target": "MAT.5.3",
+   "dense": 7556,
+   "lexical": null,
+   "chars": null,
+   "fused": 7556,
+   "final": null
+  },
+  {
+   "source": "11.1.9",
+   "target": "PSA.117.1",
+   "dense": 440,
+   "lexical": null,
+   "chars": null,
+   "fused": 440,
+   "final": null
+  },
+  {
+   "source": "11.3.3",
+   "target": "PSA.85.1",
+   "dense": 40,
+   "lexical": null,
+   "chars": null,
+   "fused": 40,
+   "final": null
+  },
+  {
+   "source": "11.3.3",
+   "target": "ROM.10.12",
+   "dense": 1006,
+   "lexical": null,
+   "chars": null,
+   "fused": 1006,
+   "final": null
+  },
+  {
+   "source": "11.3.6",
+   "target": "PSA.129.1",
+   "dense": 13,
+   "lexical": null,
+   "chars": null,
+   "fused": 13,
+   "final": 13
+  },
+  {
+   "source": "11.3.8",
+   "target": "PSA.73.16",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "11.3.10",
+   "target": "PSA.28.9",
+   "dense": 8251,
+   "lexical": null,
+   "chars": null,
+   "fused": 8251,
+   "final": null
+  },
+  {
+   "source": "11.3.15",
+   "target": "PSA.25.7",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "11.3.15",
+   "target": "PSA.118.18",
+   "dense": 14,
+   "lexical": null,
+   "chars": null,
+   "fused": 14,
+   "final": 14
+  },
+  {
+   "source": "11.4.2",
+   "target": "MAT.6.33",
+   "dense": 2169,
+   "lexical": null,
+   "chars": null,
+   "fused": 2169,
+   "final": null
+  },
+  {
+   "source": "11.4.4",
+   "target": "PSA.118.85",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "11.4.7",
+   "target": "PSA.79.18",
+   "dense": 181,
+   "lexical": null,
+   "chars": null,
+   "fused": 181,
+   "final": null
+  },
+  {
+   "source": "11.4.8",
+   "target": "JHN.1.3",
+   "dense": 503,
+   "lexical": null,
+   "chars": null,
+   "fused": 503,
+   "final": null
+  },
+  {
+   "source": "11.4.9",
+   "target": "ROM.8.34",
+   "dense": 3655,
+   "lexical": null,
+   "chars": null,
+   "fused": 3655,
+   "final": null
+  },
+  {
+   "source": "11.4.9",
+   "target": "COL.2.3",
+   "dense": 285,
+   "lexical": null,
+   "chars": null,
+   "fused": 285,
+   "final": null
+  },
+  {
+   "source": "11.4.11",
+   "target": "JHN.5.46",
+   "dense": 6,
+   "lexical": null,
+   "chars": null,
+   "fused": 6,
+   "final": 6
+  },
+  {
+   "source": "11.5.1",
+   "target": "GEN.1.1",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "11.7.11",
+   "target": "PSA.32.9",
+   "dense": 4,
+   "lexical": null,
+   "chars": null,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "11.8.3",
+   "target": "MAT.3.17",
+   "dense": 13,
+   "lexical": null,
+   "chars": null,
+   "fused": 13,
+   "final": 13
+  },
+  {
+   "source": "11.10.3",
+   "target": "JHN.8.25",
+   "dense": 42,
+   "lexical": null,
+   "chars": null,
+   "fused": 42,
+   "final": null
+  },
+  {
+   "source": "11.10.8",
+   "target": "JHN.3.29",
+   "dense": 58,
+   "lexical": null,
+   "chars": null,
+   "fused": 58,
+   "final": null
+  },
+  {
+   "source": "11.11.5",
+   "target": "PSA.30.11",
+   "dense": 152,
+   "lexical": null,
+   "chars": null,
+   "fused": 152,
+   "final": null
+  },
+  {
+   "source": "11.11.5",
+   "target": "PSA.102.3",
+   "dense": 1089,
+   "lexical": null,
+   "chars": null,
+   "fused": 1089,
+   "final": null
+  },
+  {
+   "source": "11.11.6",
+   "target": "ROM.8.24",
+   "dense": 15,
+   "lexical": null,
+   "chars": null,
+   "fused": 15,
+   "final": 15
+  },
+  {
+   "source": "11.11.8",
+   "target": "PSA.103.24",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "11.16.6",
+   "target": "PSA.2.7",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "11.16.6",
+   "target": "HEB.5.5",
+   "dense": 97,
+   "lexical": null,
+   "chars": null,
+   "fused": 97,
+   "final": null
+  },
+  {
+   "source": "11.25.4",
+   "target": "PSA.138.6",
+   "dense": 187,
+   "lexical": null,
+   "chars": null,
+   "fused": 187,
+   "final": null
+  },
+  {
+   "source": "11.28.5",
+   "target": "MAT.7.11",
+   "dense": 10,
+   "lexical": null,
+   "chars": null,
+   "fused": 10,
+   "final": 10
+  },
+  {
+   "source": "11.28.6",
+   "target": "PSA.72.16",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "11.28.8",
+   "target": "PSA.115.1",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "11.28.9",
+   "target": "PSA.26.4",
+   "dense": 7,
+   "lexical": null,
+   "chars": null,
+   "fused": 7,
+   "final": 7
+  },
+  {
+   "source": "11.28.10",
+   "target": "PSA.38.6",
+   "dense": 78,
+   "lexical": null,
+   "chars": null,
+   "fused": 78,
+   "final": null
+  },
+  {
+   "source": "11.29.6",
+   "target": "GEN.1.14",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "11.30.7",
+   "target": "JOS.10.13",
+   "dense": 357,
+   "lexical": null,
+   "chars": null,
+   "fused": 357,
+   "final": null
+  },
+  {
+   "source": "11.32.6",
+   "target": "PSA.17.29",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "11.34.2",
+   "target": "PSA.99.3",
+   "dense": 3,
+   "lexical": null,
+   "chars": null,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "11.39.1",
+   "target": "PSA.62.4",
+   "dense": 94,
+   "lexical": null,
+   "chars": null,
+   "fused": 94,
+   "final": null
+  },
+  {
+   "source": "11.39.1",
+   "target": "PHP.3.13",
+   "dense": 169,
+   "lexical": null,
+   "chars": null,
+   "fused": 169,
+   "final": null
+  },
+  {
+   "source": "11.39.1",
+   "target": "PSA.25.7",
+   "dense": 3450,
+   "lexical": null,
+   "chars": null,
+   "fused": 3450,
+   "final": null
+  },
+  {
+   "source": "11.39.1",
+   "target": "PSA.26.4",
+   "dense": 620,
+   "lexical": null,
+   "chars": null,
+   "fused": 620,
+   "final": null
+  },
+  {
+   "source": "11.41.10",
+   "target": "PSA.145.8",
+   "dense": 8641,
+   "lexical": null,
+   "chars": null,
+   "fused": 8641,
+   "final": null
+  },
+  {
+   "source": "12.1.3",
+   "target": "ROM.8.31",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "12.1.4",
+   "target": "MAT.7.7",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "12.2.3",
+   "target": "PSA.113.24",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "12.3.1",
+   "target": "GEN.1.2",
+   "dense": 3,
+   "lexical": null,
+   "chars": null,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "12.7.3",
+   "target": "ISA.6.3",
+   "dense": 5836,
+   "lexical": null,
+   "chars": null,
+   "fused": 5836,
+   "final": null
+  },
+  {
+   "source": "12.8.1",
+   "target": "PSA.113.24",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "12.8.2",
+   "target": "GEN.1.2",
+   "dense": 105,
+   "lexical": null,
+   "chars": null,
+   "fused": 105,
+   "final": null
+  },
+  {
+   "source": "12.8.5",
+   "target": "GEN.1.6",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "12.11.1",
+   "target": "1TI.6.16",
+   "dense": 100,
+   "lexical": null,
+   "chars": null,
+   "fused": 100,
+   "final": null
+  },
+  {
+   "source": "12.13.1",
+   "target": "PSA.41.3",
+   "dense": 42,
+   "lexical": null,
+   "chars": null,
+   "fused": 42,
+   "final": null
+  },
+  {
+   "source": "12.13.1",
+   "target": "PSA.26.4",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "12.13.1",
+   "target": "PSA.101.28",
+   "dense": 2276,
+   "lexical": null,
+   "chars": null,
+   "fused": 2276,
+   "final": null
+  },
+  {
+   "source": "12.16.1",
+   "target": "GEN.1.1",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "12.16.2",
+   "target": "1CO.13.12",
+   "dense": 5,
+   "lexical": null,
+   "chars": null,
+   "fused": 5,
+   "final": 5
+  },
+  {
+   "source": "12.17.3",
+   "target": "PSA.138.22",
+   "dense": 4,
+   "lexical": null,
+   "chars": null,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "12.19.6",
+   "target": "PSA.148.6",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "12.20.1",
+   "target": "SIR.2.4",
+   "dense": 2127,
+   "lexical": null,
+   "chars": null,
+   "fused": 2127,
+   "final": null
+  },
+  {
+   "source": "12.20.4",
+   "target": "2CO.5.21",
+   "dense": 84,
+   "lexical": null,
+   "chars": null,
+   "fused": 84,
+   "final": null
+  },
+  {
+   "source": "12.20.5",
+   "target": "GAL.4.26",
+   "dense": 1245,
+   "lexical": null,
+   "chars": null,
+   "fused": 1245,
+   "final": null
+  },
+  {
+   "source": "12.20.5",
+   "target": "PSA.148.4",
+   "dense": 57,
+   "lexical": null,
+   "chars": null,
+   "fused": 57,
+   "final": null
+  },
+  {
+   "source": "12.21.3",
+   "target": "PSA.25.8",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "12.21.5",
+   "target": "PSA.118.176",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "12.21.5",
+   "target": "LUK.15.5",
+   "dense": 1064,
+   "lexical": null,
+   "chars": null,
+   "fused": 1064,
+   "final": null
+  },
+  {
+   "source": "12.23.2",
+   "target": "PSA.27.1",
+   "dense": 616,
+   "lexical": null,
+   "chars": null,
+   "fused": 616,
+   "final": null
+  },
+  {
+   "source": "12.27.1",
+   "target": "2TI.2.14",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "12.27.2",
+   "target": "1TI.1.8",
+   "dense": 10,
+   "lexical": null,
+   "chars": null,
+   "fused": 10,
+   "final": 10
+  },
+  {
+   "source": "12.27.3",
+   "target": "MAT.22.40",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "12.28.1",
+   "target": "PSA.103.24",
+   "dense": 7,
+   "lexical": null,
+   "chars": null,
+   "fused": 7,
+   "final": 7
+  },
+  {
+   "source": "12.30.4",
+   "target": "PSA.113.24",
+   "dense": 3526,
+   "lexical": null,
+   "chars": null,
+   "fused": 3526,
+   "final": null
+  },
+  {
+   "source": "12.31.3",
+   "target": "ISA.6.2",
+   "dense": 9503,
+   "lexical": null,
+   "chars": null,
+   "fused": 9503,
+   "final": null
+  },
+  {
+   "source": "12.31.3",
+   "target": "COL.1.16",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "12.31.8",
+   "target": "GEN.1.9",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "12.34.12",
+   "target": "JHN.8.44",
+   "dense": 314,
+   "lexical": null,
+   "chars": null,
+   "fused": 314,
+   "final": null
+  },
+  {
+   "source": "12.35.1",
+   "target": "1TI.1.8",
+   "dense": 5637,
+   "lexical": null,
+   "chars": null,
+   "fused": 5637,
+   "final": null
+  },
+  {
+   "source": "12.35.6",
+   "target": "1CO.4.6",
+   "dense": 20,
+   "lexical": null,
+   "chars": null,
+   "fused": 20,
+   "final": 20
+  },
+  {
+   "source": "12.35.7",
+   "target": "DEU.6.5",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "12.35.7",
+   "target": "MAT.22.37",
+   "dense": 39,
+   "lexical": null,
+   "chars": null,
+   "fused": 39,
+   "final": null
+  },
+  {
+   "source": "12.36.2",
+   "target": "PSA.8.5",
+   "dense": 13430,
+   "lexical": null,
+   "chars": null,
+   "fused": 13430,
+   "final": null
+  },
+  {
+   "source": "12.43.1",
+   "target": "PSA.142.10",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "13.3.1",
+   "target": "GEN.1.1",
+   "dense": 4563,
+   "lexical": null,
+   "chars": null,
+   "fused": 4563,
+   "final": null
+  },
+  {
+   "source": "13.3.4",
+   "target": "PSA.72.28",
+   "dense": 859,
+   "lexical": null,
+   "chars": null,
+   "fused": 859,
+   "final": null
+  },
+  {
+   "source": "13.3.5",
+   "target": "EPH.5.8",
+   "dense": 69,
+   "lexical": null,
+   "chars": null,
+   "fused": 69,
+   "final": null
+  },
+  {
+   "source": "13.3.5",
+   "target": "PSA.35.7",
+   "dense": 25,
+   "lexical": null,
+   "chars": null,
+   "fused": 25,
+   "final": 25
+  },
+  {
+   "source": "13.4.1",
+   "target": "GEN.1.3",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "13.5.5",
+   "target": "PSA.35.10",
+   "dense": 60,
+   "lexical": null,
+   "chars": null,
+   "fused": 60,
+   "final": null
+  },
+  {
+   "source": "13.8.1",
+   "target": "ROM.5.5",
+   "dense": 17,
+   "lexical": null,
+   "chars": null,
+   "fused": 17,
+   "final": 17
+  },
+  {
+   "source": "13.8.1",
+   "target": "1CO.12.1",
+   "dense": 1523,
+   "lexical": null,
+   "chars": null,
+   "fused": 1523,
+   "final": null
+  },
+  {
+   "source": "13.8.1",
+   "target": "EPH.3.14",
+   "dense": 9793,
+   "lexical": null,
+   "chars": null,
+   "fused": 9793,
+   "final": null
+  },
+  {
+   "source": "13.8.7",
+   "target": "PSA.123.5",
+   "dense": 100,
+   "lexical": null,
+   "chars": null,
+   "fused": 100,
+   "final": null
+  },
+  {
+   "source": "13.9.4",
+   "target": "PSA.17.29",
+   "dense": 7,
+   "lexical": null,
+   "chars": null,
+   "fused": 7,
+   "final": 7
+  },
+  {
+   "source": "13.9.4",
+   "target": "PSA.138.12",
+   "dense": 259,
+   "lexical": null,
+   "chars": null,
+   "fused": 259,
+   "final": null
+  },
+  {
+   "source": "13.9.6",
+   "target": "PSA.30.21",
+   "dense": 1784,
+   "lexical": null,
+   "chars": null,
+   "fused": 1784,
+   "final": null
+  },
+  {
+   "source": "13.10.7",
+   "target": "PSA.9.15",
+   "dense": 404,
+   "lexical": null,
+   "chars": null,
+   "fused": 404,
+   "final": null
+  },
+  {
+   "source": "13.10.7",
+   "target": "LUK.2.14",
+   "dense": 959,
+   "lexical": null,
+   "chars": null,
+   "fused": 959,
+   "final": null
+  },
+  {
+   "source": "13.10.18",
+   "target": "PSA.83.6",
+   "dense": 595,
+   "lexical": null,
+   "chars": null,
+   "fused": 595,
+   "final": null
+  },
+  {
+   "source": "13.10.19",
+   "target": "PSA.121.6",
+   "dense": 40,
+   "lexical": null,
+   "chars": null,
+   "fused": 40,
+   "final": null
+  },
+  {
+   "source": "13.11.1",
+   "target": "GEN.1.3",
+   "dense": 294,
+   "lexical": null,
+   "chars": null,
+   "fused": 294,
+   "final": null
+  },
+  {
+   "source": "13.11.2",
+   "target": "EPH.5.8",
+   "dense": 350,
+   "lexical": null,
+   "chars": null,
+   "fused": 350,
+   "final": null
+  },
+  {
+   "source": "13.11.4",
+   "target": "JHN.1.9",
+   "dense": 31,
+   "lexical": null,
+   "chars": null,
+   "fused": 31,
+   "final": null
+  },
+  {
+   "source": "13.13.2",
+   "target": "PSA.38.12",
+   "dense": 353,
+   "lexical": null,
+   "chars": null,
+   "fused": 353,
+   "final": null
+  },
+  {
+   "source": "13.13.2",
+   "target": "PSA.35.7",
+   "dense": 1179,
+   "lexical": null,
+   "chars": null,
+   "fused": 1179,
+   "final": null
+  },
+  {
+   "source": "13.13.3",
+   "target": "GEN.1.2",
+   "dense": 209,
+   "lexical": null,
+   "chars": null,
+   "fused": 209,
+   "final": null
+  },
+  {
+   "source": "13.13.4",
+   "target": "MAT.3.12",
+   "dense": 12992,
+   "lexical": null,
+   "chars": null,
+   "fused": 12992,
+   "final": null
+  },
+  {
+   "source": "13.13.7",
+   "target": "PSA.41.7",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "13.13.8",
+   "target": "EPH.5.8",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.14.1",
+   "target": "2CO.5.7",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.14.2",
+   "target": "ROM.8.24",
+   "dense": 995,
+   "lexical": null,
+   "chars": null,
+   "fused": 995,
+   "final": null
+  },
+  {
+   "source": "13.14.4",
+   "target": "PSA.41.8",
+   "dense": 3,
+   "lexical": null,
+   "chars": null,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "13.14.5",
+   "target": "1CO.3.1",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.14.5",
+   "target": "PHP.3.13",
+   "dense": 2256,
+   "lexical": null,
+   "chars": null,
+   "fused": 2256,
+   "final": null
+  },
+  {
+   "source": "13.14.5",
+   "target": "2CO.5.4",
+   "dense": 514,
+   "lexical": null,
+   "chars": null,
+   "fused": 514,
+   "final": null
+  },
+  {
+   "source": "13.14.6",
+   "target": "PSA.41.2",
+   "dense": 193,
+   "lexical": null,
+   "chars": null,
+   "fused": 193,
+   "final": null
+  },
+  {
+   "source": "13.14.6",
+   "target": "2CO.5.2",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.14.7",
+   "target": "ROM.12.2",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "13.14.7",
+   "target": "1CO.14.20",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.14.7",
+   "target": "GAL.3.1",
+   "dense": 8,
+   "lexical": null,
+   "chars": null,
+   "fused": 8,
+   "final": 8
+  },
+  {
+   "source": "13.14.8",
+   "target": "ACT.2.2",
+   "dense": 2786,
+   "lexical": null,
+   "chars": null,
+   "fused": 2786,
+   "final": null
+  },
+  {
+   "source": "13.14.8",
+   "target": "PSA.67.19",
+   "dense": 29,
+   "lexical": null,
+   "chars": null,
+   "fused": 29,
+   "final": 29
+  },
+  {
+   "source": "13.14.8",
+   "target": "MAL.3.10",
+   "dense": 1072,
+   "lexical": null,
+   "chars": null,
+   "fused": 1072,
+   "final": null
+  },
+  {
+   "source": "13.14.8",
+   "target": "PSA.45.5",
+   "dense": 4,
+   "lexical": null,
+   "chars": null,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "13.14.9",
+   "target": "ROM.8.23",
+   "dense": 114,
+   "lexical": null,
+   "chars": null,
+   "fused": 114,
+   "final": null
+  },
+  {
+   "source": "13.14.9",
+   "target": "JHN.3.29",
+   "dense": 86,
+   "lexical": null,
+   "chars": null,
+   "fused": 86,
+   "final": null
+  },
+  {
+   "source": "13.14.9",
+   "target": "PSA.41.8",
+   "dense": 1853,
+   "lexical": null,
+   "chars": null,
+   "fused": 1853,
+   "final": null
+  },
+  {
+   "source": "13.14.9",
+   "target": "2CO.11.3",
+   "dense": 7,
+   "lexical": null,
+   "chars": null,
+   "fused": 7,
+   "final": 7
+  },
+  {
+   "source": "13.14.11",
+   "target": "1JN.3.2",
+   "dense": 685,
+   "lexical": null,
+   "chars": null,
+   "fused": 685,
+   "final": null
+  },
+  {
+   "source": "13.14.11",
+   "target": "PSA.41.4",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.15.4",
+   "target": "PSA.41.5",
+   "dense": 11,
+   "lexical": null,
+   "chars": null,
+   "fused": 11,
+   "final": 11
+  },
+  {
+   "source": "13.15.8",
+   "target": "PSA.42.5",
+   "dense": 2776,
+   "lexical": null,
+   "chars": null,
+   "fused": 2776,
+   "final": null
+  },
+  {
+   "source": "13.15.8",
+   "target": "PSA.118.105",
+   "dense": 13,
+   "lexical": null,
+   "chars": null,
+   "fused": 13,
+   "final": 13
+  },
+  {
+   "source": "13.15.9",
+   "target": "ROM.8.10",
+   "dense": 867,
+   "lexical": null,
+   "chars": null,
+   "fused": 867,
+   "final": null
+  },
+  {
+   "source": "13.15.9",
+   "target": "SNG.2.17",
+   "dense": 1898,
+   "lexical": null,
+   "chars": null,
+   "fused": 1898,
+   "final": null
+  },
+  {
+   "source": "13.15.9",
+   "target": "PSA.29.13",
+   "dense": 1684,
+   "lexical": null,
+   "chars": null,
+   "fused": 1684,
+   "final": null
+  },
+  {
+   "source": "13.15.9",
+   "target": "PSA.5.5",
+   "dense": 1524,
+   "lexical": null,
+   "chars": null,
+   "fused": 1524,
+   "final": null
+  },
+  {
+   "source": "13.15.10",
+   "target": "PSA.42.5",
+   "dense": 2037,
+   "lexical": null,
+   "chars": null,
+   "fused": 2037,
+   "final": null
+  },
+  {
+   "source": "13.15.11",
+   "target": "ROM.8.11",
+   "dense": 18,
+   "lexical": null,
+   "chars": null,
+   "fused": 18,
+   "final": 18
+  },
+  {
+   "source": "13.15.12",
+   "target": "2CO.1.22",
+   "dense": 591,
+   "lexical": null,
+   "chars": null,
+   "fused": 591,
+   "final": null
+  },
+  {
+   "source": "13.15.12",
+   "target": "EPH.5.8",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.15.12",
+   "target": "ROM.8.24",
+   "dense": 75,
+   "lexical": null,
+   "chars": null,
+   "fused": 75,
+   "final": null
+  },
+  {
+   "source": "13.15.12",
+   "target": "1TH.5.5",
+   "dense": 3,
+   "lexical": null,
+   "chars": null,
+   "fused": 3,
+   "final": 3
+  },
+  {
+   "source": "13.15.13",
+   "target": "GEN.1.5",
+   "dense": 104,
+   "lexical": null,
+   "chars": null,
+   "fused": 104,
+   "final": null
+  },
+  {
+   "source": "13.15.14",
+   "target": "1CO.4.7",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.15.14",
+   "target": "ROM.9.21",
+   "dense": 310,
+   "lexical": null,
+   "chars": null,
+   "fused": 310,
+   "final": null
+  },
+  {
+   "source": "13.16.1",
+   "target": "ISA.24.4",
+   "dense": 13976,
+   "lexical": null,
+   "chars": null,
+   "fused": 13976,
+   "final": null
+  },
+  {
+   "source": "13.16.2",
+   "target": "PSA.103.2",
+   "dense": 96,
+   "lexical": null,
+   "chars": null,
+   "fused": 96,
+   "final": null
+  },
+  {
+   "source": "13.16.5",
+   "target": "GEN.3.21",
+   "dense": 4302,
+   "lexical": null,
+   "chars": null,
+   "fused": 4302,
+   "final": null
+  },
+  {
+   "source": "13.17.2",
+   "target": "PSA.18.8",
+   "dense": 101,
+   "lexical": null,
+   "chars": null,
+   "fused": 101,
+   "final": null
+  },
+  {
+   "source": "13.17.3",
+   "target": "PSA.8.4",
+   "dense": 4,
+   "lexical": null,
+   "chars": null,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "13.17.4",
+   "target": "PSA.8.3",
+   "dense": 112,
+   "lexical": null,
+   "chars": null,
+   "fused": 112,
+   "final": null
+  },
+  {
+   "source": "13.18.3",
+   "target": "MAT.18.10",
+   "dense": 523,
+   "lexical": null,
+   "chars": null,
+   "fused": 523,
+   "final": null
+  },
+  {
+   "source": "13.18.7",
+   "target": "PSA.35.6",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.18.11",
+   "target": "MAT.24.35",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.18.11",
+   "target": "ISA.40.6",
+   "dense": 824,
+   "lexical": null,
+   "chars": null,
+   "fused": 824,
+   "final": null
+  },
+  {
+   "source": "13.18.11",
+   "target": "1CO.13.12",
+   "dense": 160,
+   "lexical": null,
+   "chars": null,
+   "fused": 160,
+   "final": null
+  },
+  {
+   "source": "13.18.11",
+   "target": "1JN.3.2",
+   "dense": 21,
+   "lexical": null,
+   "chars": null,
+   "fused": 21,
+   "final": 21
+  },
+  {
+   "source": "13.18.11",
+   "target": "SNG.2.9",
+   "dense": 2533,
+   "lexical": null,
+   "chars": null,
+   "fused": 2533,
+   "final": null
+  },
+  {
+   "source": "13.18.12",
+   "target": "SNG.1.4",
+   "dense": 177,
+   "lexical": null,
+   "chars": null,
+   "fused": 177,
+   "final": null
+  },
+  {
+   "source": "13.18.13",
+   "target": "1JN.3.2",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.19.4",
+   "target": "PSA.142.6",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.19.5",
+   "target": "PSA.35.10",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.20.3",
+   "target": "PSA.94.5",
+   "dense": 3904,
+   "lexical": null,
+   "chars": null,
+   "fused": 3904,
+   "final": null
+  },
+  {
+   "source": "13.20.4",
+   "target": "PSA.62.2",
+   "dense": 1009,
+   "lexical": null,
+   "chars": null,
+   "fused": 1009,
+   "final": null
+  },
+  {
+   "source": "13.20.5",
+   "target": "JOB.38.10",
+   "dense": 2470,
+   "lexical": null,
+   "chars": null,
+   "fused": 2470,
+   "final": null
+  },
+  {
+   "source": "13.22.1",
+   "target": "PSA.84.12",
+   "dense": 40,
+   "lexical": null,
+   "chars": null,
+   "fused": 40,
+   "final": null
+  },
+  {
+   "source": "13.22.3",
+   "target": "ISA.58.7",
+   "dense": 20,
+   "lexical": null,
+   "chars": null,
+   "fused": 20,
+   "final": 20
+  },
+  {
+   "source": "13.22.3",
+   "target": "PHP.2.15",
+   "dense": 288,
+   "lexical": null,
+   "chars": null,
+   "fused": 288,
+   "final": null
+  },
+  {
+   "source": "13.22.4",
+   "target": "ROM.13.11",
+   "dense": 10,
+   "lexical": null,
+   "chars": null,
+   "fused": 10,
+   "final": 10
+  },
+  {
+   "source": "13.22.4",
+   "target": "2CO.5.17",
+   "dense": 277,
+   "lexical": null,
+   "chars": null,
+   "fused": 277,
+   "final": null
+  },
+  {
+   "source": "13.22.4",
+   "target": "PSA.64.12",
+   "dense": 6812,
+   "lexical": null,
+   "chars": null,
+   "fused": 6812,
+   "final": null
+  },
+  {
+   "source": "13.22.4",
+   "target": "MAT.9.38",
+   "dense": 13512,
+   "lexical": null,
+   "chars": null,
+   "fused": 13512,
+   "final": null
+  },
+  {
+   "source": "13.22.4",
+   "target": "JHN.4.38",
+   "dense": 3591,
+   "lexical": null,
+   "chars": null,
+   "fused": 3591,
+   "final": null
+  },
+  {
+   "source": "13.22.5",
+   "target": "MAT.13.39",
+   "dense": 6559,
+   "lexical": null,
+   "chars": null,
+   "fused": 6559,
+   "final": null
+  },
+  {
+   "source": "13.22.5",
+   "target": "PSA.101.28",
+   "dense": 4,
+   "lexical": null,
+   "chars": null,
+   "fused": 4,
+   "final": 4
+  },
+  {
+   "source": "13.23.1",
+   "target": "1CO.12.7",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "13.23.3",
+   "target": "1CO.13.2",
+   "dense": 469,
+   "lexical": null,
+   "chars": null,
+   "fused": 469,
+   "final": null
+  },
+  {
+   "source": "13.23.4",
+   "target": "1CO.3.1",
+   "dense": 5,
+   "lexical": null,
+   "chars": null,
+   "fused": 5,
+   "final": 5
+  },
+  {
+   "source": "13.23.4",
+   "target": "1CO.2.6",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.24.1",
+   "target": "ISA.1.16",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "13.24.6",
+   "target": "MAT.6.21",
+   "dense": 253,
+   "lexical": null,
+   "chars": null,
+   "fused": 253,
+   "final": null
+  },
+  {
+   "source": "13.24.7",
+   "target": "MAT.19.16",
+   "dense": 1976,
+   "lexical": null,
+   "chars": null,
+   "fused": 1976,
+   "final": null
+  },
+  {
+   "source": "13.25.1",
+   "target": "1PE.2.9",
+   "dense": 7,
+   "lexical": null,
+   "chars": null,
+   "fused": 7,
+   "final": 7
+  },
+  {
+   "source": "13.25.1",
+   "target": "MAT.10.28",
+   "dense": 95,
+   "lexical": null,
+   "chars": null,
+   "fused": 95,
+   "final": null
+  },
+  {
+   "source": "13.25.1",
+   "target": "1CO.1.7",
+   "dense": 7628,
+   "lexical": null,
+   "chars": null,
+   "fused": 7628,
+   "final": null
+  },
+  {
+   "source": "13.25.1",
+   "target": "ISA.52.7",
+   "dense": 222,
+   "lexical": null,
+   "chars": null,
+   "fused": 222,
+   "final": null
+  },
+  {
+   "source": "13.25.1",
+   "target": "PSA.18.2",
+   "dense": 1861,
+   "lexical": null,
+   "chars": null,
+   "fused": 1861,
+   "final": null
+  },
+  {
+   "source": "13.25.3",
+   "target": "ACT.2.2",
+   "dense": 203,
+   "lexical": null,
+   "chars": null,
+   "fused": 203,
+   "final": null
+  },
+  {
+   "source": "13.25.3",
+   "target": "MAT.5.14",
+   "dense": 13185,
+   "lexical": null,
+   "chars": null,
+   "fused": 13185,
+   "final": null
+  },
+  {
+   "source": "13.25.5",
+   "target": "1JN.1.1",
+   "dense": 7916,
+   "lexical": null,
+   "chars": null,
+   "fused": 7916,
+   "final": null
+  },
+  {
+   "source": "13.26.2",
+   "target": "JER.15.19",
+   "dense": 161,
+   "lexical": null,
+   "chars": null,
+   "fused": 161,
+   "final": null
+  },
+  {
+   "source": "13.26.6",
+   "target": "PSA.18.4",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "13.29.2",
+   "target": "JHN.3.5",
+   "dense": 2061,
+   "lexical": null,
+   "chars": null,
+   "fused": 2061,
+   "final": null
+  },
+  {
+   "source": "13.29.2",
+   "target": "JHN.4.48",
+   "dense": 13886,
+   "lexical": null,
+   "chars": null,
+   "fused": 13886,
+   "final": null
+  },
+  {
+   "source": "13.29.2",
+   "target": "1CO.14.22",
+   "dense": 48,
+   "lexical": null,
+   "chars": null,
+   "fused": 48,
+   "final": null
+  },
+  {
+   "source": "13.29.3",
+   "target": "PSA.135.6",
+   "dense": 172,
+   "lexical": null,
+   "chars": null,
+   "fused": 172,
+   "final": null
+  },
+  {
+   "source": "13.29.6",
+   "target": "LUK.24.43",
+   "dense": 10200,
+   "lexical": null,
+   "chars": null,
+   "fused": 10200,
+   "final": null
+  },
+  {
+   "source": "13.29.6",
+   "target": "PSA.22.5",
+   "dense": 3057,
+   "lexical": null,
+   "chars": null,
+   "fused": 3057,
+   "final": null
+  },
+  {
+   "source": "13.29.9",
+   "target": "1TI.5.6",
+   "dense": 860,
+   "lexical": null,
+   "chars": null,
+   "fused": 860,
+   "final": null
+  },
+  {
+   "source": "13.30.1",
+   "target": "GEN.3.8",
+   "dense": 8764,
+   "lexical": null,
+   "chars": null,
+   "fused": 8764,
+   "final": null
+  },
+  {
+   "source": "13.30.3",
+   "target": "PSA.68.33",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "13.30.4",
+   "target": "ROM.12.2",
+   "dense": 56,
+   "lexical": null,
+   "chars": null,
+   "fused": 56,
+   "final": null
+  },
+  {
+   "source": "13.30.6",
+   "target": "1TI.6.20",
+   "dense": 453,
+   "lexical": null,
+   "chars": null,
+   "fused": 453,
+   "final": null
+  },
+  {
+   "source": "13.30.7",
+   "target": "JER.2.13",
+   "dense": 3867,
+   "lexical": null,
+   "chars": null,
+   "fused": 3867,
+   "final": null
+  },
+  {
+   "source": "13.30.7",
+   "target": "ROM.12.2",
+   "dense": 1849,
+   "lexical": null,
+   "chars": null,
+   "fused": 1849,
+   "final": null
+  },
+  {
+   "source": "13.31.1",
+   "target": "1CO.11.1",
+   "dense": 7689,
+   "lexical": null,
+   "chars": null,
+   "fused": 7689,
+   "final": null
+  },
+  {
+   "source": "13.31.3",
+   "target": "GAL.4.12",
+   "dense": 11,
+   "lexical": null,
+   "chars": null,
+   "fused": 11,
+   "final": 11
+  },
+  {
+   "source": "13.31.6",
+   "target": "SIR.4.19",
+   "dense": 5160,
+   "lexical": null,
+   "chars": null,
+   "fused": 5160,
+   "final": null
+  },
+  {
+   "source": "13.31.7",
+   "target": "1CO.8.8",
+   "dense": 538,
+   "lexical": null,
+   "chars": null,
+   "fused": 538,
+   "final": null
+  },
+  {
+   "source": "13.31.7",
+   "target": "MAT.10.16",
+   "dense": 633,
+   "lexical": null,
+   "chars": null,
+   "fused": 633,
+   "final": null
+  },
+  {
+   "source": "13.31.7",
+   "target": "ROM.1.20",
+   "dense": 776,
+   "lexical": null,
+   "chars": null,
+   "fused": 776,
+   "final": null
+  },
+  {
+   "source": "13.32.1",
+   "target": "GEN.1.26",
+   "dense": 53,
+   "lexical": null,
+   "chars": null,
+   "fused": 53,
+   "final": null
+  },
+  {
+   "source": "13.32.2",
+   "target": "1CO.4.15",
+   "dense": 214,
+   "lexical": null,
+   "chars": null,
+   "fused": 214,
+   "final": null
+  },
+  {
+   "source": "13.32.3",
+   "target": "1TH.2.7",
+   "dense": 1148,
+   "lexical": null,
+   "chars": null,
+   "fused": 1148,
+   "final": null
+  },
+  {
+   "source": "13.32.3",
+   "target": "ROM.12.2",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.32.6",
+   "target": "JER.31.34",
+   "dense": 472,
+   "lexical": null,
+   "chars": null,
+   "fused": 472,
+   "final": null
+  },
+  {
+   "source": "13.32.6",
+   "target": "HEB.8.11",
+   "dense": 2608,
+   "lexical": null,
+   "chars": null,
+   "fused": 2608,
+   "final": null
+  },
+  {
+   "source": "13.32.7",
+   "target": "GEN.1.27",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.32.8",
+   "target": "COL.3.10",
+   "dense": 2,
+   "lexical": null,
+   "chars": null,
+   "fused": 2,
+   "final": 2
+  },
+  {
+   "source": "13.32.8",
+   "target": "1CO.2.15",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.33.2",
+   "target": "1CO.2.14",
+   "dense": 48,
+   "lexical": null,
+   "chars": null,
+   "fused": 48,
+   "final": null
+  },
+  {
+   "source": "13.33.3",
+   "target": "PSA.48.13",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.33.4",
+   "target": "EPH.2.10",
+   "dense": 891,
+   "lexical": null,
+   "chars": null,
+   "fused": 891,
+   "final": null
+  },
+  {
+   "source": "13.33.4",
+   "target": "GEN.1.27",
+   "dense": 2132,
+   "lexical": null,
+   "chars": null,
+   "fused": 2132,
+   "final": null
+  },
+  {
+   "source": "13.33.4",
+   "target": "GAL.3.28",
+   "dense": 97,
+   "lexical": null,
+   "chars": null,
+   "fused": 97,
+   "final": null
+  },
+  {
+   "source": "13.33.4",
+   "target": "1CO.2.15",
+   "dense": 31,
+   "lexical": null,
+   "chars": null,
+   "fused": 31,
+   "final": null
+  },
+  {
+   "source": "13.33.5",
+   "target": "COL.3.10",
+   "dense": 6,
+   "lexical": null,
+   "chars": null,
+   "fused": 6,
+   "final": 6
+  },
+  {
+   "source": "13.33.5",
+   "target": "JAS.4.11",
+   "dense": 167,
+   "lexical": null,
+   "chars": null,
+   "fused": 167,
+   "final": null
+  },
+  {
+   "source": "13.33.6",
+   "target": "MAT.7.20",
+   "dense": 522,
+   "lexical": null,
+   "chars": null,
+   "fused": 522,
+   "final": null
+  },
+  {
+   "source": "13.33.6",
+   "target": "PSA.49.2",
+   "dense": 108,
+   "lexical": null,
+   "chars": null,
+   "fused": 108,
+   "final": null
+  },
+  {
+   "source": "13.33.7",
+   "target": "1CO.5.12",
+   "dense": 2788,
+   "lexical": null,
+   "chars": null,
+   "fused": 2788,
+   "final": null
+  },
+  {
+   "source": "13.36.8",
+   "target": "GEN.1.1",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.38.3",
+   "target": "ROM.3.4",
+   "dense": 9,
+   "lexical": null,
+   "chars": null,
+   "fused": 9,
+   "final": 9
+  },
+  {
+   "source": "13.38.4",
+   "target": "JHN.8.44",
+   "dense": 732,
+   "lexical": null,
+   "chars": null,
+   "fused": 732,
+   "final": null
+  },
+  {
+   "source": "13.38.9",
+   "target": "2TI.1.16",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.38.10",
+   "target": "2CO.11.9",
+   "dense": 124,
+   "lexical": null,
+   "chars": null,
+   "fused": 124,
+   "final": null
+  },
+  {
+   "source": "13.38.12",
+   "target": "2TI.4.16",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.38.15",
+   "target": "PSA.18.5",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.39.1",
+   "target": "PHP.3.19",
+   "dense": 200,
+   "lexical": null,
+   "chars": null,
+   "fused": 200,
+   "final": null
+  },
+  {
+   "source": "13.39.3",
+   "target": "ROM.16.18",
+   "dense": 186,
+   "lexical": null,
+   "chars": null,
+   "fused": 186,
+   "final": null
+  },
+  {
+   "source": "13.39.8",
+   "target": "PHP.4.10",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.40.2",
+   "target": "1CO.14.2",
+   "dense": 381,
+   "lexical": null,
+   "chars": null,
+   "fused": 381,
+   "final": null
+  },
+  {
+   "source": "13.40.8",
+   "target": "PSA.4.2",
+   "dense": 41,
+   "lexical": null,
+   "chars": null,
+   "fused": 41,
+   "final": null
+  },
+  {
+   "source": "13.40.9",
+   "target": "PHP.4.14",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.41.5",
+   "target": "PHP.4.17",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.41.11",
+   "target": "MAT.10.41",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.46.3",
+   "target": "1CO.2.11",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  },
+  {
+   "source": "13.46.8",
+   "target": "MAT.10.20",
+   "dense": 16,
+   "lexical": null,
+   "chars": null,
+   "fused": 16,
+   "final": 16
+  },
+  {
+   "source": "13.46.10",
+   "target": "ROM.5.5",
+   "dense": 762,
+   "lexical": null,
+   "chars": null,
+   "fused": 762,
+   "final": null
+  },
+  {
+   "source": "13.53.6",
+   "target": "MAT.7.8",
+   "dense": 1,
+   "lexical": null,
+   "chars": null,
+   "fused": 1,
+   "final": 1
+  }
+ ],
+ "method": {
+  "embed": "bge-m3",
+  "lang": "la>en",
+  "rerank": "none",
+  "pool": 30,
+  "neighbours": 1
+ }
+}
